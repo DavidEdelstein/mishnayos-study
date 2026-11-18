@@ -1,0 +1,1169 @@
+{
+ "perek": 1,
+ "title": "Mishnah Avos - Perek 1 - Multiple Choice",
+ "note": "Built 2026-11-17 from the locked Avos Perek 1 set (83 questions, evidence-verified). Every distractor is drawn from the perek's own taught material: a neighboring saying, an attribution swap within the perek, a minimal-pair variant, or the other reading of the same phrase. Provenance per question in 'distractors'. Correct answers are the locked set's answers, verbatim in substance.",
+ "questions": [
+  {
+   "mishnah": "1:1",
+   "n": 1,
+   "q": "From where did Moshe receive the Torah, and to whom did he hand it over?",
+   "tag": "Mishnah",
+   "options": [
+    "From Sinai, and he handed it over to the Zekenim (elders)",
+    "From Sinai, and he handed it over to Yehoshua",
+    "From Sinai, and he handed it over to Aharon",
+    "From Sinai, and he handed it over to the Nevi'im (prophets)"
+   ],
+   "correct": 1,
+   "distractors": "Wrong options are other links of this Mishnah's own chain: the Zekenim and Nevi'im are later links; Aharon is the natural attribution swap."
+  },
+  {
+   "mishnah": "1:1",
+   "n": 2,
+   "q": "Which set correctly gives the chain of transmission after Yehoshua?",
+   "tag": "Mishnah",
+   "options": [
+    "Yehoshua to the Zekenim; the Zekenim to the Nevi'im; the Nevi'im to the Anshei Knesses HaGedolah",
+    "Yehoshua to the Nevi'im; the Nevi'im to the Zekenim; the Zekenim to the Anshei Knesses HaGedolah",
+    "Yehoshua to the Zekenim; the Zekenim to the Anshei Knesses HaGedolah; the Anshei Knesses HaGedolah to the Nevi'im",
+    "Yehoshua to the Kohanim; the Kohanim to the Zekenim; the Zekenim to the Anshei Knesses HaGedolah"
+   ],
+   "correct": 0,
+   "distractors": "Set-form: each wrong set reorders or substitutes one link of the Mishnah's own chain."
+  },
+  {
+   "mishnah": "1:1",
+   "n": 3,
+   "q": "Which set correctly gives the three things the Anshei Knesses HaGedolah said?",
+   "tag": "Mishnah",
+   "options": [
+    "Be deliberate in judgment; raise up many students; love work",
+    "Raise up many students; make a fence for the Torah; judge every person to the side of merit",
+    "Be deliberate in judgment; make a fence for the Torah; do not despair of retribution",
+    "Be deliberate in judgment; raise up many students; make a fence for the Torah"
+   ],
+   "correct": 3,
+   "distractors": "Set-form: each wrong set swaps in one saying from elsewhere in this perek (Shemaya 1:10, Yehoshua ben Perachyah 1:6, Nitai 1:7)."
+  },
+  {
+   "mishnah": "1:1",
+   "n": 4,
+   "q": "Why does this masechta open with \"Moshe received the Torah from Sinai\"?",
+   "tag": "Bartenura",
+   "options": [
+    "Because this masechta is entirely mussar and middos, and the Tanna teaches that they were composed by the Anshei Knesses HaGedolah, not said at Sinai",
+    "Because this masechta explains the mitzvah of honoring one's father and mother, and that mitzvah was given at Sinai",
+    "Because this masechta is not based on explaining a mitzvah of the Torah like the other masechtos — it is entirely mussar and middos; the Tanna teaches that the middos and mussar in it were not invented by the Sages of the Mishnah from their own hearts — they too were said at Sinai",
+    "Because the middos in this masechta were invented by the Sages of the Mishnah from their own hearts, and the opening credits Moshe with them"
+   ],
+   "correct": 2,
+   "distractors": "Minimal-pair reversals of Bartenura's own reasoning: who authored the middos, and whether the masechta explains a mitzvah at all."
+  },
+  {
+   "mishnah": "1:1",
+   "n": 5,
+   "q": "How many were the Anshei Knesses HaGedolah, and who was among them?",
+   "tag": "Bartenura",
+   "options": [
+    "They were one hundred and twenty elders — among them Zerubavel, Serayah, Re'elayah, Mordechai and Bilshan, of Ezra's days; but Chaggai, Zechariah and Malachi had already died and were not among them",
+    "They were one hundred and twenty elders — among them Zerubavel, Serayah, Re'elayah, Mordechai and Bilshan, who were in the days of Ezra when they came up from the exile in the Second Beis HaMikdash; Chaggai, Zechariah, Malachi and Nechemiah ben Chachalyah were also among them",
+    "They were one hundred and twenty elders — among them Yehoshua ben Perachyah, Nitai the Arbelite, Shemaya and Avtalyon",
+    "They were seventy elders — among them Zerubavel, Serayah, Re'elayah, Mordechai and Bilshan, of Ezra's days"
+   ],
+   "correct": 1,
+   "distractors": "One option drops the prophets by a negation, one swaps in later pairs from this perek, one swaps the number for the seventy of a beis din."
+  },
+  {
+   "mishnah": "1:1",
+   "n": 6,
+   "q": "Why were they called the Knesses HaGedolah (the Great Assembly)?",
+   "tag": "Bartenura",
+   "options": [
+    "Because they restored the crown to its former state: Moshe had said \"the great, the mighty and the awesome God,\" but Yirmeyah and Daniel came and did not say \"mighty\" and \"awesome\"; they restored them as at first, saying: these are His mighty deeds, these are His awesome deeds — for if not for that, how could such a nation endure among so many nations?",
+    "Because they were the largest assembly ever gathered — one hundred and twenty elders sitting together in one place",
+    "Because they restored the crown the other way: Yirmeyah and Daniel had added \"mighty\" and \"awesome\" to Moshe's words, and the Assembly removed them again",
+    "Because of the fence for the Torah that they made — their decrees are what made them \"great\""
+   ],
+   "correct": 0,
+   "distractors": "One option is the plain name-based reading, one reverses Bartenura's account of who dropped and who restored the words, one imports the fence saying of this same Mishnah."
+  },
+  {
+   "mishnah": "1:1",
+   "n": 7,
+   "q": "What does \"hevu metunim badin\" (be deliberate in judgment) mean in practice?",
+   "tag": "Bartenura",
+   "options": [
+    "Delay every judgment for three days before deciding, even a case that comes before you only once",
+    "Decide the case promptly the first time it comes, so that the litigants are not kept waiting",
+    "Hear each case only once; a judge who reconsiders a decided case is not deliberate but wavering",
+    "If a case comes before you once, twice and three times, do not say, \"This case has already come before me and I have gone over it again and again\" — rather, be deliberate: wait and consider before you decide the case"
+   ],
+   "correct": 3,
+   "distractors": "Numeric variant and two reversals of Bartenura's practical definition."
+  },
+  {
+   "mishnah": "1:2",
+   "n": 1,
+   "q": "Who was Shimon HaTzaddik?",
+   "tag": "Mishnah",
+   "options": [
+    "He was the Nasi of the first pair (zug)",
+    "He was a righteous convert, descended from Sancheriv",
+    "He was one of the remnants of the Knesses HaGedolah (the Great Assembly)",
+    "He was the Av Beis Din (head of the court) of his generation"
+   ],
+   "correct": 2,
+   "distractors": "Role swaps from this perek: the Nasi/Av Beis Din roles of the zugos (1:4) and the description of Shemaya and Avtalyon (1:10)."
+  },
+  {
+   "mishnah": "1:2",
+   "n": 2,
+   "q": "Which set correctly gives the three things on which Shimon HaTzaddik said the world stands?",
+   "tag": "Mishnah",
+   "options": [
+    "On din (judgment), on emes (truth), and on shalom (peace)",
+    "On the Torah, on the avodah (the Temple service), and on gemilus chasadim (acts of kindness)",
+    "On the Torah, on the avodah, and on shalom (peace)",
+    "On the Torah, on gemilus chasadim, and on emes (truth)"
+   ],
+   "correct": 1,
+   "distractors": "Set-form: the first wrong set is Rabban Shimon ben Gamliel's 'world stands' set of 1:18; the others swap one member of that set in."
+  },
+  {
+   "mishnah": "1:2",
+   "n": 3,
+   "q": "What is the avodah on which the world stands?",
+   "tag": "Bartenura",
+   "options": [
+    "The service of the korbanos (the sacrificial offerings)",
+    "Melacha — ordinary work, as in Shemaya's teaching \"love work\"",
+    "Gemilus chasadim — gladdening grooms, comforting mourners, visiting the sick and burying the dead",
+    "Torah study, which is equal to them all"
+   ],
+   "correct": 0,
+   "distractors": "Same-Mishnah swaps (the other two pillars) plus Shemaya's 'love work' from 1:10."
+  },
+  {
+   "mishnah": "1:2",
+   "n": 4,
+   "q": "What does gemilus chasadim consist of?",
+   "tag": "Bartenura",
+   "options": [
+    "Gladdening grooms, comforting mourners, visiting the sick, and receiving guests in one's house",
+    "Comforting mourners, burying the dead, and judging every person to the side of merit",
+    "Gladdening grooms, visiting the sick, burying the dead, and making peace between a man and his fellow",
+    "Gladdening grooms, comforting mourners, visiting the sick, burying the dead, and the like"
+   ],
+   "correct": 3,
+   "distractors": "Each wrong list swaps one item for another act taught in this perek: hosting guests (1:5), judging favorably (1:6), making peace (1:12)."
+  },
+  {
+   "mishnah": "1:2",
+   "n": 5,
+   "q": "What else does Bartenura tell us about Shimon HaTzaddik?",
+   "tag": "Bartenura",
+   "options": [
+    "After all the other men of the Great Assembly had died, the tradition passed at once to Antigonus; and Shimon was Nasi after Ezra",
+    "The tradition remained in his hand; and he was Av Beis Din after Ezra",
+    "After all the other men of the Great Assembly had died, the tradition (the kabbalah) remained in his hand; and he was Kohen Gadol after Ezra",
+    "The tradition remained in his hand; and he was Kohen Gadol before Ezra"
+   ],
+   "correct": 2,
+   "distractors": "Role swaps (Nasi / Av Beis Din, the zug roles of 1:4) and a before/after reversal on Ezra."
+  },
+  {
+   "mishnah": "1:3",
+   "n": 1,
+   "q": "From whom did Antigonus, the man of Socho, receive the tradition?",
+   "tag": "Mishnah",
+   "options": [
+    "From the Anshei Knesses HaGedolah",
+    "From Shimon HaTzaddik",
+    "From Yose ben Yoezer, the man of Tzeredah",
+    "From Shemaya and Avtalyon"
+   ],
+   "correct": 1,
+   "distractors": "Chain swaps: the link before Shimon HaTzaddik, the link after Antigonus, and a later pair of this perek."
+  },
+  {
+   "mishnah": "1:3",
+   "n": 2,
+   "q": "What did Antigonus say about serving the Master?",
+   "tag": "Mishnah",
+   "options": [
+    "Do not be like servants who serve the Master in order to receive a reward (peras); rather, be like servants who serve the Master not in order to receive a reward — and let the fear of Heaven be upon you",
+    "Be like servants who serve the Master in order to receive a reward, for hope of reward strengthens the service — and let the fear of Heaven be upon you",
+    "Do not be like servants who serve the Master in order to receive a reward; serve not in order to receive a reward — and let the love of Heaven be upon you",
+    "Do not serve the Master as servants at all; serve Him only as a son serves his father — and let the fear of Heaven be upon you"
+   ],
+   "correct": 0,
+   "distractors": "Reversal of the reward clause, and a fear/love swap in the closing clause (the love–fear pair of the next two cards)."
+  },
+  {
+   "mishnah": "1:3",
+   "n": 3,
+   "q": "What is a peras?",
+   "tag": "Bartenura",
+   "options": [
+    "It is a fixed wage that the law obligates a master to pay his servant at the end of his service",
+    "It is a portion of the master's meal set aside for the servant who served it",
+    "It is the reward promised in the Torah to one who performs a mitzvah",
+    "It is what a person gives to someone who served him even though he is not obligated by law to give him anything — such as what a man gives his young son, his wife or his servant because of the pleasure they gave him"
+   ],
+   "correct": 3,
+   "distractors": "The obligated-wage reading reverses Bartenura's definition; the portion reading is the word's other sense; the last swaps in the reward of the previous card."
+  },
+  {
+   "mishnah": "1:3",
+   "n": 4,
+   "q": "Should a person serve his Creator even in the hope of a peras?",
+   "tag": "Bartenura",
+   "options": [
+    "Yes — serving in hope of a peras is permitted, since a peras is by definition not owed by law",
+    "No — a person should serve only out of fear, and not out of love",
+    "No — a person should not serve his Creator even in the hope of such a peras, but only out of love",
+    "Yes — provided the peras he hopes for is honor rather than money"
+   ],
+   "correct": 2,
+   "distractors": "Reversal, a love/fear swap (the pair of the next card), and a qualifier variant."
+  },
+  {
+   "mishnah": "1:3",
+   "n": 5,
+   "q": "If one serves out of love, why must the fear of Heaven also be upon him?",
+   "tag": "Bartenura",
+   "options": [
+    "Because one who serves out of love is careful about the prohibitions, and one who serves out of fear is zealous in the positive mitzvos — and so his service is complete",
+    "Because one who serves out of love is zealous in the positive mitzvos, and one who serves out of fear is careful about the prohibitions — and so his service is complete",
+    "Because one who serves out of love is likely to despair of retribution (pur'anus)",
+    "Because fear is what earns a man the peras that love cannot earn"
+   ],
+   "correct": 1,
+   "distractors": "A minimal-pair swap of the love/fear assignments, plus imports from Nitai (1:7) and the peras cards of this Mishnah."
+  },
+  {
+   "mishnah": "1:4",
+   "n": 1,
+   "q": "Who received the tradition from Antigonus and his generation?",
+   "tag": "Mishnah",
+   "options": [
+    "Yose ben Yoezer, the man of Tzeredah, and Yose ben Yochanan, the man of Yerushalayim",
+    "Yehoshua ben Perachyah and Nitai the Arbelite",
+    "Yose ben Yoezer, the man of Yerushalayim, and Yose ben Yochanan, the man of Tzeredah",
+    "Shemaya and Avtalyon"
+   ],
+   "correct": 0,
+   "distractors": "The next pair in the chain, a swap of the two men's home towns, and a later pair of this perek."
+  },
+  {
+   "mishnah": "1:4",
+   "n": 2,
+   "q": "Which set correctly gives the three things Yose ben Yoezer said?",
+   "tag": "Mishnah",
+   "options": [
+    "Let your house be open wide; let the poor be members of your household; and do not engage in much conversation with the woman",
+    "Let your house be a meeting house for the sages; be covered in the dust of their feet; and acquire for yourself a friend",
+    "Let your house be a meeting house for the sages; drink their words with thirst; and judge every person to the side of merit",
+    "Let your house be a meeting house for the sages; be covered in the dust of their feet; and drink their words with thirst"
+   ],
+   "correct": 3,
+   "distractors": "Set-form: the first wrong set is his partner Yose ben Yochanan's set (1:5); the others swap in Yehoshua ben Perachyah's sayings (1:6)."
+  },
+  {
+   "mishnah": "1:4",
+   "n": 3,
+   "q": "In each pair (zug) of Tannaim in this perek, what are the roles of the first and the second?",
+   "tag": "Bartenura",
+   "options": [
+    "The first of them is the Av Beis Din, and the second is the Nasi",
+    "The first of them is the Kohen Gadol, and the second is the Nasi",
+    "The first of them is the Nasi, and the second is the Av Beis Din (head of the court)",
+    "The two are equal co-heads of the court, with no fixed roles"
+   ],
+   "correct": 2,
+   "distractors": "A direct swap of the two roles, a Kohen Gadol swap (Shimon HaTzaddik's role, 1:2), and an equality variant."
+  },
+  {
+   "mishnah": "1:4",
+   "n": 4,
+   "q": "What parable does Bartenura bring for making one's house a meeting place for the sages?",
+   "tag": "Bartenura",
+   "options": [
+    "It is like a man who enters the house of a tanner: even though he takes nothing from him, he still absorbs a bad smell and carries it out with him",
+    "It is like a man who enters a perfumer's shop: even though he takes nothing, he still absorbs a good scent and carries it out with him",
+    "It is like a man who enters a perfumer's shop: even though he takes nothing, he absorbs a bad smell and carries it out with him",
+    "It is like a man who enters the house of a tanner and absorbs a good scent and carries it out with him"
+   ],
+   "correct": 1,
+   "distractors": "The perfumer/tanner pair are this perek's own two parables (1:4 and 1:7); the other two options cross the shops with the scents."
+  },
+  {
+   "mishnah": "1:4",
+   "n": 5,
+   "q": "Which set correctly gives Bartenura's two explanations of \"be covered in the dust of their feet\"?",
+   "tag": "Bartenura",
+   "options": [
+    "Walk behind them — one who walks raises dust with his feet, and the one behind him is filled with it; or sit at their feet on the ground, as was the custom — the rav on the bench and the students at his feet on the ground",
+    "Sit at their feet on the ground, as was the custom; or walk before them, clearing the dust from the road ahead of them",
+    "Walk behind them and be filled with their dust; or shake the dust of their feet from your garments in their honor",
+    "Walk behind them; or sit on the bench beside them as their equals"
+   ],
+   "correct": 0,
+   "distractors": "Set-form: each wrong set keeps one of Bartenura's explanations and replaces the other with a variant."
+  },
+  {
+   "mishnah": "1:5",
+   "n": 1,
+   "q": "What did Yose ben Yochanan say about one's house and the poor?",
+   "tag": "Mishnah",
+   "options": [
+    "Let your house be a meeting house for the sages, and let the poor be members of your household",
+    "Let your house be open wide, and let the sages be members of your household",
+    "Let your house be open wide, and buy slaves to serve the poor in it",
+    "Let your house be open wide, and let the poor be members of your household"
+   ],
+   "correct": 3,
+   "distractors": "His partner's saying (1:4) swapped into the first clause, an object swap in the second, and a reversal of the servant teaching of this Mishnah's Bartenura."
+  },
+  {
+   "mishnah": "1:5",
+   "n": 2,
+   "q": "What did Yose ben Yochanan say about conversation with a woman?",
+   "tag": "Mishnah",
+   "options": [
+    "Do not engage in much conversation with the woman. They said this about another man's wife — how much more so about one's own wife",
+    "Do not engage in any conversation at all with a woman — even one's own wife",
+    "Do not engage in much conversation with the woman. They said this about one's own wife — how much more so (kal vachomer) about another man's wife",
+    "Engage in much conversation with one's own wife, but not with another man's wife"
+   ],
+   "correct": 2,
+   "distractors": "A kal vachomer reversal, an overstatement variant, and a direct reversal."
+  },
+  {
+   "mishnah": "1:5",
+   "n": 3,
+   "q": "What did the Chachamim say follows from much conversation with a woman?",
+   "tag": "Mishnah",
+   "options": [
+    "Whenever a man engages in much conversation with a woman, he causes evil to himself, he neglects his work, and in the end he inherits Gehinom",
+    "Whenever a man engages in much conversation with a woman, he causes evil to himself, he neglects the words of Torah, and in the end he inherits Gehinom",
+    "Whenever a man engages in much conversation with a woman, he neglects the words of Torah, he inherits Gehinom, and he despairs of retribution",
+    "Whenever a man engages in much conversation with a woman, he causes evil to himself, he neglects the words of Torah, and in the end he is exiled to a place of evil waters"
+   ],
+   "correct": 1,
+   "distractors": "One consequence at a time is swapped for other perek outcomes: neglecting work (1:10), despairing of retribution (1:7), exile to evil waters (1:11)."
+  },
+  {
+   "mishnah": "1:5",
+   "n": 4,
+   "q": "Like whose house should one's house be \"open wide\"?",
+   "tag": "Bartenura",
+   "options": [
+    "Like the house of Avraham Avinu, which was open to the four directions of the world, so that guests would not need to go around to find the entrance",
+    "Like the house of Avraham Avinu, which was open on one side only, so that guests would enter humbly",
+    "Like the house of Hillel, who received every person with a pleasant countenance",
+    "Like the house of Rabban Gamliel, who made for himself a rav and removed himself from doubt"
+   ],
+   "correct": 0,
+   "distractors": "A direction reversal on Avraham's house, and swaps to Hillel (1:15) and Rabban Gamliel (1:16)."
+  },
+  {
+   "mishnah": "1:5",
+   "n": 5,
+   "q": "What does \"let the poor be members of your household\" teach about having servants?",
+   "tag": "Bartenura",
+   "options": [
+    "He should buy slaves to serve him, so that the poor members of his household are free to learn Torah",
+    "He should not buy slaves, because idleness leads to boredom (shi'amum)",
+    "He should acquire servants even at a high price, as one acquires a friend",
+    "He should not buy slaves to serve him: it is better that Jews benefit from his possessions than the seed of the cursed Canaan"
+   ],
+   "correct": 3,
+   "distractors": "A reversal, Shemaya's reason for working (1:10), and the 'acquire a friend' teaching (1:6)."
+  },
+  {
+   "mishnah": "1:6",
+   "n": 1,
+   "q": "Who received the tradition from Yose ben Yoezer and Yose ben Yochanan?",
+   "tag": "Mishnah",
+   "options": [
+    "Yehudah ben Tabbai and Shimon ben Shetach",
+    "Yose ben Yoezer and Yose ben Yochanan themselves, a second time",
+    "Yehoshua ben Perachyah and Nitai the Arbelite",
+    "Hillel and Shammai"
+   ],
+   "correct": 2,
+   "distractors": "The next pair and a later pair in this perek's chain."
+  },
+  {
+   "mishnah": "1:6",
+   "n": 2,
+   "q": "Which set correctly gives the three things Yehoshua ben Perachyah said?",
+   "tag": "Mishnah",
+   "options": [
+    "Make for yourself a rav; remove yourself from doubt; and do not frequently tithe by estimation",
+    "Make for yourself a rav (teacher); acquire for yourself a friend; and judge every person to the side of merit",
+    "Acquire for yourself a friend; judge every person to the side of merit; and distance yourself from a bad neighbor",
+    "Make for yourself a rav; acquire for yourself a friend; and do not despair of retribution"
+   ],
+   "correct": 1,
+   "distractors": "Set-form: swaps from Rabban Gamliel's set (1:16) and his partner Nitai's set (1:7)."
+  },
+  {
+   "mishnah": "1:6",
+   "n": 3,
+   "q": "What does \"make for yourself a rav\" mean, according to the Rambam and according to what Bartenura heard?",
+   "tag": "Bartenura",
+   "options": [
+    "The Rambam explained: even if he is not fit to be your rav, make him your rav over you and do not learn by yourself. And Bartenura heard: take for yourself one rav and learn from him always — do not learn today from one and tomorrow from another",
+    "The Rambam explained: take for yourself one rav and learn from him always. And Bartenura heard: even if he is not fit to be your rav, make him your rav over you and do not learn by yourself",
+    "The Rambam explained: a rav must teach for free, so \"make\" means appoint one over the congregation. And Bartenura heard: learn from many teachers, so as not to depend on any one of them",
+    "Both explained it alike: it speaks of hora'ah — if a case comes before you in doubt, ask the rav and remove yourself from the doubt"
+   ],
+   "correct": 0,
+   "distractors": "An attribution swap between the Rambam and what Bartenura heard, a reversal of the 'one rav' reading, and Rabban Gamliel's hora'ah context (1:16)."
+  },
+  {
+   "mishnah": "1:6",
+   "n": 4,
+   "q": "Why does the Mishnah say \"acquire\" (kneh) a friend, but not \"acquire\" a rav?",
+   "tag": "Bartenura",
+   "options": [
+    "A rav may have to be acquired even at a high price, spending money to gain his teaching. But a friend must give his love for free, so \"acquire\" does not apply to him",
+    "A friend is acquired by words of Torah shared with him, while a rav is acquired by the honor shown to him",
+    "\"Acquire\" is used of a friend because acquiring him is what teaches you to judge him to the side of merit",
+    "A friend may have to be acquired even at a high price, spending money to gain his love. But for a rav the word \"acquire\" does not apply, because a rav must teach for free"
+   ],
+   "correct": 3,
+   "distractors": "A full reversal of the two halves, and imports from the other teachings of this Mishnah."
+  },
+  {
+   "mishnah": "1:6",
+   "n": 5,
+   "q": "When does \"judge every person to the side of merit\" apply, and when may a person be judged unfavorably?",
+   "tag": "Bartenura",
+   "options": [
+    "Always: even a person established as a rasha must be judged to the side of merit",
+    "Only for a person established as a tzaddik; a person whose deeds we do not know may be judged unfavorably",
+    "When the matter hangs in the balance: a person whose deeds we do not know — whether he is a tzaddik or a rasha — who did an act that can be judged either way, it is middas chasidus (the way of the pious) to judge him favorably. But a person who is established as a rasha may be judged unfavorably",
+    "It applies in court: while litigants stand before the judge they are in his eyes like resha'im, and afterwards like zakka'in"
+   ],
+   "correct": 2,
+   "distractors": "An always-extension, a reversal of the unknown/established distinction, and Yehudah ben Tabbai's courtroom rule (1:8)."
+  },
+  {
+   "mishnah": "1:7",
+   "n": 1,
+   "q": "Which set correctly gives the three things Nitai the Arbelite said?",
+   "tag": "Mishnah",
+   "options": [
+    "Distance yourself from a bad neighbor; do not befriend a rasha; love work and hate the rabbanus",
+    "Distance yourself from a bad neighbor; do not befriend a rasha (a wicked person); and do not despair of retribution (pur'anus)",
+    "Do not befriend a rasha; do not despair of retribution; and be careful with your words",
+    "Distance yourself from a bad neighbor; do not despair of retribution; and make a fence for the Torah"
+   ],
+   "correct": 1,
+   "distractors": "Set-form: one saying at a time swapped from Shemaya (1:10), Avtalyon (1:11), and the Anshei Knesses HaGedolah (1:1)."
+  },
+  {
+   "mishnah": "1:7",
+   "n": 2,
+   "q": "Why must one distance himself from a bad neighbor?",
+   "tag": "Bartenura",
+   "options": [
+    "So that he does not learn from his deeds; and also so that he is not struck together with him in his downfall — for \"woe to the rasha and woe to his neighbor\"",
+    "So that the bad neighbor does not learn from his deeds and come to rely on him",
+    "Only so that he does not learn from his deeds; there is no danger of being struck together with him",
+    "So that he is not exiled together with him to a place of evil waters"
+   ],
+   "correct": 0,
+   "distractors": "A direction reversal, a half-version dropping the second reason, and Avtalyon's exile (1:11)."
+  },
+  {
+   "mishnah": "1:7",
+   "n": 3,
+   "q": "What parable does Bartenura bring for \"do not befriend a rasha\"?",
+   "tag": "Bartenura",
+   "options": [
+    "It is like a man who enters a perfumer's shop: even though he takes nothing, he still absorbs a good scent and carries it out with him",
+    "It is like a man who enters the house of a tanner and absorbs a good scent and carries it out with him",
+    "It is like a man who enters a perfumer's shop and absorbs a bad smell and carries it out with him",
+    "It is like a man who enters the house of a tanner (bursi): even though he takes nothing from him, he still absorbs a bad smell and carries it out with him"
+   ],
+   "correct": 3,
+   "distractors": "The tanner/perfumer pair are this perek's own two parables (1:7 and 1:4); the other two options cross the shops with the scents."
+  },
+  {
+   "mishnah": "1:7",
+   "n": 4,
+   "q": "What does \"do not despair of retribution\" warn against?",
+   "tag": "Bartenura",
+   "options": [
+    "Do not despair means: a tzaddik who suffers in this world should not give up hope of his reward",
+    "It warns a judge not to despair of examining the witnesses thoroughly",
+    "Do not say: \"This rasha's deeds are succeeding — I will go and attach myself to him, since fortune is smiling on him.\" Rather, know that retribution will come upon him quickly, for his calamity will come suddenly",
+    "Do not attach yourself to a rasha only if he is your neighbor; a rasha who lives far away may be befriended"
+   ],
+   "correct": 2,
+   "distractors": "A subject swap (the suffering tzaddik), Shimon ben Shetach's witness rule (1:9), and a neighbor-qualifier variant on this Mishnah's own first teaching."
+  },
+  {
+   "mishnah": "1:8",
+   "n": 1,
+   "q": "Who received the tradition from Yehoshua ben Perachyah and Nitai the Arbelite?",
+   "tag": "Mishnah",
+   "options": [
+    "Shemaya and Avtalyon",
+    "Yehudah ben Tabbai and Shimon ben Shetach",
+    "Yehoshua ben Perachyah and Nitai the Arbelite themselves, a second time",
+    "Hillel and Shammai"
+   ],
+   "correct": 1,
+   "distractors": "The next pair and a later pair in this perek's chain."
+  },
+  {
+   "mishnah": "1:8",
+   "n": 2,
+   "q": "What are the orchei hadayanim, against whom Yehudah ben Tabbai warned a judge?",
+   "tag": "Mishnah",
+   "options": [
+    "Those who arrange the litigants' cases before the judges",
+    "The witnesses who arrange their testimony before the judges",
+    "The litigants who arrange their own claims without help",
+    "The students who sit at the judges' feet on the ground"
+   ],
+   "correct": 0,
+   "distractors": "Participant swaps from this perek: the witnesses (1:9), the litigants of this Mishnah, and the students at the sages' feet (1:4). Bartenura's 'great judges' reading is deliberately not used here — it belongs to the Bartenura card (question 4), so the layers are not blurred."
+  },
+  {
+   "mishnah": "1:8",
+   "n": 3,
+   "q": "How should a judge view the litigants while they stand before him, and after they leave?",
+   "tag": "Mishnah",
+   "options": [
+    "While the litigants stand before him, they should be in his eyes like zakka'in (innocent); and when they leave his presence, like resha'im (guilty)",
+    "While the litigants stand before him, they should be in his eyes like resha'im; and when they leave, still like resha'im, until the judgment is carried out",
+    "While the litigants stand before him, they should be in his eyes like zakka'in; and when they leave, like zakka'in as well",
+    "While the litigants stand before him, they should be in his eyes like resha'im (guilty); and when they leave his presence, they should be in his eyes like zakka'in (innocent), once they have accepted the judgment upon themselves"
+   ],
+   "correct": 3,
+   "distractors": "A direct reversal of the two stages, an extension variant, and a flattening variant."
+  },
+  {
+   "mishnah": "1:8",
+   "n": 4,
+   "q": "Which set correctly gives Bartenura's three explanations of \"do not make yourself like the orchei hadayanim\"?",
+   "tag": "Bartenura",
+   "options": [
+    "(1) Like the people who arrange the litigants' claims — a person may reveal the judgment to one of the litigants and tell him how to win, if he knows the law is with him; (2) like the great judges — a student before his rav should not speak as if deciding the case; (3) do not make yourself like the great judges, to compel litigants to come to judgment before you",
+    "(1) Like the people who arrange the litigants' claims — one may not reveal the judgment to a litigant, even if the law is with him; (2) like the great judges — a student sitting before his rav should make himself like the great judges and decide the case before him, to sharpen his learning; (3) do not compel litigants to come to judgment before you",
+    "(1) Like the people who arrange and set out the litigants' claims before the judges — a person may not reveal the judgment to one of the litigants and tell him, \"Do such-and-such so that you will win your case,\" even if he knows the law is with him; (2) like the great judges — a student sitting before his rav should not make himself like the great judges, speaking before his rav as if he were deciding the case; (3) (heard from others) do not make yourself like the great judges, to compel litigants to come to judgment before you",
+    "(1) Like the people who arrange the litigants' claims — one may not reveal the judgment to a litigant, even if the law is with him; (2) like the great judges — a student before his rav should not speak as if deciding the case; (3) like the great judges — a judge should compel litigants to come to judgment before him, so that din is increased"
+   ],
+   "correct": 2,
+   "distractors": "Set-form: each wrong set reverses exactly one of Bartenura's three explanations — the permission to coach a litigant, the student's silence, and the ban on compelling litigants."
+  },
+  {
+   "mishnah": "1:8",
+   "n": 5,
+   "q": "Why should litigants be \"like resha'im\" in the judge's eyes while they stand before him?",
+   "tag": "Bartenura",
+   "options": [
+    "So that he examines the witnesses more extensively and interrogates them thoroughly",
+    "So that his heart does not incline toward one of them, saying, \"This man is important — he would not make a false claim\"; for if he says that, he will not be able to see that man's guilt",
+    "So that the litigants fear him and accept the judgment upon themselves",
+    "So that his heart inclines toward the poorer litigant, who cannot arrange his own claim"
+   ],
+   "correct": 1,
+   "distractors": "Imports from Shimon ben Shetach (1:9) and this Mishnah's own second rule, and an inclination reversal."
+  },
+  {
+   "mishnah": "1:9",
+   "n": 1,
+   "q": "What did Shimon ben Shetach say about examining witnesses?",
+   "tag": "Mishnah",
+   "options": [
+    "Be extensive in interrogating the witnesses — examine them thoroughly",
+    "Be brief in interrogating the witnesses, so as not to tire them",
+    "Interrogate only the witnesses of the claimant, not those of the defendant",
+    "Be extensive in warning the witnesses against lying, but ask them few questions"
+   ],
+   "correct": 0,
+   "distractors": "A reversal, a scope variant, and a split variant on 'extensive'."
+  },
+  {
+   "mishnah": "1:9",
+   "n": 2,
+   "q": "What did Shimon ben Shetach warn the judge about his own words, and why?",
+   "tag": "Mishnah",
+   "options": [
+    "Be careful with your words, lest from them they learn the law and evade the judgment",
+    "Speak extensively, so that from your words they learn to speak only truth",
+    "Be careful with your words, lest from them the litigants despair of retribution",
+    "Be careful with your words, lest from them they learn to lie"
+   ],
+   "correct": 3,
+   "distractors": "An object swap (evading judgment), a reversal, and Nitai's retribution (1:7)."
+  },
+  {
+   "mishnah": "1:9",
+   "n": 3,
+   "q": "What must a judge be careful not to say, so that witnesses do not learn to lie from his words?",
+   "tag": "Bartenura",
+   "options": [
+    "He should not say, \"This man is important — he would not make a false claim\"",
+    "He should not reveal the judgment to one of the litigants and tell him, \"Do such-and-such so that you will win your case\"",
+    "He should not say, \"Perhaps the incident happened in such-and-such a way,\" or, \"If the matter had been so, so-and-so would be innocent\" — for from such words the litigant or the witnesses learn to say something that never happened",
+    "He should not say, \"Perhaps these witnesses are lying,\" in the witnesses' hearing"
+   ],
+   "correct": 2,
+   "distractors": "Both wrong sayings are Yehudah ben Tabbai material from 1:8; the last is a subject variant."
+  },
+  {
+   "mishnah": "1:10",
+   "n": 1,
+   "q": "Which set correctly gives the three things Shemaya taught?",
+   "tag": "Mishnah",
+   "options": [
+    "Love work; hate the rabbanus; and befriend the ruling authority, so as to influence it",
+    "Love work; hate the rabbanus (lordship); and do not become known to (draw near to) the ruling authority",
+    "Love peace; pursue peace; and do not become known to the ruling authority",
+    "Love work; do not become known to the ruling authority; and judge every person to the side of merit"
+   ],
+   "correct": 1,
+   "distractors": "Set-form: a reversal of the third teaching, and swaps from Hillel (1:12) and Yehoshua ben Perachyah (1:6)."
+  },
+  {
+   "mishnah": "1:10",
+   "n": 2,
+   "q": "Who were Shemaya and Avtalyon, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "They were righteous converts (geirei tzedek), and they were among the descendants of Sancheriv",
+    "They were among the descendants of Sancheriv, but they were born Jewish — not converts",
+    "They were the last remnants of the Knesses HaGedolah",
+    "They were students of Antigonus, the man of Socho"
+   ],
+   "correct": 0,
+   "distractors": "A convert-status reversal, Shimon HaTzaddik's description (1:2), and a chain swap (1:3)."
+  },
+  {
+   "mishnah": "1:10",
+   "n": 3,
+   "q": "According to Bartenura, why must a person engage in work even if he has enough to live on?",
+   "tag": "Bartenura",
+   "options": [
+    "Even if he has the means to support himself, he must work, because idleness leads to sin",
+    "He need not: the obligation to work applies only to one who lacks the means to support himself",
+    "Because the rabbanus buries those who hold it, and work protects a man from seeking it",
+    "Even if he has the means to support himself, he is obligated to engage in work, because idleness leads to shi'amum (boredom)"
+   ],
+   "correct": 3,
+   "distractors": "A minimal-pair on Bartenura's stated outcome of idleness, a reversal of the obligation, and this Mishnah's own rabbanus teaching."
+  },
+  {
+   "mishnah": "1:10",
+   "n": 4,
+   "q": "What is Bartenura's second explanation of \"hate the rabbanus\"?",
+   "tag": "Bartenura",
+   "options": [
+    "Do not say, \"I am an important man, and it is beneath me to work\" — as Rav said to Rav Kahana: flay a carcass in the market and take your wages",
+    "Distance yourself from the ruling authority, because it has the power to do as it wishes",
+    "Distance yourself from exercising authority over the public, for the rabbanus buries those who hold it",
+    "Seek authority over the public, but exercise it in humility"
+   ],
+   "correct": 2,
+   "distractors": "The first explanation (the next card) used as the same-Mishnah swap, this Mishnah's reshus gloss, and a reversal."
+  },
+  {
+   "mishnah": "1:10",
+   "n": 5,
+   "q": "According to Bartenura's first explanation, why should one \"hate authority\" (usna es harabbanus)?",
+   "tag": "Bartenura",
+   "options": [
+    "Distance yourself from exercising authority over the public, for the rabbanus buries those who hold it",
+    "So that a person not say: 'I am an important man, and it is beneath me to work.' As Rav said to Rav Kahana: flay a carcass in the market and take your wages, and do not say, 'I am a kohen, a great man, and this disgusts me'",
+    "As Rav said to Rav Kahana: proclaim your greatness in the market and refuse lowly work, for a kohen's honor is his protection",
+    "As Shemaya said to Avtalyon: do not become known to the ruling authority, and you will not be put to work"
+   ],
+   "correct": 1,
+   "distractors": "The second explanation (the previous card) as the same-Mishnah swap, a reversal of Rav's words to Rav Kahana, and an attribution swap within the pair."
+  },
+  {
+   "mishnah": "1:10",
+   "n": 6,
+   "q": "Why, according to Bartenura, is authority (serarah) called reshus?",
+   "tag": "Bartenura",
+   "options": [
+    "Because the authority has the reshus (permission) in its hand to do as it wishes",
+    "Because no one may engage in work without the authority's permission (reshus)",
+    "Because the authority grants the judges permission to compel litigants to come to judgment",
+    "Because reshus is a term of pulling and extending (meshichah)"
+   ],
+   "correct": 0,
+   "distractors": "Word-play variants on reshus, the compelling of litigants (1:8), and the nageid gloss of 1:13."
+  },
+  {
+   "mishnah": "1:11",
+   "n": 1,
+   "q": "What did Avtalyon warn the sages, and what chain of harm did he describe?",
+   "tag": "Mishnah",
+   "options": [
+    "Be careful with your words, lest you incur the penalty of exile and be exiled to a place of 'evil waters,' and the disciples who come after you drink and live, and the Name of Heaven become sanctified",
+    "Be careful with your words, lest the heretics (minim) err because of them and you be put to death at once",
+    "Be extensive with your words, so that the disciples who come after you drink deeply of them and live",
+    "Be careful with your words, lest you incur the penalty of exile and be exiled to a place of 'evil waters,' and the disciples who come after you drink and die, and the Name of Heaven become profaned"
+   ],
+   "correct": 3,
+   "distractors": "Outcome reversals on the chain of harm, Bartenura's gloss of this Mishnah (next card), and Shimon ben Shetach's 'be extensive' (1:9) reversed."
+  },
+  {
+   "mishnah": "1:11",
+   "n": 2,
+   "q": "What does Bartenura say \"be careful with your words\" means (in Avtalyon's warning)?",
+   "tag": "Bartenura",
+   "options": [
+    "Do not leave room for the witnesses to learn to lie from your words",
+    "Do not leave room for the litigants to arrange their claims from your words",
+    "Do not leave room for the heretics (minim) to err because of your words",
+    "Do not speak words of Torah except in the presence of sages, never before disciples"
+   ],
+   "correct": 2,
+   "distractors": "The two other 'careful with your words' contexts of this perek: the witnesses (1:9) and the litigants (1:8); plus an audience variant."
+  },
+  {
+   "mishnah": "1:11",
+   "n": 3,
+   "q": "According to Bartenura, what are the 'evil waters' of the place of exile?",
+   "tag": "Bartenura",
+   "options": [
+    "They are the literal bitter waters of the place of exile, which poison the disciples who drink them",
+    "They are a figure for people who present aspects of the Torah not in accordance with halacha; the disciples who come after would understand improper things from your words, drink words of heresy, and die in their sin",
+    "They are a figure for the ruling authority, whose words the disciples are forced to drink",
+    "They are a figure for much conversation, which causes a man evil and brings him to Gehinom"
+   ],
+   "correct": 1,
+   "distractors": "The literal reading of the figure, and imports from the ruling authority (1:10) and much conversation (1:5)."
+  },
+  {
+   "mishnah": "1:11",
+   "n": 4,
+   "q": "Which example does Bartenura give of students misunderstanding their teacher's words?",
+   "tag": "Bartenura",
+   "options": [
+    "Antigonus of Socho told Tzadok and Baitos not to be like servants who serve the master for the sake of receiving a reward; they said it cannot be that a laborer works all day and toils and in the evening receives no reward, and they and their students went out to heresy — they are called Tzedokim and Baitosim to this day",
+    "The witnesses in Shimon ben Shetach's court learned to lie from his words and testified to something that never happened",
+    "Tzadok and Baitos understood Antigonus to permit serving the Master for the sake of a reward, and they founded the Perushim",
+    "Chava increased words before the snake — adding 'do not touch it' — and through this came to sin and ate from the fruit"
+   ],
+   "correct": 0,
+   "distractors": "Shimon ben Shetach's witnesses (1:9), an outcome reversal on Tzadok and Baitos, and Bartenura's Chava example (1:17)."
+  },
+  {
+   "mishnah": "1:12",
+   "n": 1,
+   "q": "Who received the tradition together in this Mishnah, and from whom?",
+   "tag": "Mishnah",
+   "options": [
+    "Hillel and Shammai received it from Yehudah ben Tabbai and Shimon ben Shetach",
+    "Rabban Gamliel and his son Shimon received it from Hillel and Shammai",
+    "Hillel received it from Shemaya alone, and Shammai from Avtalyon alone, each separately",
+    "Hillel and Shammai received it from them — from Shemaya and Avtalyon"
+   ],
+   "correct": 3,
+   "distractors": "The pair two links earlier in the chain, a next-generation swap (1:16–17), and a split-reception variant."
+  },
+  {
+   "mishnah": "1:12",
+   "n": 2,
+   "q": "What did Hillel teach about being a disciple of Aharon?",
+   "tag": "Mishnah",
+   "options": [
+    "Be of the disciples of Aharon: love peace and pursue peace, love people, and draw them close to the sages",
+    "Be of the disciples of Aharon: love work and hate the rabbanus, love people, and draw them close to the Torah",
+    "Be of the disciples of Aharon: love peace and pursue peace, love people (habriyos), and draw them close to the Torah",
+    "Be of the disciples of Aharon: love peace, love people, and distance yourself from a bad neighbor"
+   ],
+   "correct": 2,
+   "distractors": "An object swap (sages for Torah), and imports from Shemaya (1:10) and Nitai (1:7)."
+  },
+  {
+   "mishnah": "1:12",
+   "n": 3,
+   "q": "How, according to Bartenura (from Avos deRabbi Nosson), did Aharon make peace between two people who were quarreling?",
+   "tag": "Bartenura",
+   "options": [
+    "He would bring the two men together and rebuke each one in the other's presence, until each apologized to the other",
+    "He would go to each one without the other's knowledge and say to him: 'See how your fellow regrets and beats himself over having sinned against you, and he told me to come to you so that you will forgive him.' As a result, when they met each other, they would kiss each other",
+    "He would go to each one and say: 'Your fellow has already forgiven you completely; he asks only that you meet him halfway'",
+    "He would send each one a gift in the other's name, so that their hearts softened toward each other"
+   ],
+   "correct": 1,
+   "distractors": "A method reversal (public rebuke), a message variant (forgiveness already granted), and a gift variant."
+  },
+  {
+   "mishnah": "1:12",
+   "n": 4,
+   "q": "How did Aharon draw people close to the Torah, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "When he knew of a man who had committed a sin, he would befriend him and show him a cheerful face; that man would be ashamed and say, 'If this righteous man knew my evil deeds, how much he would distance himself from me' — and through this he would return to the good",
+    "When he knew of a man who had committed a sin, he would rebuke him in public until he was ashamed and returned to the good",
+    "When he knew of a man who had committed a sin, he would befriend him and show him a cheerful face; the man would say, 'This righteous man surely knows my evil deeds and loves me anyway' — and through this he would return to the good",
+    "When he knew of a man who had committed a sin, he would distance himself from him completely, until the man repented of his own accord"
+   ],
+   "correct": 0,
+   "distractors": "A method reversal, a reasoning reversal (the sinner assumes Aharon does NOT know — the distractor has him assume Aharon knows), and a distancing reversal."
+  },
+  {
+   "mishnah": "1:13",
+   "n": 1,
+   "q": "What does \"nageid shma, aveid shmeih\" mean, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "One whose name is spread far through Torah learning will quickly gain an even greater name, for Torah raises those who hold it",
+    "Nageid means a crown: one who wears the crown of fame will quickly lose it and pass from the world",
+    "One whose name is extended through wealth will be gathered to his people and die before his time",
+    "One whose name is spread far through serarah and rabbanus will quickly lose his name, for rabbanus buries those who hold it. Nageid is a term of pulling/extending (meshichah)"
+   ],
+   "correct": 3,
+   "distractors": "A domain-and-outcome reversal, the taga gloss (question 4 of this Mishnah), and the ye'aseif reading of the next card."
+  },
+  {
+   "mishnah": "1:13",
+   "n": 2,
+   "q": "According to Bartenura, what happens to one who does not add to his learning (ud'lo mosif)?",
+   "tag": "Bartenura",
+   "options": [
+    "He is katala chayav (liable to death), for not adding to one's learning is worse than not learning at all",
+    "His name will quickly be lost, for rabbanus buries those who hold it",
+    "What he already learned will cease (yaseif) from his mouth and he will forget his learning. And some read it ye'aseif — he will be gathered to his people and die before his time",
+    "What he already learned will remain with him, but he will receive no reward for it"
+   ],
+   "correct": 2,
+   "distractors": "The next card's ruling with its comparison reversed, the nageid shma gloss (previous card), and a consequence variant."
+  },
+  {
+   "mishnah": "1:13",
+   "n": 3,
+   "q": "Why, according to Bartenura, is one who does not learn at all (ud'lo yaleif) called katala chayav?",
+   "tag": "Bartenura",
+   "options": [
+    "Because not adding is worse than not learning; therefore he is 'liable to death'",
+    "Because not learning is worse than not adding; therefore he is 'liable to death' — meaning, it would be fitting that they kill him",
+    "Because he makes use of the crown of Torah the way a man uses his utensils",
+    "Because he despairs of retribution (pur'anus) and attaches himself to a rasha"
+   ],
+   "correct": 1,
+   "distractors": "A reversal of Bartenura's comparison, the taga explanation (next card), and Nitai's teaching (1:7)."
+  },
+  {
+   "mishnah": "1:13",
+   "n": 4,
+   "q": "What is the taga in \"one who makes use of the crown passes away,\" according to Bartenura's main explanation?",
+   "tag": "Bartenura",
+   "options": [
+    "The crown of Torah: one who makes use of the crown of Torah the way a man uses his utensils passes and departs from the world. Taga in the language of Yishmael means a crown",
+    "The crown of the kingdom: one who makes use of royal authority for his own needs passes and departs from the world",
+    "His name: one who extends (nageid) his name through rabbanus passes and departs from the world",
+    "The crown of kehunah: one who makes use of the priesthood's crown the way a man uses his utensils passes from the world"
+   ],
+   "correct": 0,
+   "distractors": "Crown swaps (kingdom, kehunah) and the nageid shma gloss of this Mishnah's first card."
+  },
+  {
+   "mishnah": "1:14",
+   "n": 1,
+   "q": "Which set correctly gives the three statements Hillel made in this Mishnah?",
+   "tag": "Mishnah",
+   "options": [
+    "\"Make your Torah fixed (keva); say little and do much; and receive every person with a pleasant countenance\"",
+    "\"If I am not for me, who will be for me? And if not in this world, in which world? And if not now, when?\"",
+    "\"When I am for myself alone, what am I? And if I am not for me, who will be for me? And if not now, when?\"",
+    "\"If I am not for me, who will be for me? And when I am for myself alone, what am I? And if not now, when?\""
+   ],
+   "correct": 3,
+   "distractors": "Set-form: Shammai's set (1:15), a middle-clause substitution, and an order swap of the first two clauses."
+  },
+  {
+   "mishnah": "1:14",
+   "n": 2,
+   "q": "According to Bartenura, what does \"If I am not for me, who will be for me\" mean?",
+   "tag": "Bartenura",
+   "options": [
+    "If I do not earn merit for myself, my rav will earn merit on my behalf",
+    "If I do not judge myself to the side of merit, who will judge me to the side of merit?",
+    "If I do not earn merit for myself, who will earn merit on my behalf?",
+    "If I do not acquire a friend for myself, who will acquire one for me?"
+   ],
+   "correct": 2,
+   "distractors": "An agent swap (the rav), and Yehoshua ben Perachyah's other two teachings (1:6)."
+  },
+  {
+   "mishnah": "1:14",
+   "n": 3,
+   "q": "According to Bartenura, what does \"and when I am for myself alone, what am I\" add?",
+   "tag": "Bartenura",
+   "options": [
+    "Even if I have earned merit for myself, that merit fully discharges everything I am obligated to do",
+    "Even if I have earned merit for myself, what is that merit, and what is it counted, against what I am obligated to do?",
+    "When I am alone I am nothing, because a person cannot learn Torah by himself",
+    "After death it is impossible to earn any more merit — so a man must act in this world"
+   ],
+   "correct": 1,
+   "distractors": "A reversal of the merit's sufficiency, the Rambam's 'do not learn by yourself' (1:6), and the next card's first explanation."
+  },
+  {
+   "mishnah": "1:14",
+   "n": 4,
+   "q": "Bartenura gives two explanations of \"If not now, when?\" — which set correctly gives them?",
+   "tag": "Bartenura",
+   "options": [
+    "(1) After death it is impossible to earn any more merit — so 'now' means in this world; (2) 'now' means in the days of youth, for perhaps in the days of old age it will not come to hand",
+    "(1) After death it is impossible to earn any more merit — so 'now' means in this world; (2) 'now' means in the days of old age, when a man finally has leisure from his work",
+    "(1) After death a man can still earn merit through the deeds of his children — so 'now' means whenever his name lives on; (2) 'now' means in the days of youth",
+    "(1) 'Now' means while the litigants stand before the judge, for then they are like resha'im; (2) 'now' means in the days of youth"
+   ],
+   "correct": 0,
+   "distractors": "Set-form: each wrong set keeps one explanation and reverses or replaces the other (old-age leisure, posthumous merit, Yehudah ben Tabbai's courtroom rule of 1:8)."
+  },
+  {
+   "mishnah": "1:15",
+   "n": 1,
+   "q": "Which set correctly gives the three things Shammai taught?",
+   "tag": "Mishnah",
+   "options": [
+    "\"If I am not for me, who will be for me? And when I am for myself alone, what am I? And if not now, when?\"",
+    "Make your Torah fixed (keva); say much and do much; and receive every person with a pleasant countenance",
+    "Say little and do much; receive every person with a pleasant countenance; and love peace and pursue peace",
+    "Make your Torah fixed (keva); say little and do much; and receive every person with a pleasant countenance"
+   ],
+   "correct": 3,
+   "distractors": "Set-form: Hillel's set (1:14), a reversal inside the second teaching, and Hillel's disciple-of-Aharon teaching (1:12)."
+  },
+  {
+   "mishnah": "1:15",
+   "n": 2,
+   "q": "According to Bartenura, what does \"make your Torah fixed (keva)\" require in practice?",
+   "tag": "Bartenura",
+   "options": [
+    "Your main occupation by day and by night should be work, and when you are weary from work, learn Torah in your free time",
+    "Set one fixed hour each day for Torah, and let your main occupation be work",
+    "Your main occupation by day and by night should be Torah, and when you are weary from learning, do work — not that your main occupation be work and you engage in Torah only when you are free from work",
+    "Love work and engage in it even if you have enough to live on, for idleness leads to boredom"
+   ],
+   "correct": 2,
+   "distractors": "Bartenura's own negated reading used as the reversal, a fixed-hour variant, and Shemaya's work teaching (1:10)."
+  },
+  {
+   "mishnah": "1:15",
+   "n": 3,
+   "q": "Whose example does Bartenura cite for \"say little and do much\"?",
+   "tag": "Bartenura",
+   "options": [
+    "Avraham our father: he first promised a tender and good calf, and in the end he served only a morsel of bread",
+    "Avraham our father: he first said, \"and I will take a morsel of bread,\" and in the end he took a tender and good calf",
+    "Aharon: he said little to the man who had sinned, and befriended him until he returned to the good",
+    "Moshe: he said \"the great, the mighty and the awesome God,\" and the crown was restored to its former state"
+   ],
+   "correct": 1,
+   "distractors": "A reversal of Avraham's promise and deed, and swaps to Aharon (1:12) and the crown of 1:1."
+  },
+  {
+   "mishnah": "1:15",
+   "n": 4,
+   "q": "According to Bartenura, what is counted for a person who gives to his guests with his face \"buried in the ground\"?",
+   "tag": "Bartenura",
+   "options": [
+    "Even if he gave all the gifts in the world, it is counted for him as if he had given nothing",
+    "Even if he gave all the gifts in the world, it is counted for him double, for the giving itself is what matters",
+    "If he gave only a morsel of bread with a pleasant countenance, it is counted for him as a tender and good calf",
+    "He is counted among those who cause evil to themselves and in the end inherit Gehinom"
+   ],
+   "correct": 0,
+   "distractors": "A reversal, the previous card's Avraham example inverted, and Yose ben Yochanan's consequence (1:5)."
+  },
+  {
+   "mishnah": "1:16",
+   "n": 1,
+   "q": "Which set correctly gives the three things Rabban Gamliel taught?",
+   "tag": "Mishnah",
+   "options": [
+    "Make for yourself a rav; acquire for yourself a friend; and judge every person to the side of merit",
+    "Make for yourself a rav; remove yourself from doubt; and tithe frequently by estimation, so as to be generous",
+    "Make for yourself a rav; acquire for yourself a friend; and do not frequently tithe by estimation",
+    "Make for yourself a rav (teacher); remove yourself from doubt; and do not frequently tithe by estimation"
+   ],
+   "correct": 3,
+   "distractors": "Set-form: Yehoshua ben Perachyah's set (1:6), a reversal of the tithing clause, and a one-item swap from 1:6."
+  },
+  {
+   "mishnah": "1:16",
+   "n": 2,
+   "q": "According to Bartenura, in what context does Rabban Gamliel say \"make for yourself a rav and remove yourself from doubt\"?",
+   "tag": "Bartenura",
+   "options": [
+    "It speaks of learning: take for yourself one rav and learn from him always — do not learn today from one and tomorrow from another",
+    "It speaks of appointing a rav over the congregation, even if he is not fit to be your rav",
+    "It speaks of hora'ah (giving rulings): if a case comes before you and you are in doubt about it, make for yourself a rav and remove yourself from the doubt — do not decide it by yourself alone",
+    "It speaks of tithing: before estimating a tithe, consult a rav and remove yourself from doubt"
+   ],
+   "correct": 2,
+   "distractors": "Both of Bartenura's readings on Yehoshua ben Perachyah's identical words (1:6) used as context swaps, and this Mishnah's own tithing clause."
+  },
+  {
+   "mishnah": "1:16",
+   "n": 3,
+   "q": "What did Rava do when a doubtful treifa (possibly unfit animal) was brought before him, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "He would decide the doubtful treifa by himself, so that the whole responsibility would rest on him alone",
+    "He would gather all the slaughterers of Mata Machsia, saying: 'So that a splinter of the beam will reach us all' — sharing the responsibility for the ruling",
+    "He would gather all the slaughterers of Mata Machsia and have them tithe the animal by estimation",
+    "He would send the doubtful treifa to Rabban Gamliel, who would make for himself a rav"
+   ],
+   "correct": 1,
+   "distractors": "A reversal (sole responsibility), this Mishnah's tithing teaching, and a chain variant."
+  },
+  {
+   "mishnah": "1:16",
+   "n": 4,
+   "q": "Why, according to Bartenura, is one who tithes by estimation not spared from kilkulah (disorder)?",
+   "tag": "Bartenura",
+   "options": [
+    "If he gives less than he should, his tithes are in order but his produce is disordered; and if he gives more than he should, his produce is in order but his tithes are disordered",
+    "If he gives less than he should, his produce is in order but his tithes are disordered; and if he gives more than he should, his tithes are in order but his produce is disordered",
+    "Whether he gives less or more, both his tithes and his produce are in order, since his intention was for the mitzvah",
+    "If he gives less than he should, he has taken from the Levi; and if he gives more, he has taken from the Kohen"
+   ],
+   "correct": 0,
+   "distractors": "A minimal-pair swap of the two outcomes, a flattening variant, and a victim-swap variant."
+  },
+  {
+   "mishnah": "1:17",
+   "n": 1,
+   "q": "What did Shimon, the son of Rabban Gamliel, say he had learned from growing up among the sages?",
+   "tag": "Mishnah",
+   "options": [
+    "All my days I grew up among the sages, and I found nothing better for the body than words of Torah; and the main thing is study, not action; and whoever increases words brings merit",
+    "I found nothing better for the body than silence; and the main thing is not study but action; and whoever increases students brings blessing",
+    "I found nothing better for the body than silence; and whoever increases words brings sin; and make a fence for the Torah",
+    "All my days I grew up among the sages, and I found nothing better for the body than silence; and the main thing is not study but action; and whoever increases words brings sin"
+   ],
+   "correct": 3,
+   "distractors": "Clause reversals, and swaps from the Anshei Knesses HaGedolah's sayings (1:1)."
+  },
+  {
+   "mishnah": "1:17",
+   "n": 2,
+   "q": "To whom does Bartenura apply \"I found nothing better for the body than silence\"?",
+   "tag": "Bartenura",
+   "options": [
+    "To a judge who hears the litigants' claims and remains silent until they leave his presence",
+    "To a witness who hears a false claim and remains silent",
+    "To one who hears his disgrace (is insulted) and remains silent",
+    "To one who hears words of heresy (minim) and remains silent"
+   ],
+   "correct": 2,
+   "distractors": "Other silent figures of this perek: Yehudah ben Tabbai's judge (1:8), Shimon ben Shetach's witnesses (1:9), Avtalyon's heretics (1:11)."
+  },
+  {
+   "mishnah": "1:17",
+   "n": 3,
+   "q": "According to Bartenura, why is action — not study — the main thing, even regarding Torah teaching?",
+   "tag": "Bartenura",
+   "options": [
+    "For midrash, the main receiving of reward is for the study itself, since there is no greater measure than exposition of Torah",
+    "Even for midrash, exposition and discussion of Torah — than which there is no greater measure — the main receiving of reward is for the action; and one who teaches but does not practice would have been better off had he been silent and not taught",
+    "One who teaches but does not practice is rewarded in full for his teaching, and his failure to practice is a separate account",
+    "Action is the main thing only in monetary matters; in Torah teaching, study is the main thing"
+   ],
+   "correct": 1,
+   "distractors": "Two reversals of Bartenura's reward rule and a scope variant."
+  },
+  {
+   "mishnah": "1:17",
+   "n": 4,
+   "q": "Which example does Bartenura give of increasing words bringing sin?",
+   "tag": "Bartenura",
+   "options": [
+    "Chava increased words: she said, 'God said: Do not eat from it and do not touch it,' adding touching, which she had not been forbidden. The snake pushed her until she touched it and said to her, 'Just as there is no death for touching, so there is no death for eating' — and through this she came to sin, and ate from the fruit",
+    "Tzadok and Baitos increased their teacher Antigonus's words, and they and their students went out to heresy",
+    "Chava decreased words: she omitted 'do not touch it' from what God said, and so the snake was able to persuade her to eat",
+    "The witnesses before Shimon ben Shetach increased words, and from the judge's words they learned to lie"
+   ],
+   "correct": 0,
+   "distractors": "Bartenura's other misunderstanding example (1:11), a reversal of Chava's addition, and Shimon ben Shetach's witnesses (1:9)."
+  },
+  {
+   "mishnah": "1:18",
+   "n": 1,
+   "q": "Which set correctly gives the three things on which the world stands, according to Rabban Shimon ben Gamliel, and his proof-verse?",
+   "tag": "Mishnah",
+   "options": [
+    "On the Torah, on the avodah (the Temple service), and on gemilus chasadim (acts of kindness) — as it is said: 'Truth and judgment of peace shall you judge in your gates'",
+    "On din, on emes, and on shalom — as it is said: 'Be deliberate in judgment, and make a fence for the Torah'",
+    "On din, on emes, and on rachamim (mercy) — as it is said: 'Truth and judgment of peace shall you judge in your gates'",
+    "On din (judgment), on emes (truth), and on shalom (peace) — as it is said (Zechariah 8): 'Truth and judgment of peace shall you judge in your gates'"
+   ],
+   "correct": 3,
+   "distractors": "Set-form: Shimon HaTzaddik's 'world stands' set (1:2) under this verse, a verse swap from 1:1, and a one-member swap (rachamim for shalom)."
+  },
+  {
+   "mishnah": "1:18",
+   "n": 2,
+   "q": "How does Bartenura explain \"the world stands\" in this Mishnah, and how does it differ from the earlier Mishnah (1:2)?",
+   "tag": "Bartenura",
+   "options": [
+    "It means exactly what was stated above: the very existence of the world depends on these three things",
+    "It refers back to the three things of Shimon HaTzaddik — Torah, avodah and gemilus chasadim",
+    "It means that the settlement of people is sustained — this is not like \"the world stands\" stated above (by Shimon HaTzaddik)",
+    "\"The world stands\" here means the court stands firm, acquitting the innocent and convicting the guilty"
+   ],
+   "correct": 2,
+   "distractors": "An identity variant (no difference), the 1:2 set itself, and the next card's gloss on din."
+  },
+  {
+   "mishnah": "1:18",
+   "n": 3,
+   "q": "What does \"on judgment\" (hadin) mean, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "To view the litigants as resha'im while they stand before you, and as zakka'in once they leave",
+    "To acquit the innocent and to convict the guilty",
+    "To be extensive in interrogating the witnesses",
+    "To convict the guilty and also the innocent, when peace between kingdoms requires it"
+   ],
+   "correct": 1,
+   "distractors": "Yehudah ben Tabbai's courtroom rules (1:8), Shimon ben Shetach's interrogation (1:9), and a reversal."
+  },
+  {
+   "mishnah": "1:18",
+   "n": 4,
+   "q": "What does \"on truth\" (ha'emes) mean, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "That a man should not lie to his fellow",
+    "That a man should not add words to what God said, as Chava did",
+    "That the judge should not reveal the judgment to one of the litigants",
+    "That a man must speak the truth in court, though in ordinary dealings he may bend it for peace"
+   ],
+   "correct": 0,
+   "distractors": "Bartenura's Chava gloss (1:17), Yehudah ben Tabbai's first explanation (1:8), and a scope variant."
+  },
+  {
+   "mishnah": "1:18",
+   "n": 5,
+   "q": "What does \"on peace\" (hashalom) mean, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Peace between a man and his fellow only — not between kingdoms",
+    "Peace between the sages and the disciples who come after them",
+    "Loving peace and pursuing peace, as the disciples of Aharon do",
+    "Peace between kingdoms, and between a man and his fellow"
+   ],
+   "correct": 3,
+   "distractors": "A scope narrowing, Avtalyon's disciples (1:11), and Hillel's disciple-of-Aharon teaching (1:12)."
+  }
+ ]
+}

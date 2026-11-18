@@ -1,0 +1,219 @@
+{
+ "perek": 5,
+ "mishnayos": {
+  "1": [
+   {
+    "tag": "Mishnah",
+    "q": "With what frame of mind must one stand to daven?",
+    "a": "Only מִתּוֹךְ כֹּבֶד רֹאשׁ — with submission and awe (הַכְנָעָה וּמוֹרָא, in Bartenura's words).",
+    "evidence": "אין עומדין להתפלל אלא מתוך כבד ראש"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What did the חֲסִידִים הָרִאשׁוֹנִים do?",
+    "a": "They waited one hour (שָׁעָה אַחַת) and then davened, to direct their hearts to הַמָּקוֹם.",
+    "evidence": "חסידים הראשונים היו שוהים שעה אחת ומתפללים כדי שיכונו את לבם למקום"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "If the king greets someone in the middle of תְּפִלָּה?",
+    "a": "Even if the king greets him, he should not answer him.",
+    "evidence": "אפלו המלך שואל בשלומו לא ישיבנו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Does the rule about not answering a king apply to every king?",
+    "a": "No — Bartenura: it applies specifically to a king of Yisrael. For an idol-worshipping king, one does interrupt, so that he not kill him.",
+    "evidence": "ודוקא מלך ישראל אבל מלך עובד כוכבים פוסק שלא יהרגנו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "If a snake is wrapped around his heel?",
+    "a": "וַאֲפִלּוּ נָחָשׁ כָּרוּךְ עַל עֲקֵבוֹ, לֹא יַפְסִיק — he should not interrupt.",
+    "evidence": "ואפלו נחש כרוך על עקבו לא יפסיק"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Does the rule about not interrupting apply to any creature wrapped around his heel?",
+    "a": "No — Bartenura: specifically a snake, which most of the time does not bite. But a scorpion or a viper — creatures that certainly bite and kill — one does interrupt.",
+    "evidence": "דוקא נחש שרב פעמים אינו נושך אבל עקרב או אפעה מן הדברים שודאי נושכים וממיתים פוסק"
+   }
+  ],
+  "2": [
+   {
+    "tag": "Mishnah",
+    "q": "Where do we mention גְּבוּרוֹת גְּשָׁמִים (the power of rain)?",
+    "a": "In the בְּרָכָה of תְּחִיַּת הַמֵּתִים.",
+    "evidence": "מזכירין גבורות גשמים בתחית המתים"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why is מַשִּׁיב הָרוּחַ וּמוֹרִיד הַגֶּשֶׁם called גְּבוּרוֹת גְּשָׁמִים?",
+    "a": "Bartenura: it is not a request but a mention and praise (הַזְכָּרָה וָשֶׁבַח). And the rains are one of the gevuros of the Holy One, blessed be He — “Who does great things beyond inquiry, Who gives rain on the face of the earth” (Iyov 5) — so they are called gevuros geshamim.",
+    "evidence": "משיב הרוח שאינו לשון בקשה אלא לשון הזכרה ושבח ומפני שהגשמים אחת מגבורותיו של הקדוש ברוך הוא"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Where do we request rain (שׁוֹאֲלִין הַגְּשָׁמִים)?",
+    "a": "In בִּרְכַּת הַשָּׁנִים.",
+    "evidence": "ושואלין הגשמים בברכת השנים"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why was the request for rain placed in בִּרְכַּת הַשָּׁנִים?",
+    "a": "Bartenura: because rain is parnasa (sustenance), its request was fixed in the beracha of parnasa.",
+    "evidence": "מתוך שהן פרנסה קבעו שאלתן בברכת פרנסה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Where is הַבְדָּלָה said in the עֲמִידָה (the Tanna Kamma)?",
+    "a": "In חוֹנֵן הַדָּעַת.",
+    "evidence": "והבדלה בחונן הדעת"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, which opinion is followed for where הַבְדָּלָה is said?",
+    "a": "The Tanna Kamma — havdalah, said on motzei Shabbos, is said in חוֹנֵן הַדָּעַת (וְכֵן הֲלָכָה). Bartenura cites the Yerushalmi: it was placed in the beracha of knowledge because if there is no daas (knowledge), how can there be havdalah (distinction)?",
+    "evidence": "מפני מה תקנו הבדלה בחונן הדעת שאם אין דעה הבדלה מנין וכן הלכה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבִּי עֲקִיבָא say about הַבְדָּלָה?",
+    "a": "It is said as a separate fourth בְּרָכָה (בְּרָכָה רְבִיעִית בִּפְנֵי עַצְמָהּ).",
+    "evidence": "רבי עקיבא אומר אומרה ברכה רביעית בפני עצמה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבִּי אֱלִיעֶזֶר say about הַבְדָּלָה?",
+    "a": "It is said in הוֹדָאָה (the מוֹדִים blessing).",
+    "evidence": "רבי אליעזר אומר בהודאה"
+   }
+  ],
+  "3": [
+   {
+    "tag": "Mishnah",
+    "q": "One who says 'עַל קַן צִפּוֹר יַגִּיעוּ רַחֲמֶיךָ' (Your mercy reaches the bird's nest) — what do we do?",
+    "a": "מְשַׁתְּקִין אוֹתוֹ — we silence him.",
+    "evidence": "האומר על קן צפור יגיעו רחמיך ועל טוב יזכר שמך מודים מודים משתקין אותו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why is one who says 'עַל קַן צִפּוֹר יַגִּיעוּ רַחֲמֶיךָ' silenced?",
+    "a": "Bartenura: because he makes the measures of the Holy One, blessed be He, into mercy — when they are nothing but decrees of a King upon His servants.",
+    "evidence": "שעושה מדותיו של הקדוש ברוך הוא רחמים והן אינן אלא גזרות מלך על עבדיו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "One who says 'עַל טוֹב יִזָּכֵר שְׁמֶךָ' (may Your name be mentioned for the good)?",
+    "a": "We silence him.",
+    "evidence": "האומר על קן צפור יגיעו רחמיך ועל טוב יזכר שמך מודים מודים משתקין אותו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why is one who says 'עַל טוֹב יִזָּכֵר שְׁמֶךָ' silenced?",
+    "a": "Bartenura: it implies that we thank Him for His goodness but do not thank Him for the bad — yet we are obligated to bless over the bad just as we bless over the good.",
+    "evidence": "משמע על טובתך נודה לך ועל הרע לא נודה והרי אנו חיבין לברך על הרעה כשם שמברכין על הטובה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "One who says 'מוֹדִים מוֹדִים' (repeating 'we thank')?",
+    "a": "We silence him.",
+    "evidence": "האומר על קן צפור יגיעו רחמיך ועל טוב יזכר שמך מודים מודים משתקין אותו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why is one who says 'מוֹדִים מוֹדִים' silenced?",
+    "a": "Bartenura: because it appears as though he accepts upon himself two deities. (Bartenura adds, from the Yerushalmi: this is in a tzibbur; for an individual, the doubled words are tachanunim — supplications.)",
+    "evidence": "דמחזי כמקבל עליו שתי אלוהות"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "If the שְׁלִיחַ צִבּוּר (הָעוֹבֵר לִפְנֵי הַתֵּיבָה) erred — what happens?",
+    "a": "Another should go up in his place, and he should not decline (לֹא יְהֵא סָרְבָן) at that time.",
+    "evidence": "העובר לפני התיבה וטעה יעבר אחר תחתיו ולא יהא סרבן באותה שעה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why must the replacement not refuse, when others asked to go before the ark usually refuse the first time?",
+    "a": "Bartenura: others who go down before the ark are expected to refuse once; but this one must not refuse when they tell him “go down,” because it is a disgrace for the tefillah to stand interrupted for so long.",
+    "evidence": "כדרך שאר יורדים לפני התבה שצריך לסרב פעם ראשונה אבל זה לא יסרב כשאומרים לו לך רד לפי שגנאי הוא שתהא התפלה מפסקת כל כך"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "From where does the replacement begin?",
+    "a": "From the beginning of the בְּרָכָה in which the first one erred.",
+    "evidence": "מנין הוא מתחיל מתחלת הברכה שטעה בה"
+   }
+  ],
+  "4": [
+   {
+    "tag": "Mishnah",
+    "q": "Does the שְׁלִיחַ צִבּוּר answer אָמֵן after the כֹּהֲנִים?",
+    "a": "No — מִפְּנֵי הַטֵּרוּף: because his mind may be thrown into confusion and he may err.",
+    "evidence": "העובר לפני התיבה לא יענה אחר הכהנים אמן מפני הטרוף"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is the confusion (הַטֵּרוּף) that Bartenura describes?",
+    "a": "Bartenura: that his mind be thrown off and he err — because the shaliach tzibbur must begin the next beracha and call out the words to the kohanim word by word; if he answers amen, he cannot concentrate, return to his tefillah quickly, and begin the beracha as he should.",
+    "evidence": "שלא תטרף דעתו ויטעה לפי ששליח צבור הוא צריך להתחיל ברכה שניה ולהקרות להן מלה במלה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "If the שְׁלִיחַ צִבּוּר is the only כֹּהֵן there — does he do נְשִׂיאַת כַּפַּיִם?",
+    "a": "No — he does not lift his hands.",
+    "evidence": "ואם אין שם כהן אלא הוא לא ישא את כפיו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "When may he lift his hands after all?",
+    "a": "If he is confident he can lift his hands and return to his תְּפִלָּה, he may.",
+    "evidence": "ואם הבטחתו שהוא נושא את כפיו וחוזר לתפלתו רשאי"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does the Mishnah mean by 'if his הַבְטָחָתוֹ (his assurance)'?",
+    "a": "Bartenura: if he is confident that his mind will not be confused by the awe of the congregation (אֵימַת הַצִּבּוּר).",
+    "evidence": "כלומר אם בטוח הוא שלא תהא דעתו מטרפת מאימת הצבור"
+   }
+  ],
+  "5": [
+   {
+    "tag": "Mishnah",
+    "q": "One who davened and made a mistake — what does it indicate?",
+    "a": "סִימָן רַע לוֹ — it is a bad sign for him.",
+    "evidence": "המתפלל וטעה סימן רע לו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "If the one who erred was the שְׁלִיחַ צִבּוּר?",
+    "a": "It is a bad sign for those who sent him, because שְׁלוּחוֹ שֶׁל אָדָם כְּמוֹתוֹ (a person's agent is like himself).",
+    "evidence": "ואם שליח צבור הוא סימן רע לשולחיו מפני ששלוחו של אדם כמותו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What would רַבִּי חֲנִינָא בֶּן דּוֹסָא say after praying for the sick?",
+    "a": "'This one will live and this one will die.'",
+    "evidence": "אמרו עליו על רבי חנינא בן דוסא כשהיה מתפלל על החולים ואומר זה חי וזה מת"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "How did רַבִּי חֲנִינָא בֶּן דּוֹסָא know?",
+    "a": "If his prayer was fluent in his mouth (שְׁגוּרָה בְּפִי), he knew it was accepted; if not, he knew it was rejected (מְטֹרָף).",
+    "evidence": "אם שגורה תפלתי בפי יודע אני שהוא מקבל ואם לאו יודע אני שהוא מטרף"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does שְׁגוּרָה mean, according to Bartenura?",
+    "a": "Arranged in order in my mouth, flowing smoothly, and I do not stumble in it.",
+    "evidence": "סדורה בפי במרוצה ואיני נכשל בה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does מְטֹרָף mean here, according to Bartenura?",
+    "a": "Two explanations: (1) the sick man is מטורף — torn away and rejected — as in “אַךְ טָרֹף טֹרָף” (Bereishis 44); (2) another explanation, from the Gemara: his tefillah is thrown back in his face — the prayer prayed for him is cast off and not accepted.",
+    "evidence": "שהחולה מטרף כמו אך טרף טרף"
+   }
+  ]
+ }
+}

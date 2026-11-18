@@ -1,0 +1,309 @@
+{
+ "perek": 8,
+ "mishnayos": {
+  "1": [
+   {
+    "tag": "Mishnah",
+    "q": "What subject does Perek 8 open with?",
+    "a": "אֵלּוּ דְבָרִים שֶׁבֵּין בֵּית שַׁמַּאי וּבֵית הִלֵּל בַּסְּעֻדָּה — disputes of בֵּית שַׁמַּאי and בֵּית הִלֵּל about the meal.",
+    "evidence": "אלו דברים שבין בית שמאי ובית הלל בסעדה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "In קִדּוּשׁ, what does בֵּית שַׁמַּאי bless first?",
+    "a": "First the day (הַיּוֹם), then the wine.",
+    "evidence": "בית שמאי אומרים מברך על היום ואחר כך מברך על היין"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why does בֵּית שַׁמַּאי bless the day first?",
+    "a": "The day was sanctified first, and only afterward does the wine come onto the table because of the day — just as the day came first in entering, so it comes first in blessing.",
+    "evidence": "שתחלה קדש היום ואחר כך בא היין על השלחן בשביל היום"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "In קִדּוּשׁ, what does בֵּית הִלֵּל bless first?",
+    "a": "First the wine, then the day.",
+    "evidence": "ובית הלל אומרים מברך על היין ואחר כך מברך על היום"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why does בֵּית הִלֵּל bless the wine first?",
+    "a": "The wine — or the bread, for one who makes kiddush on bread — is what brings about the kiddush of the day: if he has no wine or bread, he does not make kiddush at all.",
+    "evidence": "שהיין או הפת גורמים לקדוש היום שאם אין לו יין או פת לא יקדש"
+   }
+  ],
+  "2": [
+   {
+    "tag": "Mishnah",
+    "q": "What does בֵּית שַׁמַּאי say about washing hands and the cup?",
+    "a": "First wash the hands (נוֹטְלִין לַיָּדַיִם), then mix the cup (מוֹזְגִין אֶת הַכּוֹס).",
+    "evidence": "בית שמאי אומרים נוטלין לידים ואחר כך מוזגין את הכוס"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why does בֵּית שַׁמַּאי require washing the hands before the cup is mixed?",
+    "a": "Hands before washing are a sheini letumah and make liquids a techilah; those liquids would make the back of the cup tamei. Beis Shammai hold it is forbidden to use a cup whose back is tamei, even though its inside was not made tamei — so the hands are washed first, before any liquid on the cup's back can become tamei from them.",
+    "evidence": "וסברי בית שמאי אסור להשתמש בכוס שאחוריו טמאות אף על פי שלא נטמא תוכו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does בֵּית הִלֵּל say about washing hands and the cup?",
+    "a": "First mix the cup, then wash the hands.",
+    "evidence": "ובית הלל אומרים מוזגין את הכוס ואחר כך נוטלין לידים"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why does בֵּית הִלֵּל mix the cup before washing the hands?",
+    "a": "Beis Hillel hold there is no prohibition against using a cup whose back is tamei. And washing first creates the opposite problem: hands not dried well would make the liquids on the back of the cup tamei, and those liquids — now a techilah — would in turn make the hands tamei, so that he ends up eating with soiled hands.",
+    "evidence": "ובית הלל סברי אין אסור להשתמש בכלי שאחוריו טמאות"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does מוֹזְגִין אֶת הַכּוֹס mean?",
+    "a": "Preparing the cup of wine — mixing the wine with water.",
+    "evidence": "מוזגין את הכוס"
+   }
+  ],
+  "3": [
+   {
+    "tag": "Mishnah",
+    "q": "With what does one dry his hands in this Mishnah?",
+    "a": "With a cloth (מַפָּה) — מְקַנֵּחַ יָדָיו בַּמַּפָּה.",
+    "evidence": "מקנח ידיו במפה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Where does בֵּית שַׁמַּאי say to put the cloth?",
+    "a": "On the table (שֻׁלְחָן).",
+    "evidence": "בית שמאי אומרים מקנח ידיו במפה ומניחה על השלחן"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Where does בֵּית הִלֵּל say to put the cloth?",
+    "a": "On the cushion (כֶּסֶת).",
+    "evidence": "ובית הלל אומרים על הכסת"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "After which washing is this cloth used, and what is it used for during the meal?",
+    "a": "It is the cloth from the first washing (mayim rishonim); he leaves it and wipes his hands with it throughout the meal, to clean off the filth of the dish.",
+    "evidence": "מנטילת מים ראשונים ומניחה על השלחן ומקנח בה ידיו תמיד מזוהמת התבשיל"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why does בֵּית הִלֵּל put the cloth on the cushion rather than the table?",
+    "a": "Beis Hillel hold it is permitted to use a table that is a sheini letumah — so on the table, the liquids in the cloth could become tamei from the table and then make the foods tamei. On the cushion the only risk is to the hands, and it is better that the hands become tamei — netilas yadayim for chullin has no root in the Torah — than that foods become tamei, which does.",
+    "evidence": "מוטב שיטמאו ידים שאין להם עקר מן התורה"
+   }
+  ],
+  "4": [
+   {
+    "tag": "Mishnah",
+    "q": "What does בֵּית שַׁמַּאי say about sweeping and washing?",
+    "a": "First sweep the house (מְכַבְּדִין אֶת הַבַּיִת), then wash the hands.",
+    "evidence": "בית שמאי אומרים מכבדין את הבית ואחר כך נוטלין לידים"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does בֵּית הִלֵּל say about sweeping and washing?",
+    "a": "First wash the hands, then sweep the house.",
+    "evidence": "ובית הלל אומרים נוטלין לידים ואחר כך מכבדין את הבית"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does מְכַבְּדִין אֶת הַבַּיִת mean?",
+    "a": "Sweeping the place where they ate, clearing it of the food remains that crumbled over it.",
+    "evidence": "מקום שאכלו שם מכבדים אותו משיורי אכלים שנתפררו עליו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Which washing of the hands does this Mishnah speak about?",
+    "a": "Mayim acharonim — the final washing, after which birkas hamazon is said.",
+    "evidence": "ואחר כך נוטלים לידים מים אחרונים"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why does בֵּית שַׁמַּאי sweep the house before washing?",
+    "a": "Sometimes the attendant is an am haaretz and leaves behind crumbs that contain a kezayis. If the hands were washed first, the mayim acharonim would splash onto those crumbs and make them repulsive — one would end up causing food to be lost.",
+    "evidence": "נמצא אתה מפסיד את האכלים שמים אחרונים נתזים עליהם ונמאסים"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why does בֵּית הִלֵּל wash the hands before sweeping?",
+    "a": "Beis Hillel hold it is forbidden to use an attendant who is an am haaretz; an attendant who is a talmid chacham does not leave crumbs of a kezayis but removes them. And if water splashes on crumbs smaller than a kezayis, it is no loss — crumbs without a kezayis may be destroyed by hand.",
+    "evidence": "ובית הלל סברי אסור להשתמש בשמש עם הארץ"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, which opinion is followed in this Mishnah?",
+    "a": "The halacha is like Beis Shammai in this matter — that it is permitted to use an attendant who is an am haaretz.",
+    "evidence": "והלכה כבית שמאי בזה שמתר להשתמש בשמש עם הארץ"
+   }
+  ],
+  "5": [
+   {
+    "tag": "Mishnah",
+    "q": "What is the order of the berachos when a meal runs into מוֹצָאֵי שַׁבָּת, according to בֵּית שַׁמַּאי and בֵּית הִלֵּל?",
+    "a": "בֵּית שַׁמַּאי: נֵר, מָזוֹן, בְּשָׂמִים, הַבְדָּלָה. בֵּית הִלֵּל: נֵר, בְּשָׂמִים, מָזוֹן, הַבְדָּלָה.",
+    "evidence": "בית שמאי אומרים נר ומזון ובשמים והבדלה ובית הלל אומרים נר ובשמים ומזון והבדלה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "In what case does this order of berachos arise?",
+    "a": "One who ate on Shabbos at mincha time and it grew dark while he still had not finished his meal, and he has no wine except the measure of a single cup.",
+    "evidence": "מי שאכל בשבת במנחה וחשכה לו ועדין לא גמר סעדתו ואין לו יין אלא שעור כוס אחד"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "On which items do בֵּית שַׁמַּאי and בֵּית הִלֵּל agree in this order — what is first and what is last?",
+    "a": "Both say נֵר first and הַבְדָּלָה last.",
+    "evidence": "נר ומזון ובשמים והבדלה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why does everyone put הַבְדָּלָה last?",
+    "a": "Taking leave of the day is delayed as much as possible, so that the departing day should not seem like a burden to him.",
+    "evidence": "דכלי עלמא הבדלה בסוף דאפוקי יומא מאחרינן ליה כי היכי דלא להוי עליה כמשאוי"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What is the בְּרָכָה on the fire according to each school?",
+    "a": "בֵּית שַׁמַּאי: שֶׁבָּרָא מְאוֹר הָאֵשׁ. בֵּית הִלֵּל: בּוֹרֵא מְאוֹרֵי הָאֵשׁ.",
+    "evidence": "בית שמאי אומרים שברא מאור האש ובית הלל אומרים בורא מאורי האש"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why does בֵּית שַׁמַּאי say שֶׁבָּרָא rather than בּוֹרֵא?",
+    "a": "שברא implies the past, while בורא implies the future. (Beis Hillel hold that בורא, too, implies the past.)",
+    "evidence": "שברא דמשמע לשעבר ולא בורא דמשמע להבא"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why does בֵּית שַׁמַּאי say מְאוֹר (singular) while בֵּית הִלֵּל says מְאוֹרֵי (plural)?",
+    "a": "Beis Shammai: there is only one light in a fire. Beis Hillel: there are many colors in the flame — red, white, and greenish.",
+    "evidence": "מאור האש ולא מאורי האש דחדא נהורא איכא בנורא"
+   }
+  ],
+  "6": [
+   {
+    "tag": "Mishnah",
+    "q": "May one bless on the candle or spices of עוֹבְדֵי כוֹכָבִים?",
+    "a": "No.",
+    "evidence": "אין מברכין לא על הנר ולא על הבשמים של עובדי כוכבים"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why may one not bless on the candle of עוֹבְדֵי כוֹכָבִים?",
+    "a": "Because the light did not rest: the idolater did work by its light on Shabbos. We hold that a light which did not rest is not blessed over, since a transgression was done with it.",
+    "evidence": "וקימא לן אור שלא שבת אין מברכין עליו הואיל ונעבדה בו עברה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why may one not bless on the spices of עוֹבְדֵי כוֹכָבִים?",
+    "a": "The Mishnah speaks of spices at a gathering of idolaters around a meal. An ordinary gathering of idolaters is for idolatry, and one does not bless over spices of idolatry.",
+    "evidence": "לפי שסתם מסבת עובדי כוכבים לעבודת כוכבים ואין מברכין על בשמים של עבודת כוכבים"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "May one bless on a candle or spices of the dead (שֶׁל מֵתִים)?",
+    "a": "No.",
+    "evidence": "ולא על הנר ולא על הבשמים של מתים"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why may one not bless on the candle or the spices of the dead?",
+    "a": "The candle was not made for giving light, only for honor. The spices were made only to remove the bad odor.",
+    "evidence": "דלא אתעבד לאורה אלא לכבוד בעלמא"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "May one bless on a candle or spices set before עֲבוֹדָה זָרָה?",
+    "a": "No.",
+    "evidence": "ולא על הנר ולא על הבשמים שלפני עבודה זרה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "When may one make the בְּרָכָה on the candle?",
+    "a": "Only once he can benefit from its light (עַד שֶׁיֵּאוֹתוּ לְאוֹרוֹ).",
+    "evidence": "אין מברכין על הנר עד שיאותו לאורו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does עַד שֶׁיֵּאוֹתוּ לְאוֹרוֹ require in practice?",
+    "a": "Not that he actually benefit from the light, but that he be close enough to it that he could benefit from it if he wished.",
+    "evidence": "ולא שיהנו ממש אלא שקרוב לו כל כך שיוכל להנות אם ירצה"
+   }
+  ],
+  "7": [
+   {
+    "tag": "Mishnah",
+    "q": "One ate, forgot, and did not bench — what does בֵּית שַׁמַּאי say?",
+    "a": "He must go back to his place and bless there.",
+    "evidence": "בית שמאי אומרים יחזר למקומו ויברך"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "One ate, forgot, and did not bench — what does בֵּית הִלֵּל say?",
+    "a": "He blesses in the place where he remembered.",
+    "evidence": "ובית הלל אומרים יברך במקום שנזכר"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Until when can he still bless?",
+    "a": "עַד כְּדֵי שֶׁיִּתְעַכֵּל הַמָּזוֹן שֶׁבְּמֵעָיו — until the food in his stomach is digested.",
+    "evidence": "עד כדי שיתעכל המזון שבמעיו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "How does one know that the food has not yet been digested?",
+    "a": "As long as he is not hungry on account of that meal, it is a sign that the food has not been digested.",
+    "evidence": "כל זמן שאינו רעב מחמת אותה האכילה הוא סימן שלא נתעכל המזון"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Does בֵּית הִלֵּל's ruling apply to one who deliberately left without benching?",
+    "a": "No. Beis Hillel said he need not return only about one who forgot. If he acted deliberately, all agree he returns to his place and blesses.",
+    "evidence": "ודוקא בשכח אמרי בית הלל דאינו חוזר אבל במזיד דברי הכל יחזר למקומו ויברך"
+   }
+  ],
+  "8": [
+   {
+    "tag": "Mishnah",
+    "q": "Wine came after the meal and there is only that one cup — what does בֵּית שַׁמַּאי say?",
+    "a": "Bless on the wine first, then bench (bless on the food).",
+    "evidence": "בית שמאי אומרים מברך על היין ואחר כך מברך על המזון"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Wine came after the meal and there is only that one cup — what does בֵּית הִלֵּל say?",
+    "a": "Bench first, then bless on the wine.",
+    "evidence": "ובית הלל אומרים מברך על המזון ואחר כך מברך על היין"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is the reason behind this dispute?",
+    "a": "Beis Shammai hold that birkas hamazon does not require a cup — so the wine is blessed first. Beis Hillel hold that birkas hamazon does require a cup — so the food is blessed first, over that cup.",
+    "evidence": "שאין ברכת המזון טעונה כוס ובית הלל סברי ברכת המזון טעונה כוס"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Do we answer אָמֵן after a יִשְׂרָאֵל who blesses?",
+    "a": "Yes — עוֹנִין אָמֵן אַחַר יִשְׂרָאֵל הַמְבָרֵךְ.",
+    "evidence": "עונין אמן אחר ישראל המברך"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Do we answer אָמֵן after a כּוּתִי who blesses?",
+    "a": "Not until one has heard the entire בְּרָכָה.",
+    "evidence": "ואין עונין אמן אחר הכותי המברך עד שישמע כל הברכה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why may one answer אָמֵן after a יִשְׂרָאֵל even without hearing the whole בְּרָכָה, but not after a כּוּתִי?",
+    "a": "After a Yisrael: even if one heard only the end of the beracha and not the mention of the Name, it is presumed that he blessed toward Heaven. After a Kuti: he might have blessed toward Har Gerizim, so one must hear the entire beracha.",
+    "evidence": "ואף על פי שלא שמע הזכרת השם אלא סוף הברכה דמסתמא לשמים ברך"
+   }
+  ]
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "perek": 1,
+ "mishnayos": {
+  "1": [
+   {
+    "tag": "Mishnah",
+    "q": "From when may one recite the evening קְרִיאַת שְׁמַע?",
+    "a": "From the time the כֹּהֲנִים enter to eat their תְּרוּמָה (i.e. when the stars come out — Bartenura).",
+    "evidence": "משעה שהכהנים נכנסים לאכל בתרומתן"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Until when may one recite the evening שְׁמַע? Give the three opinions?",
+    "a": "רַבִּי אֱלִיעֶזֶר: until the end of the first watch (סוֹף הָאַשְׁמוּרָה הָרִאשׁוֹנָה). חֲכָמִים: until חֲצוֹת (midnight). רַבָּן גַּמְלִיאֵל: until עַמּוּד הַשַּׁחַר (dawn).",
+    "evidence": "עד סוף האשמורה הראשונה דברי רבי אליעזר וחכמים אומרים עד חצות רבן גמליאל אומר עד שיעלה עמוד השחר"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What happened with רַבָּן גַּמְלִיאֵל's sons?",
+    "a": "They came back from a feast (בֵּית הַמִּשְׁתֶּה) and said they had not yet recited שְׁמַע. He told them: if dawn has not yet risen, you are obligated to recite it.",
+    "evidence": "מעשה שבאו בניו מבית המשתה אמרו לו לא קרינו את שמע אמר להם אם לא עלה עמוד השחר חיבין אתם לקרות"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What other examples did רַבָּן גַּמְלִיאֵל give of 'until midnight' really meaning 'until dawn'?",
+    "a": "Burning the fats and limbs on the מִזְבֵּחַ (הֶקְטֵר חֲלָבִים וְאֵבָרִים) and all offerings eaten for one day (הַנֶּאֱכָלִים לְיוֹם אֶחָד) — their מִצְוָה lasts until dawn.",
+    "evidence": "הקטר חלבים ואברים מצותן עד שיעלה עמוד השחר וכל הנאכלים ליום אחד מצותן עד שיעלה עמוד השחר"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "If the מִצְוָה lasts until dawn, why did the חֲכָמִים say 'until midnight'?",
+    "a": "כְּדֵי לְהַרְחִיק אֶת הָאָדָם מִן הָעֲבֵרָה — to keep a person far from sin (so he won't delay and miss it).",
+    "evidence": "אם כן למה אמרו חכמים עד חצות כדי להרחיק את האדם מן העברה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, which opinion is followed for the end time of the evening Shema?",
+    "a": "רַבָּן גַּמְלִיאֵל — until dawn — because the חֲכָמִים actually agree with him; \"until midnight\" was said only to distance a person from an aveirah.",
+    "evidence": "והלכה כרבן גמליאל שגם חכמים מודים לו ולא אמרו עד חצות אלא כדי להרחיק את האדם מן העברה"
+   }
+  ],
+  "2": [
+   {
+    "tag": "Mishnah",
+    "q": "From when may one recite the morning קְרִיאַת שְׁמַע?",
+    "a": "From when one can distinguish between תְּכֵלֶת (sky-blue) and לָבָן (white).",
+    "evidence": "משיכיר בין תכלת ללבן"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does \"distinguish between תְּכֵלֶת and לָבָן\" mean? Give Bartenura's two explanations?",
+    "a": "(1) Between the blue and white threads of the צִיצִית. (2) A fleece of wool dyed blue, in which some places did not absorb the dye and remained white.",
+    "evidence": "בין חוטי תכלת לחוטי לבן שבציצית פרוש אחר גיזת צמר שצבעה תכלת ויש בה מקומות שלא נקלט הצבע יפה ונשאר לבן"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבִּי אֱלִיעֶזֶר say about the earliest time for morning שְׁמַע?",
+    "a": "From when one can distinguish between תְּכֵלֶת and כַּרְתִּי (leek-green).",
+    "evidence": "רבי אליעזר אומר בין תכלת לכרתי"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Until when does the Mishnah say one should finish the morning שְׁמַע?",
+    "a": "וְגוֹמְרָהּ עַד הָנֵץ הַחַמָּה — one finishes it by sunrise.",
+    "evidence": "וגומרה עד הנץ החמה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Until when may one recite morning שְׁמַע according to רַבִּי יְהוֹשֻׁעַ, and why?",
+    "a": "Until three hours (שָׁלֹשׁ שָׁעוֹת) into the day, because that is when בְּנֵי מְלָכִים (princes) get up.",
+    "evidence": "רבי יהושע אומר עד שלש שעות שכן דרך בני מלכים לעמד בשלש שעות"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What is the status of one who recites שְׁמַע after that time?",
+    "a": "לֹא הִפְסִיד — he has not lost out; he is like a person reading from the Torah (כְּאָדָם הַקּוֹרֵא בַתּוֹרָה).",
+    "evidence": "הקורא מכאן ואילך לא הפסיד כאדם הקורא בתורה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, which opinion is followed for the latest time of the morning Shema?",
+    "a": "רַבִּי יְהוֹשֻׁעַ — until three hours. Still, ideally one should aim to recite it with sunrise (הָנֵץ הַחַמָּה), as the וָתִיקִין (the conscientious pious ones of former days) did.",
+    "evidence": "והלכה כרבי יהושע ומיהו לכתחלה צריך לכון לקרות קריאת שמע עם הנץ החמה כמו שהיו הותיקים עושים"
+   }
+  ],
+  "3": [
+   {
+    "tag": "Mishnah",
+    "q": "What does בֵּית שַׁמַּאי say about posture for שְׁמַע?",
+    "a": "In the evening everyone must recline (יַטּוּ) and recite; in the morning they must stand (יַעַמְדוּ).",
+    "evidence": "בית שמאי אומרים בערב כל אדם יטו ויקראו ובבקר יעמדו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What verse does בֵּית שַׁמַּאי bring?",
+    "a": "וּבְשָׁכְבְּךָ וּבְקוּמֶךָ — 'when you lie down and when you rise', taken literally as posture.",
+    "evidence": "ובשכבך ובקומך"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does בֵּית הִלֵּל say, and what is their verse?",
+    "a": "כָּל אָדָם קוֹרֵא כְדַרְכּוֹ — everyone recites in whatever position he is in, as it says וּבְלֶכְתְּךָ בַדֶּרֶךְ ('when you walk on the way').",
+    "evidence": "ובית הלל אומרים כל אדם קורא כדרכו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "According to בֵּית הִלֵּל, what does וּבְשָׁכְבְּךָ וּבְקוּמֶךָ mean?",
+    "a": "It refers to time — the time when people lie down and the time when people get up.",
+    "evidence": "אם כן למה נאמר ובשכבך ובקומך בשעה שבני אדם שוכבים ובשעה שבני אדם עומדים"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What happened to רַבִּי טַרְפוֹן, and what did the Sages tell him?",
+    "a": "On the road he reclined to recite like בֵּית שַׁמַּאי and put himself in danger from bandits (לִסְטִים). They told him: you deserved to be liable with your life, because you transgressed the words of בֵּית הִלֵּל.",
+    "evidence": "והטיתי לקרות כדברי בית שמאי וסכנתי בעצמי מפני הלסטים אמרו לו כדי היית לחוב בעצמך שעברת על דברי בית הלל"
+   }
+  ],
+  "4": [
+   {
+    "tag": "Mishnah",
+    "q": "How many בְּרָכוֹת surround שְׁמַע in the morning?",
+    "a": "Two before it and one after it (שְׁתַּיִם לְפָנֶיהָ וְאַחַת לְאַחֲרֶיהָ).",
+    "evidence": "בשחר מברך שתים לפניה ואחת לאחריה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "How many בְּרָכוֹת surround שְׁמַע in the evening?",
+    "a": "Two before it and two after it.",
+    "evidence": "ובערב שתים לפניה ושתים לאחריה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Name the berachos around Shema, and say which 'before' berachah is long and which is short?",
+    "a": "Morning — before: יוֹצֵר אוֹר and אַהֲבָה (רַבָּה); after: אֱמֶת וְיַצִּיב. Evening — before: מַעֲרִיב עֲרָבִים and אַהֲבַת עוֹלָם; after: אֱמֶת וֶאֱמוּנָה and הַשְׁכִּיבֵנוּ. 'Long' = opens and closes with בָּרוּךְ (יוֹצֵר אוֹר / מַעֲרִיב עֲרָבִים); 'short' = closes with בָּרוּךְ but does not open with it (אַהֲבָה).",
+    "evidence": "שתים לפניה יוצר אור ואהבה ואחת לאחריה אמת ויציב ובערב מברך שתים לפניה מעריב ערבים ואהבת עולם ושתים לאחריה אמת ואמונה והשכיבנו אחת ארכה ואחת קצרה אשתים שלפניה קאי יוצר אור ארכה שפתחת בברוך וחתמת בברוך וכן מעריב ערבים אהבה קצרה שחתמת בברוך ואינה פתחת בברוך"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What is the rule about long and short בְּרָכוֹת?",
+    "a": "Where the Sages said to make it long, one may not shorten it; where they said to make it short, one may not lengthen it.",
+    "evidence": "מקום שאמרו להאריך אינו רשאי לקצר לקצר אינו רשאי להאריך"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What is the rule about ending with a closing בְּרָכָה (חֲתִימָה)?",
+    "a": "Where they said to close with a בְּרָכָה (לַחְתֹּם), one may not leave it out; where they said not to close, one may not add one.",
+    "evidence": "לחתם אינו רשאי שלא לחתם ושלא לחתם אינו רשאי לחתם"
+   }
+  ],
+  "5": [
+   {
+    "tag": "Mishnah",
+    "q": "Do we mention יְצִיאַת מִצְרַיִם at night?",
+    "a": "Yes — מַזְכִּירִין יְצִיאַת מִצְרַיִם בַּלֵּילוֹת. רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה said he had not merited (לֹא זָכִיתִי) to prove it should be said at night until בֶּן זוֹמָא expounded it.",
+    "evidence": "מזכירין יציאת מצרים בלילות אמר רבי אלעזר בן עזריה הרי אני כבן שבעים שנה ולא זכיתי שתאמר יציאת מצרים בלילות עד שדרשה בן זומא"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Which parsha of Shema carries the mention of Yetzias Mitzrayim, and why is it recited at night even though night is not the time for tzitzis?",
+    "a": "פָּרָשַׁת צִיצִית (the third parsha). Night is not the time of tzitzis — וּרְאִיתֶם אֹתוֹ excludes a night garment — but the parsha is recited at night because of the Yetzias Mitzrayim mentioned in it.",
+    "evidence": "פרשת ציצית אומרים אותה בקריאת שמע של ערבית ואף על פי שאין לילה זמן ציצית דכתיב וראיתם אותו פרט לכסות לילה אומרים אותה בלילה מפני יציאת מצרים שבה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What did רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה say about his age?",
+    "a": "הֲרֵי אֲנִי כְּבֶן שִׁבְעִים שָׁנָה — 'I am like a seventy-year-old man.'",
+    "evidence": "הרי אני כבן שבעים שנה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "How did בֶּן זוֹמָא derive it?",
+    "a": "From לְמַעַן תִּזְכֹּר... כֹּל יְמֵי חַיֶּיךָ: 'the days of your life' = the days; 'ALL (כֹּל) the days of your life' = to include the nights.",
+    "evidence": "למען תזכר את יום צאתך מארץ מצרים כל ימי חייך ימי חייך הימים כל ימי חייך הלילות"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "How do the חֲכָמִים explain the same verse?",
+    "a": "'The days of your life' = this world (הָעוֹלָם הַזֶּה); 'ALL the days of your life' = to include the days of מָשִׁיחַ.",
+    "evidence": "וחכמים אומרים ימי חייך העולם הזה כל ימי חייך להביא לימות המשיח"
+   }
+  ]
+ }
+}

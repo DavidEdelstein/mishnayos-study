@@ -1,0 +1,483 @@
+{
+ "perek": 7,
+ "title": "Mishnah Berachos - Perek 7 - Multiple Choice",
+ "note": "Built 2026-11-15 under David's rollout go-ahead, following the approved Perek 1 pilot and his calibration verdict. Every distractor is drawn from the perek's own taught material: the opposing opinion in the same Mishnah, a neighboring zimmun case, an attribution swap, or a minimal-pair variant of the correct statement. Provenance per question in 'distractors'. Correct answers are the locked Perek 7 set answers, verbatim in substance. At 7:1 the two Kuti cards keep their layers separate: the [Mishnah] card's options stay inside the Mishnah's own grid, and the [Bartenura] nowadays card's options stay inside Bartenura's own comment.",
+ "questions": [
+  {
+   "mishnah": "7:1",
+   "n": 1,
+   "q": "Three who ate together (ke'echad) — what are they obligated in?",
+   "tag": "Mishnah",
+   "options": [
+    "They are permitted to make a zimmun if they wish, but they are not obligated",
+    "They are obligated to make a zimmun (chayavin l'zamein)",
+    "They must each bench separately — three who ate together do not join for a zimmun",
+    "They are obligated to make a zimmun only when there are ten, so that the Name can be mentioned"
+   ],
+   "correct": 1,
+   "distractors": "The obligation dropped to a permission (a minimal pair on 'chayavin'); a flat reversal; and the ten/Name requirement imported from 7:3-7:4 — with three, zimmun is made without the Name."
+  },
+  {
+   "mishnah": "7:1",
+   "n": 2,
+   "q": "Which foods still count toward zimmun?",
+   "tag": "Mishnah",
+   "options": [
+    "Demai, tevel, and maaser sheni that was redeemed",
+    "Maaser rishon whose terumah was not taken, maaser sheni that was redeemed, and demai",
+    "Demai, maaser rishon whose terumah was taken, and maaser sheni or hekdesh that were redeemed",
+    "Demai, maaser rishon whose terumah was taken, and maaser sheni or hekdesh that were not redeemed"
+   ],
+   "correct": 2,
+   "distractors": "Set options: each wrong set swaps exactly one item with the NOT-count list of this same Mishnah (tevel; terumah not taken; not redeemed)."
+  },
+  {
+   "mishnah": "7:1",
+   "n": 3,
+   "q": "What is demai, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Produce of amei ha'aretz is called demai — as if to say 'da mai' (this — what is it?): have they been tithed or not? They are suspected regarding the maasros, and the Chachamim forbade eating their produce until it is tithed",
+    "Produce of amei ha'aretz that is certainly untithed, which may not be eaten at all until it is tithed",
+    "Produce that grew in an unperforated pot, which is untithed only derabbanan",
+    "The added fifth (chomesh) that the owners add when they redeem maaser sheni or hekdesh"
+   ],
+   "correct": 0,
+   "distractors": "Option 2 is tevel — certainly untithed — the neighboring category demai is defined against; option 3 is Bartenura's own tevel-derabbanan example from this same Mishnah (the unperforated pot); option 4 is the chomesh of the next card."
+  },
+  {
+   "mishnah": "7:1",
+   "n": 4,
+   "q": "What is the case of maaser sheni and hekdesh 'that were redeemed,' according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "He paid the added fifth (chomesh) but did not pay the principal (keren)",
+    "He paid the keren and the chomesh — and the Mishnah teaches that the food counts only when both were paid in full",
+    "He paid the keren but not the chomesh — and the Mishnah teaches that such food does NOT count toward zimmun",
+    "He paid the principal (keren) but did not pay the added fifth (chomesh) that the owners add — the Mishnah teaches that the fifth is not essential to the redemption"
+   ],
+   "correct": 3,
+   "distractors": "A keren/chomesh reversal; the same case with the fifth made essential to the redemption; and the same case with its consequence swapped into the NOT-count list of this Mishnah."
+  },
+  {
+   "mishnah": "7:1",
+   "n": 5,
+   "q": "Which people count toward zimmun?",
+   "tag": "Mishnah",
+   "options": [
+    "The shamash (waiter) who ate less than a k'zayis, and the Kuti",
+    "The shamash (waiter) who ate a k'zayis, and the Kuti",
+    "The shamash (waiter) who ate a k'zayis, and a nochri",
+    "The shamash (waiter) who ate less than a k'zayis, and a nochri"
+   ],
+   "correct": 1,
+   "distractors": "The four combinations of this Mishnah's own grid — the shamash's k'zayis condition and Kuti/nochri; the last option is this Mishnah's own NOT-count pair. Bartenura's nowadays ruling on the Kuti is not used here, so this [Mishnah] card stays in the Mishnah's layer."
+  },
+  {
+   "mishnah": "7:1",
+   "n": 6,
+   "q": "What does Bartenura say about counting a Kuti toward a zimmun nowadays?",
+   "tag": "Bartenura",
+   "options": [
+    "Nowadays a Kuti counts, because the Kusim kept the written Torah and were careful with every mitzvah they had taken hold of",
+    "Nowadays a Kuti is not counted, because their produce is suspected regarding the maasros, like demai",
+    "Nowadays a Kuti is not counted: at first the Kusim kept the written Torah and were careful with every mitzvah they had taken hold of, but after they were found worshipping the image of a dove on Har Gerizim they were treated as complete idol-worshippers in all matters",
+    "At first the Kusim were treated as complete idol-worshippers, but once they were found careful with the written Torah, they came to count toward zimmun"
+   ],
+   "correct": 2,
+   "distractors": "All options stay inside Bartenura's own comment: his description of the original Kusim applied to nowadays; the demai suspicion of this Mishnah substituted as the reason; and his timeline reversed. The Mishnah's own rule (previous card) is not offered as an option, so the two layers stay distinct."
+  },
+  {
+   "mishnah": "7:1",
+   "n": 7,
+   "q": "Which foods do NOT count toward zimmun?",
+   "tag": "Mishnah",
+   "options": [
+    "Tevel, maaser rishon whose terumah was not taken, and maaser sheni or hekdesh that were not redeemed",
+    "Tevel, maaser rishon whose terumah was taken, and maaser sheni or hekdesh that were not redeemed",
+    "Tevel, demai, and maaser sheni or hekdesh that were not redeemed",
+    "Tevel, maaser rishon whose terumah was not taken, and maaser sheni or hekdesh that were redeemed"
+   ],
+   "correct": 0,
+   "distractors": "Set options: each wrong set swaps exactly one item with the count list of this same Mishnah (terumah taken; demai; redeemed)."
+  },
+  {
+   "mishnah": "7:1",
+   "n": 8,
+   "q": "According to Bartenura, does one who ate tevel derabbanan count toward a zimmun?",
+   "tag": "Bartenura",
+   "options": [
+    "Yes — only tevel de'oraisa is excluded; tevel that is derabbanan counts",
+    "Yes — just as demai counts toward zimmun, so does tevel derabbanan",
+    "He does not count if he ate grain grown in an unperforated pot, but other kinds of tevel derabbanan do count",
+    "No — and certainly not tevel de'oraisa; even tevel that is only derabbanan, such as grain that grew in an unperforated pot, does not count toward a zimmun"
+   ],
+   "correct": 3,
+   "distractors": "The leniency Bartenura rejects (derabbanan counts); the demai case of this Mishnah wrongly extended to tevel; and Bartenura's own pot example split off from the rest of tevel derabbanan."
+  },
+  {
+   "mishnah": "7:1",
+   "n": 9,
+   "q": "Which people do NOT count toward zimmun?",
+   "tag": "Mishnah",
+   "options": [
+    "A shamash (waiter) who ate less than a k'zayis, and a Kuti",
+    "A shamash (waiter) who ate less than a k'zayis, and a nochri",
+    "A shamash (waiter) who ate a k'zayis, and a nochri",
+    "A shamash (waiter) who ate a k'zayis, and a Kuti"
+   ],
+   "correct": 1,
+   "distractors": "This Mishnah's own grid — the shamash's k'zayis condition and Kuti/nochri swapped in combination; the last option is this Mishnah's own count pair. Women, slaves and minors (7:2) are deliberately not used: they also do not count, so they would make a second correct answer."
+  },
+  {
+   "mishnah": "7:2",
+   "n": 1,
+   "q": "Do women, slaves and minors count toward a zimmun?",
+   "tag": "Mishnah",
+   "options": [
+    "Yes — they count, like anyone who ate a k'zayis",
+    "Women count, but slaves and minors do not",
+    "No — ein mezamnin aleihem, a zimmun is not made over them",
+    "They do not count toward three, but they do count toward ten, for mentioning the Name"
+   ],
+   "correct": 2,
+   "distractors": "A flat reversal; the group split so that one member counts; and the ten/Name rule of 7:3-7:4 imported as a halfway counting."
+  },
+  {
+   "mishnah": "7:2",
+   "n": 2,
+   "q": "Which minors does the Mishnah mean, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Minors who do not know to Whom they are blessing. A minor who does know to Whom he is blessing can be counted — though some of the Rishonim limit this to a boy of thirteen years and a day who has not yet brought two hairs (a 'blossoming minor'), and the Yerushalmi's practical ruling is that a minor is not counted at all until he grows up and brings two hairs",
+    "All minors without exception — even a minor who knows to Whom he is blessing is never counted",
+    "Any minor who knows to Whom he is blessing counts, whatever his age — and that is the final practical ruling",
+    "Only a minor of thirteen years and a day who has already brought two hairs counts"
+   ],
+   "correct": 0,
+   "distractors": "Each wrong option takes one layer of Bartenura's comment as the whole: the Yerushalmi's practical ruling alone; his plain reading alone, stated as the final psak; and the Rishonim's 'blossoming minor' with its two-hairs condition reversed."
+  },
+  {
+   "mishnah": "7:2",
+   "n": 3,
+   "q": "According to Bartenura, can women make a zimmun among themselves?",
+   "tag": "Bartenura",
+   "options": [
+    "No — since a zimmun is not made over women, they cannot make one at all",
+    "Yes — and women and slaves may also combine together into one zimmun",
+    "Women may make zimmun for themselves, but slaves may not, even among themselves",
+    "Yes — women make zimmun for themselves, and slaves make zimmun for themselves; but women and slaves do not combine together, because of pritzus (licentiousness)"
+   ],
+   "correct": 3,
+   "distractors": "The Mishnah's 'ein mezamnin aleihem' wrongly extended to bar women entirely — the very point Bartenura qualifies; his pritzus limit dropped so the groups combine; and the slaves' half of his ruling removed."
+  },
+  {
+   "mishnah": "7:2",
+   "n": 4,
+   "q": "How much must one eat to be counted for zimmun, according to the Tanna Kamma?",
+   "tag": "Mishnah",
+   "options": [
+    "A k'beitzah (egg's bulk)",
+    "A k'zayis (olive's bulk)",
+    "Any amount — even less than a k'zayis, as long as he ate",
+    "A k'beitzah for bread, and a k'zayis for other foods"
+   ],
+   "correct": 1,
+   "distractors": "Rabbi Yehuda's k'beitzah from this same Mishnah; the less-than-a-k'zayis amount that this perek says does NOT count (the shamash, 7:1); and the Mishnah's two measures split between bread and other foods — a distinction the Mishnah does not make."
+  },
+  {
+   "mishnah": "7:2",
+   "n": 5,
+   "q": "How much must one eat to be counted for zimmun, according to Rabbi Yehuda?",
+   "tag": "Mishnah",
+   "options": [
+    "A k'zayis (olive's bulk) — the same as the Tanna Kamma",
+    "Half a k'beitzah",
+    "A k'beitzah (egg's bulk)",
+    "A k'beitzah — but only for the shamash, not for the other diners"
+   ],
+   "correct": 2,
+   "distractors": "The Tanna Kamma's measure, erasing the dispute; a half-measure minimal pair; and Rabbi Yehuda's measure restricted to the shamash of 7:1."
+  },
+  {
+   "mishnah": "7:2",
+   "n": 6,
+   "q": "According to Bartenura, which opinion is followed for the amount one must eat — k'zayis or k'beitzah?",
+   "tag": "Bartenura",
+   "options": [
+    "K'zayis — and so is the halacha, not like Rabbi Yehuda, who said k'beitzah",
+    "K'beitzah — the halacha is like Rabbi Yehuda",
+    "K'zayis for an ordinary zimmun, but k'beitzah for a zimmun of ten that mentions the Name",
+    "K'beitzah — because the view of a named sage overrides the anonymous Tanna Kamma"
+   ],
+   "correct": 0,
+   "distractors": "Rabbi Yehuda's view taken as the psak; the two measures split by the ten/Name distinction of 7:3-7:4; and a plausible-sounding naming principle that yields the wrong result."
+  },
+  {
+   "mishnah": "7:3",
+   "n": 1,
+   "q": "How does the leader begin the zimmun with three, and with three plus himself?",
+   "tag": "Mishnah",
+   "options": [
+    "With three: 'Barchu'; with three and himself (four): 'Nevarch'",
+    "With three: 'Nevarch' (let us bless); with three and himself (four): 'Barchu' (bless)",
+    "With three: 'Nevarch'; with three and himself: 'Nevarch l'Eloheinu'",
+    "With three: 'Barchu'; with three and himself: 'Barchu es Hashem'"
+   ],
+   "correct": 1,
+   "distractors": "The two forms swapped; the ten-form (l'Eloheinu) imported one step early; and Rabbi Akiva's shul form from this same Mishnah."
+  },
+  {
+   "mishnah": "7:3",
+   "n": 2,
+   "q": "What is added with ten, and what does the leader say with ten plus himself?",
+   "tag": "Mishnah",
+   "options": [
+    "With ten: 'Nevarch'; with ten and himself: 'Barchu l'Eloheinu'",
+    "With ten: 'Nevarch laShem Eloheinu'; with ten and himself: 'Barchu'",
+    "With ten: 'Barchu es Hashem'; with ten and himself: 'Barchu es Hashem hamevorach'",
+    "With ten: 'Nevarch l'Eloheinu' (let us bless our God); with ten and himself: 'Barchu'"
+   ],
+   "correct": 3,
+   "distractors": "The l'Eloheinu addition dropped at ten or misplaced onto the 'Barchu'; the hundred-form imported one step early; and the shul forms of Rabbi Akiva and Rabbi Yishmael from this same Mishnah."
+  },
+  {
+   "mishnah": "7:3",
+   "n": 3,
+   "q": "What does the leader say with one hundred, and with one thousand?",
+   "tag": "Mishnah",
+   "options": [
+    "100: 'Nevarch laShem Eloheinu'; 1,000: 'Nevarch laShem Eloheinu Elohei Yisrael'",
+    "100: 'Nevarch l'Eloheinu'; 1,000: 'Nevarch laShem Eloheinu'",
+    "100: 'Nevarch laShem Eloheinu Elohei Yisrael'; 1,000: 'Nevarch laShem Eloheinu Elohei Yisrael Elohei hatzva'os'",
+    "100 and 1,000 alike: 'Nevarch laShem Eloheinu'"
+   ],
+   "correct": 0,
+   "distractors": "This Mishnah's ladder shifted one step down (the ten- and hundred-forms) or one step up (the thousand- and ten-thousand-forms), and the thousand's addition dropped so both rungs match."
+  },
+  {
+   "mishnah": "7:3",
+   "n": 4,
+   "q": "What does the leader say with ten thousand (riv'oa), and how do they answer?",
+   "tag": "Mishnah",
+   "options": [
+    "He says 'Nevarch laShem Eloheinu Elohei Yisrael,' and they answer in the same form",
+    "He says the full form, and they answer only 'Baruch she'achalnu mishelo'",
+    "He says 'Nevarch laShem Eloheinu Elohei Yisrael Elohei hatzva'os yoshev hakeruvim al hamazon she'achalnu,' and they answer in the same form: 'Baruch Hashem Eloheinu... al hamazon she'achalnu'",
+    "He says the full form, and they answer in a shorter form: 'Baruch Eloheinu al hamazon she'achalnu'"
+   ],
+   "correct": 2,
+   "distractors": "The thousand-form used for ten thousand; the ordinary zimmun answer (the form in Bartenura's halacha, next cards) substituted for the Mishnah's same-form answer; and the answer shortened by dropping its elements."
+  },
+  {
+   "mishnah": "7:3",
+   "n": 5,
+   "q": "What do Rabbi Yosi HaGelili and Rabbi Akiva say about the wording of the zimmun?",
+   "tag": "Mishnah",
+   "options": [
+    "Rabbi Yosi HaGelili: as in shul, few or many, one says 'Barchu es Hashem'; Rabbi Akiva: the wording follows the size of the crowd",
+    "Rabbi Yosi HaGelili: the wording follows the size of the crowd ('b'makheilos barchu Elohim'); Rabbi Akiva: as in shul, few or many, one says 'Barchu es Hashem' (Rabbi Yishmael: 'Barchu es Hashem hamevorach')",
+    "Rabbi Yosi HaGelili: the wording follows the size of the crowd; Rabbi Akiva: one says 'Barchu es Hashem hamevorach'",
+    "Rabbi Yosi HaGelili: one fixed form for every crowd — 'Nevarch l'Eloheinu'; Rabbi Akiva: the wording follows the size of the crowd"
+   ],
+   "correct": 1,
+   "distractors": "Attribution swaps within this Mishnah: the two sages' views exchanged; Rabbi Yishmael's wording given to Rabbi Akiva; and both halves swapped at once."
+  },
+  {
+   "mishnah": "7:3",
+   "n": 6,
+   "q": "According to Bartenura, what is the decided halacha for how the zimmun is said, from three up to ten and from ten upward?",
+   "tag": "Bartenura",
+   "options": [
+    "From three until ten the leader already says 'Nevarch l'Eloheinu she'achalnu mishelo,' and from ten upward he goes on to add the phrases for one hundred and one thousand",
+    "From three until ten — ten not included — the leader says 'Nevarch she'achalnu mishelo,' and all answer 'Baruch she'achalnu mishelo'; from ten upward, the leader says 'Nevarch l'Eloheinu she'achalnu mishelo,' and all answer 'Baruch Eloheinu she'achalnu mishelo'",
+    "The wording follows the size of the crowd all the way up, as Rabbi Yosi HaGelili said — each crowd size with its own form",
+    "From three until ten — ten not included — the leader says 'Nevarch she'achalnu mishelo,' and all answer 'Baruch she'achalnu mishelo uv'suvo chayinu'; from ten upward, the leader says 'Nevarch l'Eloheinu she'achalnu mishelo,' and all answer 'Baruch Eloheinu she'achalnu mishelo uv'suvo chayinu'"
+   ],
+   "correct": 3,
+   "distractors": "The Name brought in below ten (a boundary swap); the correct forms with 'uv'suvo chayinu' dropped from both answers; and Rabbi Yosi HaGelili's view — not the decided halacha — taken as the psak."
+  },
+  {
+   "mishnah": "7:3",
+   "n": 7,
+   "q": "According to Bartenura, which opinion is followed in shul — Rabbi Akiva's 'Barchu es Hashem' or Rabbi Yishmael's wording?",
+   "tag": "Bartenura",
+   "options": [
+    "Rabbi Yishmael — 'Barchu es Hashem hamevorach'; the halacha is like Rabbi Yishmael",
+    "Rabbi Akiva — 'Barchu es Hashem'",
+    "Rabbi Yosi HaGelili — the wording follows the size of the congregation",
+    "Both are said — first Rabbi Akiva's form, then Rabbi Yishmael's"
+   ],
+   "correct": 0,
+   "distractors": "The other opinions of this same Mishnah (Rabbi Akiva; Rabbi Yosi HaGelili), and the two shul forms combined instead of decided between."
+  },
+  {
+   "mishnah": "7:4",
+   "n": 1,
+   "q": "May three who ate together split up to bless separately?",
+   "tag": "Mishnah",
+   "options": [
+    "Yes — each of them may bench on his own if he wishes",
+    "Three may not split, but five may split into three and two",
+    "No — and the same is true of four and of five",
+    "They may split if one of them ate less than a k'zayis"
+   ],
+   "correct": 2,
+   "distractors": "A flat reversal; a three-and-two split (two cannot make a zimmun — this perek's own minimum); and the k'zayis amount of 7:2 imported as a release condition."
+  },
+  {
+   "mishnah": "7:4",
+   "n": 2,
+   "q": "Why may three who ate together not divide, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Because the obligation of zimmun (chovas zimmun) has already fallen upon them",
+    "Because a zimmun of three must mention the Name, and the Name may not be dropped once it applies",
+    "Because once they have sat down to bench, Birkas Hamazon may not be interrupted",
+    "Because a group may never fall below the number it had when the meal began"
+   ],
+   "correct": 0,
+   "distractors": "The Name reason belongs to the ten of this same Mishnah (last card), not to three; an interruption rationale the comment does not give; and a fixed-number restatement in place of Bartenura's obligation reason."
+  },
+  {
+   "mishnah": "7:4",
+   "n": 3,
+   "q": "From how many may a group split into two zimunim?",
+   "tag": "Mishnah",
+   "options": [
+    "From four — two and two",
+    "From six — each group of three — up to ten",
+    "From five — three and two",
+    "Only from ten — five and five"
+   ],
+   "correct": 1,
+   "distractors": "Splits that leave a group below the zimmun minimum of three (two-and-two; three-and-two), and this Mishnah's ten-rule garbled — ten may not split until twenty."
+  },
+  {
+   "mishnah": "7:4",
+   "n": 4,
+   "q": "May ten split up?",
+   "tag": "Mishnah",
+   "options": [
+    "Yes — ten may split into two groups of five",
+    "Yes — ten may split if the two groups can still see each other",
+    "No — and ten may never split, not even when there are more",
+    "No — ten may not split until there are twenty"
+   ],
+   "correct": 3,
+   "distractors": "A five-and-five split (each subgroup would lose the Name); the seeing-each-other joining rule of 7:5 imported; and the Mishnah's rule hardened into 'never.'"
+  },
+  {
+   "mishnah": "7:4",
+   "n": 5,
+   "q": "Why may ten not divide until there are twenty, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Because the obligation of zimmun has already fallen upon them",
+    "Because ten are like a congregation in shul, whose tefillah may not be divided",
+    "Because they have become obligated in a zimmun that includes mention of the Name (hazkaras hashem); only when there are twenty may they divide into two groups, if they wish",
+    "Because if ten split, each group would have to begin Birkas Hamazon again from the start"
+   ],
+   "correct": 2,
+   "distractors": "Bartenura's reason for the three of this same Mishnah (previous cards) — obligation alone, without the Name; the shul comparison imported from 7:3; and a repeat-benching mechanism the comment does not give."
+  },
+  {
+   "mishnah": "7:5",
+   "n": 1,
+   "q": "Two groups eating in one house — when do they join together for zimmun?",
+   "tag": "Mishnah",
+   "options": [
+    "When some of each group can see each other, they join together",
+    "Only when every member of each group can see every member of the other",
+    "When some of each group can hear each other, even if they cannot see each other",
+    "They never join — groups in one house always make separate zimunim"
+   ],
+   "correct": 0,
+   "distractors": "The Mishnah's 'some of them' hardened to 'all of them'; seeing swapped for hearing; and the next card's separate-zimmun rule stated as absolute."
+  },
+  {
+   "mishnah": "7:5",
+   "n": 2,
+   "q": "And if the two groups cannot see each other?",
+   "tag": "Mishnah",
+   "options": [
+    "They join anyway, because they ate in one house",
+    "Each group makes its own zimmun",
+    "The larger group makes a zimmun and exempts the smaller group",
+    "Neither group makes a zimmun, since they cannot join"
+   ],
+   "correct": 1,
+   "distractors": "The one-house fact treated as enough to join, dropping the Mishnah's condition; the larger group exempting the smaller; and the failure to join wrongly cancelling zimmun altogether. Bartenura's shamash exception is the next card and is deliberately not offered here, so this [Mishnah] answer stands in its own layer."
+  },
+  {
+   "mishnah": "7:5",
+   "n": 3,
+   "q": "When can two groups that cannot see each other still join for one zimmun, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Never — Bartenura agrees that groups which cannot see each other always bench separately",
+    "When some of each group can hear each other, even though they cannot see",
+    "When there is no wall between the two groups, even if they cannot see each other",
+    "When one shamash (waiter) serves both groups — even though they do not see each other, the waiter joins them together"
+   ],
+   "correct": 3,
+   "distractors": "A flat denial of Bartenura's exception; the seeing condition of this Mishnah softened to hearing; and an open-space condition the comment does not give."
+  },
+  {
+   "mishnah": "7:5",
+   "n": 4,
+   "q": "What does Rabbi Eliezer say about blessing on wine?",
+   "tag": "Mishnah",
+   "options": [
+    "One does bless on it, even undiluted",
+    "One does not bless on wine at all, even after water has been added",
+    "One does not bless on wine until water is added to it",
+    "One blesses on wine only if the water was added before the meal began"
+   ],
+   "correct": 2,
+   "distractors": "The Chachamim's view in this same Mishnah; Rabbi Eliezer's rule hardened to 'never'; and a before-the-meal timing condition he does not state."
+  },
+  {
+   "mishnah": "7:5",
+   "n": 5,
+   "q": "What do the Chachamim say about blessing on wine?",
+   "tag": "Mishnah",
+   "options": [
+    "Mevarchin — one does bless on it, even undiluted",
+    "One does not bless on it until water is added to it",
+    "One blesses on it only when it is strong wine that needs water",
+    "One does not bless on wine during a meal at all"
+   ],
+   "correct": 0,
+   "distractors": "Rabbi Eliezer's view in this same Mishnah; his strong-wine case (Bartenura, next card) with the Chachamim's ruling flipped for it; and an at-a-meal exclusion neither side states."
+  },
+  {
+   "mishnah": "7:5",
+   "n": 6,
+   "q": "Why does Rabbi Eliezer say one does not bless on wine until water is added, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Because undiluted wine may not be drunk at all, like tevel, which is forbidden until it is tithed",
+    "Because their wine was very strong and was not fit to drink without water; so it had not yet changed for the better and stayed with its first beracha — borei pri ha'etz, like grapes",
+    "Because Rabbi Eliezer and the Chachamim agree the wine was strong, and argue only about the wording of the beracha",
+    "Because the beracha of borei pri hagafen was instituted only for wine that has water added to it"
+   ],
+   "correct": 1,
+   "distractors": "The tevel prohibition of 7:1 imported as the reason; the dispute misstated as one about wording (it is about whether one blesses at all); and Bartenura's fitness reason recast as the instituted scope of the beracha."
+  },
+  {
+   "mishnah": "7:5",
+   "n": 7,
+   "q": "Is the halacha like Rabbi Eliezer regarding blessing on wine, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Yes — the halacha is like Rabbi Eliezer",
+    "The halacha is like Rabbi Eliezer for strong wine, but not for ordinary wine",
+    "Bartenura does not say",
+    "No — the halacha is not like Rabbi Eliezer"
+   ],
+   "correct": 3,
+   "distractors": "A flat reversal (in this perek's other halacha cards the decided view sometimes IS the named sage's — 7:2, 7:3); Rabbi Eliezer's strong-wine case split off as a partial psak; and a 'Bartenura is silent' option — here he states it explicitly."
+  }
+ ]
+}

@@ -1,0 +1,1561 @@
+{
+ "perek": 4,
+ "title": "Mishnah Avos - Perek 4 - Multiple Choice",
+ "note": "Built 2026-11-17 from the locked Avos Perek 4 set (111 questions, evidence-verified). Every distractor is drawn from the perek's own taught material: the opposing clause or neighboring saying in the same Mishnah, an attribution or mapping swap within the perek, a minimal-pair variant, or the other reading of the same phrase. Provenance per question in 'distractors'. Correct answers are the locked set's answers, verbatim in substance.",
+ "questions": [
+  {
+   "mishnah": "4:1",
+   "n": 1,
+   "q": "Who is wise, according to Ben Zoma?",
+   "tag": "Mishnah",
+   "options": [
+    "He who learns from every person.",
+    "He who subdues his inclination",
+    "He who rejoices in his lot",
+    "He who honors other people"
+   ],
+   "correct": 0,
+   "distractors": "The other three definitions of this same Mishnah (mighty, rich, honored) — a four-way attribution set within Ben Zoma's own list."
+  },
+  {
+   "mishnah": "4:1",
+   "n": 2,
+   "q": "Who is mighty, according to Ben Zoma?",
+   "tag": "Mishnah",
+   "options": [
+    "He who learns from every person",
+    "He who subdues his inclination.",
+    "He who rejoices in his lot",
+    "He who honors other people"
+   ],
+   "correct": 1,
+   "distractors": "The other three definitions of this same Mishnah (wise, rich, honored)."
+  },
+  {
+   "mishnah": "4:1",
+   "n": 3,
+   "q": "Who is rich, according to Ben Zoma?",
+   "tag": "Mishnah",
+   "options": [
+    "He who learns from every person",
+    "He who subdues his inclination",
+    "He who rejoices in his lot.",
+    "He who honors other people"
+   ],
+   "correct": 2,
+   "distractors": "The other three definitions of this same Mishnah (wise, mighty, honored)."
+  },
+  {
+   "mishnah": "4:1",
+   "n": 4,
+   "q": "How does Ben Zoma explain \"ashrecha\" and \"tov lach\" in the verse about eating the labor of your hands?",
+   "tag": "Mishnah",
+   "options": [
+    "\"Ashrecha\" (you shall be happy) refers to the World to Come, and \"tov lach\" (you shall prosper) refers to this world",
+    "\"Ashrecha\" and \"tov lach\" both refer to this world — happiness and prosperity are both blessings of this life",
+    "\"Ashrecha\" and \"tov lach\" both refer to the World to Come — the verse's eating is the reward stored for the righteous",
+    "\"Ashrecha\" (you shall be happy) refers to this world, and \"tov lach\" (you shall prosper) refers to the World to Come."
+   ],
+   "correct": 3,
+   "distractors": "Minimal-pair variants of the same two terms: the two assignments reversed, or both terms assigned to one world."
+  },
+  {
+   "mishnah": "4:1",
+   "n": 5,
+   "q": "Who is honored, according to Ben Zoma?",
+   "tag": "Mishnah",
+   "options": [
+    "He who honors other people.",
+    "He who learns from every person",
+    "He who subdues his inclination",
+    "He who rejoices in his lot"
+   ],
+   "correct": 0,
+   "distractors": "The other three definitions of this same Mishnah (wise, mighty, rich)."
+  },
+  {
+   "mishnah": "4:1",
+   "n": 6,
+   "q": "Why were Ben Zoma and Ben Azzai called by their fathers' names?",
+   "tag": "Bartenura",
+   "options": [
+    "Because they were ordained, but refused the title \"Rabbi\" out of humility, and were called by their fathers' names instead",
+    "Because he did not live long and was not ordained to be called \"Rabbi,\" they called him by his father's name; the same is true of Ben Azzai, and both of them were named Shimon.",
+    "Because their fathers were the greater sages of the generation, and a son is called by the name of the greater",
+    "Because he lived long but taught only in private, so the title \"Rabbi\" never became attached to his name"
+   ],
+   "correct": 1,
+   "distractors": "Variants of the same biographical explanation — ordination, lineage, and lifespan are each altered; only the locked answer gives Bartenura's reason (short life, no ordination)."
+  },
+  {
+   "mishnah": "4:1",
+   "n": 7,
+   "q": "What does learning from every person show, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "It shows that his wisdom is for the sake of Heaven, and also to be haughty and to boast with it before those smaller than he",
+    "It shows that he has no teacher of his own, and so must gather wisdom from whoever he meets",
+    "Even if the other person is lesser than he, since he is not concerned about his own honor and learns from those smaller than he, it shows that his wisdom is for the sake of Heaven and not to be haughty or to boast with it.",
+    "It shows that he learns in order to be honored by people, since he is willing to lower himself before them"
+   ],
+   "correct": 2,
+   "distractors": "A half-reversal of Bartenura's conclusion, a wrong inference from the same act, and a full reversal (learning for honor)."
+  },
+  {
+   "mishnah": "4:1",
+   "n": 8,
+   "q": "What kal va-chomer does Bartenura draw from \"for those who honor Me, I will honor\"?",
+   "tag": "Bartenura",
+   "options": [
+    "If flesh and blood honor those who honor them, all the more so should the Holy One, blessed be He, honor those who honor Him",
+    "If the Holy One, blessed be He, honors those who honor Him, all the more so should flesh and blood honor those who learn from every person",
+    "If a king of flesh and blood, whose honor is not his own, honors those who honor him, all the more so the King of honor",
+    "If the Holy One, blessed be He — who is the King of honor and created everything in His world only for His honor — honors those who honor Him, all the more so should flesh and blood do so."
+   ],
+   "correct": 3,
+   "distractors": "Direction reversal of the kal va-chomer, a wrong target imported from the previous card (learning from every person), and a subject swap in the premise."
+  },
+  {
+   "mishnah": "4:2",
+   "n": 1,
+   "q": "What did Ben Azzai say about running to a mitzvah and fleeing from a transgression?",
+   "tag": "Mishnah",
+   "options": [
+    "Be quick to a light mitzvah as to a weighty one, and flee from a transgression.",
+    "Be quick to a weighty mitzvah, but a light mitzvah may be done at leisure, and flee from a transgression",
+    "Be quick to a light mitzvah as to a weighty one, and flee from a weighty transgression, but a light one is forgiven",
+    "Walk calmly to a light mitzvah and run only to a weighty one, and flee from a transgression"
+   ],
+   "correct": 0,
+   "distractors": "Minimal-pair variants: each alters one clause of Ben Azzai's statement — the light/weighty equality or the flight from every transgression."
+  },
+  {
+   "mishnah": "4:2",
+   "n": 2,
+   "q": "Why should one run to a mitzvah and flee from a transgression?",
+   "tag": "Mishnah",
+   "options": [
+    "Because a mitzvah drags its reward after it, and a transgression drags its punishment after it",
+    "Because a mitzvah drags another mitzvah after it, and a transgression drags another transgression after it.",
+    "Because one mitzvah cancels a transgression, and one transgression cancels a mitzvah",
+    "Because a light mitzvah is equal to a weighty one in reward, and no one knows which is which"
+   ],
+   "correct": 1,
+   "distractors": "Wrong-reason variants: reward/punishment dragging, mutual cancellation, and the equality of light and weighty mitzvos — none is the Mishnah's chain reason."
+  },
+  {
+   "mishnah": "4:2",
+   "n": 3,
+   "q": "What is the reward of a mitzvah and the reward of a transgression, in Ben Azzai's words?",
+   "tag": "Mishnah",
+   "options": [
+    "The reward of a mitzvah is the World to Come, and the reward of a transgression is Gehinom",
+    "The reward of a mitzvah is a mitzvah, and the reward of a transgression is its punishment",
+    "The reward of a mitzvah is a mitzvah, and the reward of a transgression is a transgression.",
+    "The reward of a mitzvah is wealth, and the reward of a transgression is poverty"
+   ],
+   "correct": 2,
+   "distractors": "The classic reward/punishment pairing, a half-variant keeping only the first clause, and the wealth/poverty pairing imported from 4:9."
+  },
+  {
+   "mishnah": "4:2",
+   "n": 4,
+   "q": "What are Bartenura's two explanations of \"the reward of a mitzvah is a mitzvah\"?",
+   "tag": "Bartenura",
+   "options": [
+    "First: Heaven assists and presents to one who did one mitzvah another mitzvah to do, in order to give him reward for both. Second: the mitzvah itself is paid for in this world, so that its reward will not be diminished in the World to Come",
+    "First: whatever a person gains and enjoys in doing the mitzvah is itself counted for him as a separate mitzvah. Second: a mitzvah done before others drags those others to do mitzvos after him",
+    "First: the one who did a mitzvah has no further reward, for the mitzvah itself was his reward in this world. Second: Heaven records the mitzvah and gives its reward only in the World to Come",
+    "First: Heaven assists and presents to one who did one mitzvah another mitzvah to do, in order to give him reward for both. Second: whatever a person gains and enjoys in doing the mitzvah is itself counted for him as a separate mitzvah, and he receives reward for the mitzvah he did and for the pleasure and benefit he had in doing it."
+   ],
+   "correct": 3,
+   "distractors": "Set variants: each wrong option keeps at most one of Bartenura's two explanations and pairs it with a different account of reward."
+  },
+  {
+   "mishnah": "4:2",
+   "n": 5,
+   "q": "How does Bartenura explain \"the reward of a transgression is a transgression\"?",
+   "tag": "Bartenura",
+   "options": [
+    "The reward and benefit that reach a person through doing the transgression are counted for him like a transgression in themselves, and he is punished for the transgression he did and for the reward and benefit he received in doing it.",
+    "Heaven presents to one who did a transgression another transgression to do, in order to increase his punishment for both",
+    "The pleasure of a transgression is not counted at all; he is punished only for the act itself",
+    "One transgression makes the next one easier for him, and he is punished only for the first, which dragged the rest after it"
+   ],
+   "correct": 0,
+   "distractors": "A mirror-image of Bartenura's mitzvah explanation, a denial that the benefit is counted, and a chain-reading that limits punishment to the first act."
+  },
+  {
+   "mishnah": "4:3",
+   "n": 1,
+   "q": "What did he say about despising any person or holding any thing at a distance?",
+   "tag": "Mishnah",
+   "options": [
+    "Do not despise any thing, and do not hold any person at a distance",
+    "Do not despise any person, and do not hold any thing at a distance.",
+    "Do not despise any poor person, and do not hold any thing at a distance",
+    "Do not despise any person, and do not draw any thing close to yourself"
+   ],
+   "correct": 1,
+   "distractors": "A clause swap (person/thing), a narrowing to the poor, and a reversal of the second clause."
+  },
+  {
+   "mishnah": "4:3",
+   "n": 2,
+   "q": "Why should one not despise any person or hold any thing at a distance?",
+   "tag": "Mishnah",
+   "options": [
+    "Because there is no person who does not have his place, and there is no thing that does not have its hour",
+    "Because every person is created in the image of God, and every thing was created for a purpose",
+    "Because there is no person who does not have his hour, and there is no thing that does not have its place.",
+    "Because Hashem despises no creature, and a person should walk in His ways"
+   ],
+   "correct": 2,
+   "distractors": "The hour/place pair swapped between person and thing, plus two true-sounding reasons the Mishnah does not give here."
+  },
+  {
+   "mishnah": "4:3",
+   "n": 3,
+   "q": "What does \"do not despise any person\" mean, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Do not say, \"So-and-so is beneath me, and I have nothing to learn from him\"",
+    "Do not say, \"What can so-and-so do to help me?\"",
+    "Do not mock a person for his poverty, for his lot may change",
+    "Do not say, \"What can so-and-so do to harm me?\""
+   ],
+   "correct": 3,
+   "distractors": "The learning-from-everyone theme of 4:1, the same question reversed (harm/help), and the poverty theme of 4:9."
+  },
+  {
+   "mishnah": "4:3",
+   "n": 4,
+   "q": "What does \"do not hold at a distance\" mean, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "About anything that should be a concern, do not say, \"It is far from happening and there is no need to worry about it.\"",
+    "About a mitzvah that seems beyond you, do not say, \"It is far from me and I cannot do it\"",
+    "About a person who has strayed, do not say, \"He is far from repenting and there is no hope for him\"",
+    "Do not distance yourself from the troubles of the community, for they may reach you as well"
+   ],
+   "correct": 0,
+   "distractors": "Other 'far' sayings: a distant mitzvah, a distant penitent, and distancing oneself from the community — none is Bartenura's gloss on this phrase."
+  },
+  {
+   "mishnah": "4:4",
+   "n": 1,
+   "q": "What did Rabbi Levitas, a man of Yavneh, say about humility?",
+   "tag": "Mishnah",
+   "options": [
+    "Be lowly of spirit, for the hope of man is the worm",
+    "Be very, very lowly of spirit, for the hope of man is the worm.",
+    "Be very, very lowly of spirit, for in the end man returns to dust and ashes",
+    "Be very, very patient, for the hope of man is the worm"
+   ],
+   "correct": 1,
+   "distractors": "The doubled 'very, very' dropped, the worm ending replaced with dust, and the trait swapped for patience — minimal-pair variants of Rabbi Levitas's words."
+  },
+  {
+   "mishnah": "4:4",
+   "n": 2,
+   "q": "What did Rabbi Yochanan ben Beroka say about one who profanes the Name of Heaven in secret?",
+   "tag": "Mishnah",
+   "options": [
+    "Whoever profanes the Name of Heaven in public is punished in secret",
+    "Whoever profanes the Name of Heaven in secret is punished in secret, measure for measure",
+    "Whoever profanes the Name of Heaven in secret is punished in public.",
+    "Whoever profanes the Name of Heaven in secret is forgiven if he repents before anyone discovers it"
+   ],
+   "correct": 2,
+   "distractors": "Direction reversal (public/secret), a measure-for-measure variant, and a repentance exemption the Mishnah does not give."
+  },
+  {
+   "mishnah": "4:4",
+   "n": 3,
+   "q": "Is there a difference between unwitting and deliberate in profaning the Name?",
+   "tag": "Mishnah",
+   "options": [
+    "Yes — one who does it deliberately is punished in public, but one who does it unwittingly is punished only in secret",
+    "Yes — one who does it unwittingly is not counted as profaning the Name at all",
+    "Yes — one who does it deliberately is punished double, in secret and in public",
+    "No — one who does it unwittingly and one who does it deliberately are the same in profaning the Name."
+   ],
+   "correct": 3,
+   "distractors": "Three ways of drawing the distinction the Mishnah explicitly refuses to draw."
+  },
+  {
+   "mishnah": "4:4",
+   "n": 4,
+   "q": "Why does Bartenura say one must be \"very, very\" lowly of spirit, unlike other traits?",
+   "tag": "Bartenura",
+   "options": [
+    "With other traits the middle way is praiseworthy, but with pride it is not so; one should lean to the far extreme of lowliness of spirit, because pride is most disgusting, and most people stumble in it and do not separate from it, so an extra distancing is needed.",
+    "With pride too the middle way is praiseworthy; \"very, very\" is only an emphasis of speech, not a call to an extreme",
+    "Because humility is the crown of all the traits, and one who reaches its extreme merits the World to Come",
+    "Because a person must make his lowliness match the worm, which is the hope of man at his end"
+   ],
+   "correct": 0,
+   "distractors": "The middle-way rule Bartenura excludes for pride, a reward-based reason, and the Mishnah's own worm reason imported as if it were Bartenura's explanation."
+  },
+  {
+   "mishnah": "4:5",
+   "n": 1,
+   "q": "What is granted to one who learns Torah in order to teach?",
+   "tag": "Mishnah",
+   "options": [
+    "It is granted to him to learn and to teach, to observe and to do",
+    "It is granted to him to learn and to teach.",
+    "It is NOT granted to him",
+    "It is granted to him to teach, but not to learn further"
+   ],
+   "correct": 1,
+   "distractors": "The grant of the next clause in the same Mishnah ('in order to do'), the alternate reading Bartenura records ('it is NOT granted to him'), and a teach-only variant."
+  },
+  {
+   "mishnah": "4:5",
+   "n": 2,
+   "q": "What is granted to one who learns Torah in order to do?",
+   "tag": "Mishnah",
+   "options": [
+    "It is granted to him to learn and to teach",
+    "It is granted to him to observe and to do",
+    "It is granted to him to learn and to teach, to observe and to do.",
+    "It is granted to him to learn and to observe, but not to teach"
+   ],
+   "correct": 2,
+   "distractors": "The grant of the previous clause in the same Mishnah, and two partial-list variants of the fourfold grant."
+  },
+  {
+   "mishnah": "4:5",
+   "n": 3,
+   "q": "What did Rabbi Tzadok say not to make of the words of Torah?",
+   "tag": "Mishnah",
+   "options": [
+    "Do not make them a spade to magnify yourself with them, and not a crown to dig with them",
+    "Do not make them a crown to magnify yourself with them, and not a ladder to climb to greatness with them",
+    "Do not make them a crown to magnify yourself with them — but a spade to dig with them is permitted to a teacher of children",
+    "Do not make them a crown to magnify yourself with them, and not a spade to dig with them."
+   ],
+   "correct": 3,
+   "distractors": "A crown/spade swap, a ladder variant for the spade, and the teacher's payment (Bartenura's topic in this Mishnah) imported as a permission in Rabbi Tzadok's words."
+  },
+  {
+   "mishnah": "4:5",
+   "n": 4,
+   "q": "What did Hillel say about one who makes use of the crown, and what is the conclusion?",
+   "tag": "Mishnah",
+   "options": [
+    "\"He who makes use of the crown will perish.\" From this you have learned: whoever benefits from the words of Torah removes his life from the world.",
+    "\"He who makes use of the crown will perish.\" From this you have learned: whoever benefits from the words of Torah loses his share in the World to Come",
+    "\"He who makes use of the crown will be honored in the end.\" From this you have learned: whoever benefits from the words of Torah removes his life from the world",
+    "\"He who makes use of the spade will perish.\" From this you have learned: whoever benefits from the words of Torah removes his life from the world"
+   ],
+   "correct": 0,
+   "distractors": "The conclusion's wording altered (life in this world / share in the World to Come), the saying reversed, and crown swapped for the spade of the same Mishnah."
+  },
+  {
+   "mishnah": "4:5",
+   "n": 5,
+   "q": "How does Bartenura explain \"learns in order to teach\" and \"learns in order to do,\" and which reading is the main one?",
+   "tag": "Bartenura",
+   "options": [
+    "\"Learns in order to teach\" means one whose intent is to be occupied with Torah constantly, without intending to do kindness with people — like Rabbah; even so, his thought is fulfilled. \"Learns in order to do\" is one who wants Torah and also kindness — like Abbaye — and he merits to learn, teach, observe and do. Some explain \"in order to teach\" as in order to be called \"Rabbi\" and read \"it is NOT granted to him,\" and this reading is the main one, found in most books",
+    "\"Learns in order to teach\" means one whose intent is to be occupied with Torah constantly, without intending to do kindness with people — like Rabbah; even so, his thought is fulfilled. \"Learns in order to do\" is one who wants Torah and also kindness — like Abbaye — and he merits to learn, teach, observe and do. Some explain \"in order to teach\" as in order to be called \"Rabbi\" and read \"it is NOT granted to him,\" but Bartenura found the first reading in most books, and it is the main one.",
+    "\"Learns in order to teach\" is one who wants Torah and also kindness — like Abbaye. \"Learns in order to do\" means one whose intent is to be occupied with Torah constantly, without intending to do kindness with people — like Rabbah. Some explain \"in order to teach\" as in order to be called \"Rabbi\" and read \"it is NOT granted to him,\" but Bartenura found the first reading in most books, and it is the main one",
+    "\"Learns in order to teach\" means in order to be called \"Rabbi,\" and it is granted to him to learn and to teach. \"Learns in order to do\" is one who wants Torah and also kindness — like Abbaye. The reading \"it is NOT granted to him\" is a scribal error and is not recorded by Bartenura"
+   ],
+   "correct": 1,
+   "distractors": "The girsa card: wrong options reverse Bartenura's conclusion about which reading is main, swap the Rabbah/Abbaye examples between the two clauses, or promote the 'called Rabbi' explanation to the main reading."
+  },
+  {
+   "mishnah": "4:5",
+   "n": 6,
+   "q": "What does \"a crown to magnify yourself\" mean, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Do not say, \"I will learn so that I will be given a living from the community\"; rather, learn out of love, and in the end the honor will come",
+    "Do not say, \"I will learn so that I will be called 'Rabbi' and they will seat me at the head\"; rather, learn in order to be worthy of being called \"Rabbi\"",
+    "Do not say, \"I will learn so that I will be called 'Rabbi' and they will seat me at the head\"; rather, learn out of love, and in the end the honor will come.",
+    "Do not say, \"I will learn so that I will be called 'Rabbi' and they will seat me at the head\"; rather, learn out of love, and in the end wealth will come"
+   ],
+   "correct": 2,
+   "distractors": "The spade motive (a living) in place of the crown motive, a worthiness variant, and honor swapped for the wealth of 4:9."
+  },
+  {
+   "mishnah": "4:5",
+   "n": 7,
+   "q": "What does \"a spade to dig with them\" mean, and what payment may a teacher of children take?",
+   "tag": "Bartenura",
+   "options": [
+    "Do not learn Torah in order to make it a craft to earn a living from, like a spade to dig with. Teachers of children take payment for teaching itself, but payment for guarding the children is forbidden to take",
+    "Do not learn Torah in order to make it a craft to earn a living from, like a spade to dig with. Teachers of children take no payment at all — not for guarding, not for the cantillation, and not for teaching",
+    "Do not learn Torah in order to make it a craft to earn a living from, like a spade to dig with. Teachers of children take only payment for guarding the children and payment for the division of the cantillation; payment for teaching is permitted to one who teaches adults",
+    "Do not learn Torah in order to make it a craft to earn a living from, like a spade to dig with. Teachers of children take only payment for guarding the children and payment for the division of the cantillation; but payment for teaching is forbidden to take — \"just as I [taught] for free, so too you [teach] for free.\""
+   ],
+   "correct": 3,
+   "distractors": "The permitted/forbidden payments swapped, a stricter no-payment-at-all variant, and the teaching prohibition limited to children."
+  },
+  {
+   "mishnah": "4:6",
+   "n": 1,
+   "q": "What did Rabbi Yose say about one who honors the Torah and one who profanes it?",
+   "tag": "Mishnah",
+   "options": [
+    "Whoever honors the Torah, his body is honored by people; and whoever profanes the Torah, his body is profaned by people.",
+    "Whoever honors the Torah will in the end be honored in the World to Come; and whoever profanes the Torah will in the end be disgraced in the World to Come",
+    "Whoever honors the Torah, his soul is honored by people; and whoever profanes the Torah, his soul is profaned by people",
+    "Whoever honors the Torah, his body is profaned by people; and whoever profanes the Torah, his body is honored by people"
+   ],
+   "correct": 0,
+   "distractors": "The outcome moved to the World to Come, body swapped for soul, and the two outcomes reversed — variants of Rabbi Yose's body-for-body statement."
+  },
+  {
+   "mishnah": "4:6",
+   "n": 2,
+   "q": "What is the first explanation of who is included in \"one who honors the Torah\"?",
+   "tag": "Bartenura",
+   "options": [
+    "One who honors a Torah scroll and honors those who learn Torah and those occupied with it — all of these are included in \"one who honors the Torah\"",
+    "One who expounds the missing and extra letters in the Torah and shows a reason for every single embellishment, to say that there is nothing in it in vain — there is no honor of Torah greater than this.",
+    "One who writes a Torah scroll with his own hand and gives it to the congregation",
+    "One who stands when a Torah scroll is carried past and does not speak during its reading"
+   ],
+   "correct": 1,
+   "distractors": "Bartenura's other explanation of the same phrase (the next card), plus two plausible acts of honoring the Torah that are not his first explanation."
+  },
+  {
+   "mishnah": "4:6",
+   "n": 3,
+   "q": "What is the other explanation of who is included in \"one who honors the Torah\"?",
+   "tag": "Bartenura",
+   "options": [
+    "One who expounds the missing and extra letters in the Torah and shows a reason for every single embellishment, to say that there is nothing in it in vain — there is no honor of Torah greater than this",
+    "One who builds a house of study and fills it with books for those who learn Torah",
+    "One who honors a Torah scroll and honors those who learn Torah and those occupied with it — all of these are included in \"one who honors the Torah.\"",
+    "One who honors the Torah by teaching it to children without payment"
+   ],
+   "correct": 2,
+   "distractors": "Bartenura's first explanation of the same phrase (the previous card), plus two plausible honor-of-Torah acts drawn from this perek's themes."
+  },
+  {
+   "mishnah": "4:7",
+   "n": 1,
+   "q": "What does one who holds himself back from judgment remove from himself?",
+   "tag": "Mishnah",
+   "options": [
+    "Enmity, robbery, and a false testimony",
+    "Robbery, a vain oath, and arrogance of spirit",
+    "Enmity, a vain oath, and slander of the litigants",
+    "Enmity, robbery, and a vain oath."
+   ],
+   "correct": 3,
+   "distractors": "Set variants of the Mishnah's three: each keeps two of enmity / robbery / vain oath and replaces one."
+  },
+  {
+   "mishnah": "4:7",
+   "n": 2,
+   "q": "What is one whose heart is haughty in giving a ruling?",
+   "tag": "Mishnah",
+   "options": [
+    "He is a fool, wicked, and haughty of spirit.",
+    "He is a fool, a boor, and haughty of spirit",
+    "He is wicked, haughty of spirit, and quick to anger",
+    "He is a fool, wicked, and lowly of spirit"
+   ],
+   "correct": 0,
+   "distractors": "Set variants of the Mishnah's three labels: boor and quick-to-anger substituted, and the third label reversed to its opposite."
+  },
+  {
+   "mishnah": "4:7",
+   "n": 3,
+   "q": "What are Bartenura's two explanations of \"one who holds himself back from judgment\"?",
+   "tag": "Bartenura",
+   "options": [
+    "In a place where there is someone greater than he; or, he refuses every case, even one that no greater judge can take",
+    "In a place where there is someone greater than he; or, he tells the litigants that they should compromise.",
+    "He tells the litigants that they should compromise; or, he accepts only cases of money and not cases of persons",
+    "He holds himself back only from capital cases; or, he tells the litigants that they should compromise"
+   ],
+   "correct": 1,
+   "distractors": "Pair variants: each wrong option keeps one of Bartenura's two explanations and pairs it with a different restraint."
+  },
+  {
+   "mishnah": "4:7",
+   "n": 4,
+   "q": "Why does judging bring enmity, robbery, and a vain oath, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Enmity: perhaps he will declare the innocent liable, and the loser will hate him for it. Robbery: the one who leaves court liable hates the judge, saying in his heart, \"He did not turn [the case] to my merit.\" A vain oath: perhaps he will impose an oath on one who is not liable for it, bringing him to a vain oath",
+    "Enmity: the one who leaves court liable hates the judge, saying in his heart, \"He did not turn [the case] to my merit.\" Robbery: perhaps he will declare the innocent liable, and robbery will come about through him. A vain oath: the litigants swear to accept his ruling and afterwards break their word, and their oath is in vain",
+    "Enmity: the one who leaves court liable hates the judge, saying in his heart, \"He did not turn [the case] to my merit.\" Robbery: perhaps he will declare the innocent liable, and robbery will come about through him. A vain oath: perhaps he will impose an oath on one who is not liable for it, bringing him to a vain oath.",
+    "Enmity: the one who leaves court liable hates the judge, saying in his heart, \"He did not turn [the case] to my merit.\" Robbery: the judge may be drawn to take a bribe from the richer litigant. A vain oath: perhaps he will impose an oath on one who is not liable for it, bringing him to a vain oath"
+   ],
+   "correct": 2,
+   "distractors": "Mapping variants: the enmity and robbery explanations swapped, the vain-oath mechanism replaced, and robbery replaced with the bribe of 4:22."
+  },
+  {
+   "mishnah": "4:7",
+   "n": 5,
+   "q": "What is \"haughty of heart in ruling,\" according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Ruling while standing rather than seated, as one who is eager to leave",
+    "Ruling on a case that involves his own relatives or friends",
+    "Ruling quickly, after full examination and deliberation, because he is certain of the law",
+    "Ruling without examination and without waiting (deliberation)."
+   ],
+   "correct": 3,
+   "distractors": "Two other judicial faults, and the same speed with the examination Bartenura says is missing — the qualifier is the point."
+  },
+  {
+   "mishnah": "4:8",
+   "n": 1,
+   "q": "What did he say about judging alone?",
+   "tag": "Mishnah",
+   "options": [
+    "Do not be a judge alone, for there is no judge alone except One.",
+    "Do not be a judge alone, for there is no judge alone except an expert (mumcheh) whose generation accepted him",
+    "Do not be a judge alone, for two judges are better than one, and three are better than two",
+    "Do not be a judge alone, for a single judge may not impose an oath on the litigants"
+   ],
+   "correct": 0,
+   "distractors": "The expert of Bartenura's gloss (the next cards), a numbers reason, and the oath of 4:7 imported as the reason."
+  },
+  {
+   "mishnah": "4:8",
+   "n": 2,
+   "q": "What should a judge not say to his colleagues, and why?",
+   "tag": "Mishnah",
+   "options": [
+    "Do not say, \"Accept my opinion,\" for you are permitted [to insist] and they are not",
+    "Do not say, \"Accept my opinion,\" for they are permitted [to disagree] and you are not.",
+    "Do not say, \"Accept my opinion,\" for a judge must persuade his colleagues by reasoning, and not by his authority",
+    "Do not say, \"Accept my opinion,\" unless you are the eldest of the judges on the court"
+   ],
+   "correct": 1,
+   "distractors": "The permitted/not-permitted clause reversed, a persuasion reason, and an eldest-judge exception."
+  },
+  {
+   "mishnah": "4:8",
+   "n": 3,
+   "q": "When does Bartenura say even an expert should not judge alone, and when may he?",
+   "tag": "Bartenura",
+   "options": [
+    "Even an expert should not judge alone when the litigants accepted him upon themselves; but when they did not accept him, he may judge alone even as a matter of piety",
+    "An expert may judge alone in all cases, and there is no added piety in refusing",
+    "Even though a single expert may judge, it is the way of piety that even an expert not judge alone — but only when the litigants did not accept him upon themselves for judgment; if the litigants accepted him upon themselves, he judges alone even as a matter of piety.",
+    "Even an expert may never judge alone — not even when the litigants accepted him upon themselves for judgment"
+   ],
+   "correct": 2,
+   "distractors": "The acceptance condition reversed, the piety layer dropped, and the acceptance exception dropped."
+  },
+  {
+   "mishnah": "4:8",
+   "n": 4,
+   "q": "Who is the \"One\" who judges alone?",
+   "tag": "Bartenura",
+   "options": [
+    "The king, who alone may judge the cases of the kingdom",
+    "The head of the Sanhedrin, when the court is not in session",
+    "A single expert judge (mumcheh) whom the litigants accepted upon themselves",
+    "The Holy One, blessed be He, who is unique in His world."
+   ],
+   "correct": 3,
+   "distractors": "Other sole authorities: the king, the head of the Sanhedrin, and the accepted expert of Bartenura's gloss in this Mishnah."
+  },
+  {
+   "mishnah": "4:8",
+   "n": 5,
+   "q": "Why are \"they permitted and not you,\" according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Since you joined them with you, it is fitting that the judgment be decided according to the majority.",
+    "Because your colleagues are greater in wisdom than you, and the lesser must yield to the greater",
+    "Because a judge who summons colleagues gives up his own vote entirely, and only theirs is counted",
+    "Because the litigants accepted your colleagues upon themselves, and did not accept you"
+   ],
+   "correct": 0,
+   "distractors": "Wisdom, waiver, and litigant-acceptance reasons in place of Bartenura's majority rule."
+  },
+  {
+   "mishnah": "4:9",
+   "n": 1,
+   "q": "What did Rabbi Yonasan say about one who fulfills the Torah in poverty?",
+   "tag": "Mishnah",
+   "options": [
+    "Whoever fulfills the Torah in poverty will in the end fulfill it in poverty as well, for his lot does not change",
+    "Whoever fulfills the Torah in poverty will in the end fulfill it in wealth.",
+    "Whoever fulfills the Torah in poverty will in the end be released from it in wealth",
+    "Whoever fulfills the Torah in poverty will in the end neglect it in wealth"
+   ],
+   "correct": 1,
+   "distractors": "Same-state, release, and the opposite clause's outcome (neglect in wealth) substituted for Rabbi Yonasan's end."
+  },
+  {
+   "mishnah": "4:9",
+   "n": 2,
+   "q": "What did Rabbi Yonasan say about one who neglects the Torah in wealth?",
+   "tag": "Mishnah",
+   "options": [
+    "Whoever neglects the Torah in wealth will in the end fulfill it in poverty",
+    "Whoever neglects the Torah in wealth will in the end neglect it in wealth as well, for habit does not change",
+    "Whoever neglects the Torah in wealth will in the end neglect it in poverty.",
+    "Whoever neglects the Torah in wealth will in the end be punished with poverty, but will return to the Torah there"
+   ],
+   "correct": 2,
+   "distractors": "The opposite clause's outcome, a same-state variant, and a punishment-with-return variant."
+  },
+  {
+   "mishnah": "4:9",
+   "n": 3,
+   "q": "Who is \"one who fulfills the Torah in poverty,\" according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "One who has no work at all, and spends all his days in the house of study",
+    "One who gives away his food to others and fasts, in order to be occupied with Torah",
+    "One who is pressed for his food and works extra hours, so that others can be occupied with Torah",
+    "One who is pressed for his food and holds back from his work in order to be occupied with Torah."
+   ],
+   "correct": 3,
+   "distractors": "No-work, fasting, and supporting-others variants of Bartenura's pressed worker who holds back from his own work."
+  },
+  {
+   "mishnah": "4:9",
+   "n": 4,
+   "q": "Why does one neglect the Torah in wealth, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Because of his great wealth he must turn his heart now to here and now to there, and he has no free time to be occupied with Torah.",
+    "Because of his great wealth he becomes proud, and pride drives the Torah away from his heart",
+    "Because of his great wealth he is occupied with honoring the Torah in public, and has no time left to learn it himself",
+    "Because he trusts in his wealth and fears losing it, and his heart is given to guarding it"
+   ],
+   "correct": 0,
+   "distractors": "The pride of 4:4, public honor of the Torah, and trust in wealth — three other wealth-perils in place of Bartenura's scattered heart."
+  },
+  {
+   "mishnah": "4:10",
+   "n": 1,
+   "q": "What did Rabbi Meir say about business and Torah?",
+   "tag": "Mishnah",
+   "options": [
+    "Engage much in business, and be occupied with Torah in the time that remains",
+    "Engage little in business, and be occupied with Torah.",
+    "Engage little in Torah, and be occupied with business",
+    "Do not engage in business at all, and be occupied with Torah"
+   ],
+   "correct": 1,
+   "distractors": "Quantity variants and a full reversal of Rabbi Meir's two clauses."
+  },
+  {
+   "mishnah": "4:10",
+   "n": 2,
+   "q": "How should one be of spirit before every person?",
+   "tag": "Mishnah",
+   "options": [
+    "Be lowly of spirit before every sage, but stand firm before the ignorant",
+    "Be firm of spirit before every person, so that no one leads you astray",
+    "Be lowly of spirit before every person.",
+    "Be lowly of spirit before your teacher, as the reverence of your teacher is like the reverence of Heaven"
+   ],
+   "correct": 2,
+   "distractors": "A sage-only narrowing, a reversal to firmness, and the teacher-reverence of 4:12 in place of every person."
+  },
+  {
+   "mishnah": "4:10",
+   "n": 3,
+   "q": "What happens if one neglects the Torah, and what if one labors in Torah?",
+   "tag": "Mishnah",
+   "options": [
+    "If you neglect the Torah, He has much punishment to give you; and if you labor in Torah, there are many idle things (batelim) to assist you",
+    "If you neglect the Torah, there are many idle things (batelim) against you; and if you labor in Torah, your reward is paid to you through an agent",
+    "If you neglect the Torah, you lose only that day's reward; and if you labor in Torah, He has much reward to give you",
+    "If you neglect the Torah, there are many idle things (batelim) against you; and if you labor in Torah, He has much reward to give you."
+   ],
+   "correct": 3,
+   "distractors": "The two halves cross-swapped, the agent payment Bartenura denies (in this Mishnah), and a limited-loss variant."
+  },
+  {
+   "mishnah": "4:10",
+   "n": 4,
+   "q": "What does \"engage little in business\" mean, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Reduce your occupation with your merchandise and your craft, and let your main occupation be in Torah.",
+    "Abandon your merchandise and your craft entirely, and let your occupation be in Torah alone",
+    "Reduce your occupation with Torah, and let your main occupation be in your merchandise and your craft, to support your learning",
+    "Reduce your occupation with your merchandise and your craft on weekdays, and let your main occupation be in Torah on Shabbos"
+   ],
+   "correct": 0,
+   "distractors": "Total abandonment (stricter than Bartenura), the two occupations reversed, and a weekday/Shabbos split."
+  },
+  {
+   "mishnah": "4:10",
+   "n": 5,
+   "q": "What are Bartenura's two explanations of the many \"batelim\" against one who neglects Torah?",
+   "tag": "Bartenura",
+   "options": [
+    "First: many things that will help to make you neglect it. Second: there are in the world several idle students who will draw you into their idleness and away from Torah",
+    "First: many things that will help to make you neglect it. Second: there are in the world several \"idle ones\" — the wicked and bad animals, who are idle — and through them the Holy One, blessed be He, will bring punishment upon you.",
+    "First: many idle hours will stand against you as accusers in Heaven. Second: there are in the world several \"idle ones\" — the wicked and bad animals, who are idle — and through them the Holy One, blessed be He, will bring punishment upon you",
+    "First: many idle thoughts will enter your heart and confuse your learning. Second: several idle demons were created to disturb those who neglect the Torah"
+   ],
+   "correct": 1,
+   "distractors": "Pair variants: each wrong option keeps at most one of Bartenura's two explanations of 'batelim' and pairs it with another idleness."
+  },
+  {
+   "mishnah": "4:10",
+   "n": 6,
+   "q": "How is the reward of one who labors in Torah paid, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "He pays your reward through an agent, so that it is certain and recorded; and in this the measure of good exceeds the measure of punishment",
+    "He Himself pays your reward, and not through an agent; and in this the measure of punishment exceeds the measure of good",
+    "He Himself pays your reward, and not through an agent; and in this the measure of good exceeds the measure of punishment.",
+    "An advocate (praklit) presents your deeds, and he pays your reward on His behalf; and in this the measure of good exceeds the measure of punishment"
+   ],
+   "correct": 2,
+   "distractors": "The agent Bartenura excludes, the good/punishment measures reversed, and the advocate of 4:11 imported as the payer."
+  },
+  {
+   "mishnah": "4:11",
+   "n": 1,
+   "q": "What does one who does one mitzvah acquire, and one who commits one transgression?",
+   "tag": "Mishnah",
+   "options": [
+    "One who does one mitzvah acquires one advocate; one who commits one transgression acquires one advocate as well, to plead his excuses",
+    "One who does one mitzvah acquires a shield before punishment; one who commits one transgression acquires one accuser",
+    "One who does one mitzvah has it recorded in a book; one who commits one transgression acquires one accuser",
+    "One who does one mitzvah acquires one advocate; one who commits one transgression acquires one accuser."
+   ],
+   "correct": 3,
+   "distractors": "An advocate for the transgression too, the shield of the next clause in this Mishnah, and a recording-book variant."
+  },
+  {
+   "mishnah": "4:11",
+   "n": 2,
+   "q": "What are teshuvah and good deeds compared to?",
+   "tag": "Mishnah",
+   "options": [
+    "Teshuvah and good deeds are like a shield before punishment.",
+    "Teshuvah and good deeds are like a crown that rises above the other crowns",
+    "Teshuvah and good deeds are like a tail to lions, lowly but attached to greatness",
+    "Teshuvah and good deeds are like ink written on new paper, which is not erased"
+   ],
+   "correct": 0,
+   "distractors": "Images imported from 4:13 (the crowns), 4:15 (tail to lions), and 4:20 (ink on new paper) in place of the shield."
+  },
+  {
+   "mishnah": "4:11",
+   "n": 3,
+   "q": "What did Rabbi Yochanan HaSandlar say about an assembly for the sake of Heaven?",
+   "tag": "Mishnah",
+   "options": [
+    "Every assembly that is for the sake of Heaven will in the end not endure; and one that is not for the sake of Heaven will in the end endure",
+    "Every assembly that is for the sake of Heaven will in the end endure; and one that is not for the sake of Heaven will in the end not endure.",
+    "Every assembly that is for the sake of Heaven will in the end endure, if all its members are in complete agreement",
+    "Every assembly that is not for the sake of Heaven will in the end endure, if it is large and united"
+   ],
+   "correct": 1,
+   "distractors": "The two ends reversed, and endurance made conditional on agreement or on size."
+  },
+  {
+   "mishnah": "4:11",
+   "n": 4,
+   "q": "What is a \"praklit\" (advocate)?",
+   "tag": "Bartenura",
+   "options": [
+    "A bad interceder",
+    "One who calls out complaints (koreh tigar)",
+    "A good interceding angel.",
+    "One who hates complaints (soneh tigar)"
+   ],
+   "correct": 2,
+   "distractors": "The kateigor of the same Mishnah — its definition and its etymology — and the sanigor's etymology: the whole word-family of this Mishnah."
+  },
+  {
+   "mishnah": "4:11",
+   "n": 5,
+   "q": "What is a \"kateigor\" (accuser), and what does the word mean?",
+   "tag": "Bartenura",
+   "options": [
+    "A bad interceder. The expression kateigor means \"one who hates complaints\" (soneh tigar); and sanigor, the opposite of kateigor, means \"one who calls out complaints\" (koreh tigar)",
+    "A good interceding angel. The expression kateigor means \"one who calls out complaints\" (koreh tigar); and sanigor, the opposite of kateigor, means \"one who hates complaints\" (soneh tigar)",
+    "A bad interceder. The expression kateigor means \"one who calls out complaints\" (koreh tigar); and sanigor, the opposite of kateigor, means \"one who loves complaints\" (ohev tigar)",
+    "A bad interceder. The expression kateigor means \"one who calls out complaints\" (koreh tigar); and sanigor, the opposite of kateigor, means \"one who hates complaints\" (soneh tigar)."
+   ],
+   "correct": 3,
+   "distractors": "The two etymologies swapped, the kateigor replaced with the praklit of the previous card, and sanigor given a minimal-pair etymology."
+  },
+  {
+   "mishnah": "4:12",
+   "n": 1,
+   "q": "How should the honor of your student, your colleague, and your teacher be regarded?",
+   "tag": "Mishnah",
+   "options": [
+    "Let the honor of your student be dear to you as your own; the honor of your colleague as the reverence of your teacher; and the reverence of your teacher as the reverence of Heaven.",
+    "Let the honor of your student be dear to you as your own; the honor of your colleague as your own as well; and the reverence of your teacher as the reverence of your colleague",
+    "Let the honor of your student be dear to you as the reverence of your teacher; the honor of your colleague as your own; and the reverence of your teacher as the reverence of Heaven",
+    "Let the honor of your student be dear to you as your own; the honor of your colleague as the reverence of Heaven; and the reverence of your teacher as the reverence of your teacher only"
+   ],
+   "correct": 0,
+   "distractors": "Set variants: the three levels (own / teacher's reverence / Heaven's reverence) permuted among student, colleague, and teacher."
+  },
+  {
+   "mishnah": "4:12",
+   "n": 2,
+   "q": "How did Moshe treat the honor of his student as his own?",
+   "tag": "Bartenura",
+   "options": [
+    "Moshe said to Yehoshua, his student, \"Bi adoni\" (\"by me, my master\") — he called his student \"my master\"",
+    "Moshe said to Yehoshua, his student, \"Choose for us men\" — he made him equal to himself.",
+    "Moshe placed his hands on Yehoshua and blessed him before all of Israel, in the sight of the whole congregation",
+    "Moshe seated Yehoshua at his right hand in the tent, before all the elders of Israel"
+   ],
+   "correct": 1,
+   "distractors": "Aharon's 'Bi adoni' of the next card reassigned to Moshe, and two public-honor scenes in place of Bartenura's proof."
+  },
+  {
+   "mishnah": "4:12",
+   "n": 3,
+   "q": "How did Aharon treat the honor of his colleague as the reverence of a teacher?",
+   "tag": "Bartenura",
+   "options": [
+    "Aharon said to Moshe, \"Choose for us men\" — he made him equal to himself",
+    "Aharon would not speak before Moshe at the bush, saying that his brother was greater than he",
+    "Aharon said to Moshe, \"Bi adoni\" (\"by me, my master\") — although his brother was older than he in years, he called him \"my master.\"",
+    "Aharon said to Moshe, \"Bi adoni\" (\"by me, my master\") — because Moshe was older than he in years, he called him \"my master\""
+   ],
+   "correct": 2,
+   "distractors": "Moshe's 'Choose for us men' of the previous card reassigned to Aharon, a silence variant, and the correct words with the age detail reversed (Aharon was the elder)."
+  },
+  {
+   "mishnah": "4:12",
+   "n": 4,
+   "q": "What shows that the reverence of one's teacher is like the reverence of Heaven?",
+   "tag": "Bartenura",
+   "options": [
+    "It is written, \"Choose for us men\" — since Yehoshua was made equal to Moshe, rebellion against a teacher is like rebellion against Heaven",
+    "It is written, \"Bi adoni\" (\"by me, my master\") — although his brother was older than he in years, he called him \"my master\"",
+    "It is written, \"And you shall honor the face of a zaken\" — one who has acquired wisdom; and honor of the teacher is learned from honor of the wise",
+    "It is written, \"Adoni Moshe, kela'em\" (\"my master Moshe, destroy them\") — destroy them from the world; since they rebelled against you, it is as if they rebelled against the Holy One, blessed be He, and they are liable to destruction."
+   ],
+   "correct": 3,
+   "distractors": "The two previous cards' proofs reassigned to this clause, and the crown-of-Torah verse of 4:13."
+  },
+  {
+   "mishnah": "4:13",
+   "n": 1,
+   "q": "What did Rabbi Yehuda say about being careful in study?",
+   "tag": "Mishnah",
+   "options": [
+    "Be careful in study, for an error in study rises up as deliberate.",
+    "Be careful in study, for an error in study is forgiven like any other unwitting act",
+    "Be careful in study, for an error in study rises up as two deliberate acts",
+    "Be careful in prayer, for an error in prayer rises up as deliberate"
+   ],
+   "correct": 0,
+   "distractors": "The unwitting/deliberate equation of 4:4 denied, a doubled penalty, and study swapped for prayer."
+  },
+  {
+   "mishnah": "4:13",
+   "n": 2,
+   "q": "What are the three crowns, and what rises above them?",
+   "tag": "Mishnah",
+   "options": [
+    "There are three crowns: the crown of Torah, the crown of kehunah, and the crown of prophecy; and the crown of a good name rises above them",
+    "There are three crowns: the crown of Torah, the crown of kehunah, and the crown of kingship; and the crown of a good name rises above them.",
+    "There are three crowns: the crown of Torah, the crown of kingship, and the crown of wealth; and the crown of a good name rises above them",
+    "There are three crowns: the crown of Torah, the crown of kehunah, and the crown of kingship; and the crown of a good name is equal to them"
+   ],
+   "correct": 1,
+   "distractors": "Prophecy and wealth substituted for kehunah/kingship, and the good name's crown demoted from 'rises above' to 'equal'."
+  },
+  {
+   "mishnah": "4:13",
+   "n": 3,
+   "q": "What does an error in study lead to, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "If you err in a ruling because you were not exact in your study, and you come to forbid the permitted, the Holy One, blessed be He, counts it upon you as if you had done it deliberately",
+    "If you err in reciting the Shema because you were not exact in your study, the Holy One, blessed be He, counts it upon you as if you had done it deliberately",
+    "If you err in a ruling because you were not exact in your study, and you come to permit the forbidden, the Holy One, blessed be He, counts it upon you as if you had done it deliberately.",
+    "If you err in a ruling because you were not exact in your study, the ruling is void, but no guilt is counted upon you at all"
+   ],
+   "correct": 2,
+   "distractors": "The error's direction reversed (forbidding the permitted), a recitation error in place of a ruling, and a void-but-guiltless variant."
+  },
+  {
+   "mishnah": "4:13",
+   "n": 4,
+   "q": "What are the three crowns, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "They are the crowns given at Sinai: the crown of Torah to Moshe, the crown of kehunah to Aharon, and the crown of kingship to David",
+    "They are the crowns (tagin) placed on the letters of the Torah, which must be written with honor",
+    "They are the crowns worn by the Kohen Gadol, the king, and the head of the Sanhedrin in the Beis HaMikdash",
+    "They are the ones written in the Torah, which the Torah obligated to treat with honor."
+   ],
+   "correct": 3,
+   "distractors": "Recipient, letter-ornament, and Temple-garb accounts of the three crowns in place of Bartenura's definition."
+  },
+  {
+   "mishnah": "4:13",
+   "n": 5,
+   "q": "From which verses does Bartenura derive the honor of the crown of Torah, the crown of kehunah, and the crown of kingship?",
+   "tag": "Bartenura",
+   "options": [
+    "Crown of Torah: \"And you shall honor the face of a zaken\" — one who has acquired wisdom. Crown of kehunah: \"And you shall sanctify him; he shall be holy to you.\" Crown of kingship: \"You shall surely set a king over yourself\" — that his fear be upon you.",
+    "Crown of Torah: \"You shall surely set a king over yourself\" — that his fear be upon you. Crown of kehunah: \"And you shall sanctify him; he shall be holy to you.\" Crown of kingship: \"And you shall honor the face of a zaken\" — one who has acquired wisdom",
+    "Crown of Torah: \"And you shall honor the face of a zaken\" — one who has acquired wisdom. Crown of kehunah: \"You shall surely set a king over yourself\" — that his fear be upon you. Crown of kingship: \"And you shall sanctify him; he shall be holy to you\"",
+    "Crown of Torah: \"And you shall sanctify him; he shall be holy to you.\" Crown of kehunah: \"And you shall honor the face of a zaken\" — one who has acquired wisdom. Crown of kingship: \"You shall surely set a king over yourself\" — that his fear be upon you"
+   ],
+   "correct": 0,
+   "distractors": "Set variants: the same three verses of Bartenura's derivation, with the Torah/kingship, kehunah/kingship, and Torah/kehunah assignments permuted."
+  },
+  {
+   "mishnah": "4:13",
+   "n": 6,
+   "q": "Why does the crown of a good name rise above all of them, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Because a good name is earned by a person's own deeds, while the three crowns are given by birth or appointment",
+    "One who has good deeds and a good reputation because of his deeds has no crown in the Torah obligating others to honor him, yet it rises above them all, because all three crowns need it: a Torah scholar whose reputation is hateful may be disgraced, and of a king it is written, \"A prince among your people you shall not curse\" — when he does the deeds of your people.",
+    "One who has good deeds and a good reputation because of his deeds has no crown in the Torah obligating others to honor him, yet it rises above them all, because all three crowns need it: a Torah scholar whose reputation is hateful may be disgraced, and of a king it is written, \"A prince among your people you shall not curse\" — even when he does not do the deeds of your people",
+    "Because the crown of a good name is the one crown the Torah itself commands others to honor, it stands above the crowns that rest on custom"
+   ],
+   "correct": 1,
+   "distractors": "An earned-vs-given reason, the correct explanation with the king's condition reversed, and the premise reversed (a Torah-commanded honor)."
+  },
+  {
+   "mishnah": "4:14",
+   "n": 1,
+   "q": "What did Rabbi Nehorai say about exiling oneself to a place of Torah?",
+   "tag": "Mishnah",
+   "options": [
+    "Exile yourself to a place of Torah, and say that it will come after you, for your colleagues will establish it in your hand; and do not lean on your own understanding",
+    "Remain in your own place, and do not exile yourself, for the Torah will come after you; and do not lean on your own understanding",
+    "Exile yourself to a place of Torah, and do not say that it will come after you, for your colleagues will establish it in your hand; and do not lean on your own understanding.",
+    "Exile yourself to a place of Torah, and do not say that it will come after you, for your colleagues will establish it in your hand; and lean on your own understanding once they have established it"
+   ],
+   "correct": 2,
+   "distractors": "The 'do not say' clause affirmed instead of negated, the exile reversed into staying, and the closing clause reversed."
+  },
+  {
+   "mishnah": "4:14",
+   "n": 2,
+   "q": "When should one exile himself to a place of Torah, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "If the Torah scholars in your place are all younger than you",
+    "In every case — even if your own place is full of Torah scholars",
+    "Only after you have first finished learning the whole Torah alone",
+    "If there are no Torah scholars in your place."
+   ],
+   "correct": 3,
+   "distractors": "The young scholars of 4:20, an unconditional-exile variant, and a finish-first condition."
+  },
+  {
+   "mishnah": "4:14",
+   "n": 3,
+   "q": "What does \"do not say that it will come after you\" mean, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Do not say, \"Torah scholars will come here.\"",
+    "Do not say, \"The words of the teacher will reach me in writing, and that is the same as hearing them\"",
+    "Do not say, \"My colleagues will come here, and it is enough for me to learn from them\"",
+    "Do not say, \"The Torah I learned in my youth will come after me into my old age\""
+   ],
+   "correct": 0,
+   "distractors": "Other 'it will come' expectations — written words, colleagues (Bartenura's first explanation in the next card), and youthful learning — in place of the scholars coming."
+  },
+  {
+   "mishnah": "4:14",
+   "n": 4,
+   "q": "What are Bartenura's two explanations of \"your colleagues will establish it in your hand\"?",
+   "tag": "Bartenura",
+   "options": [
+    "First: do not rely on your colleagues, when they come from the teacher's house, to establish the Torah in your hand by your learning from them what they learned from the teacher; rather exile yourself to the teacher's place, for hearing from the mouth of a student is not like hearing from the mouth of the teacher. Second: your colleagues will establish it in your hand by writing down their notes for you, so that you need not give and take with them",
+    "First: do not rely on your colleagues, when they come from the teacher's house, to establish the Torah in your hand by your learning from them what they learned from the teacher; rather exile yourself to the teacher's place, for hearing from the mouth of a student is not like hearing from the mouth of the teacher. Second: the reason to exile yourself is that your colleagues will establish it in your hand — even if you are sharp and very analytical, the Torah is established in you only through your colleagues, with whom you give and take; and that is why it ends, \"Do not lean on your own understanding.\"",
+    "First: do not rely on your own books to establish the Torah in your hand; rather exile yourself to the teacher's place, for reading a book is not like hearing from the mouth of the teacher. Second: the reason to exile yourself is that your colleagues will establish it in your hand — even if you are sharp and very analytical, the Torah is established in you only through your colleagues, with whom you give and take; and that is why it ends, \"Do not lean on your own understanding\"",
+    "First: the reason to exile yourself is that your colleagues will test you there and sharpen you. Second: do not rely on your colleagues to establish the Torah in your hand, for a colleague's words are forgotten, while a teacher's words endure"
+   ],
+   "correct": 1,
+   "distractors": "Pair variants: each wrong option keeps at most one of Bartenura's two explanations and alters or replaces the other."
+  },
+  {
+   "mishnah": "4:15",
+   "n": 1,
+   "q": "What did Rabbi Yannai say is not in our hands?",
+   "tag": "Mishnah",
+   "options": [
+    "We have in our hands neither [an explanation of] the reward of the righteous nor even the punishment of the wicked",
+    "We have in our hands neither the time of a person's death nor the day of consolation",
+    "We have in our hands neither [an explanation of] the tranquility of the wicked nor even the afflictions of the righteous.",
+    "We have in our hands neither [an explanation of] the tranquility of the righteous nor even the afflictions of the wicked"
+   ],
+   "correct": 2,
+   "distractors": "Reward/punishment substituted for tranquility/afflictions, the aggadic list of hidden things, and the two adjectives swapped."
+  },
+  {
+   "mishnah": "4:15",
+   "n": 2,
+   "q": "What did Rabbi Matya ben Charash say about greeting and about lions and foxes?",
+   "tag": "Mishnah",
+   "options": [
+    "Be first in greeting every person; be a head to lions and do not be a tail to foxes",
+    "Greet first only those who greet you, so as not to burden others; be a tail to lions and do not be a head to foxes",
+    "Be first in greeting every sage; be a tail to lions and do not be a head to foxes",
+    "Be first in greeting every person; be a tail to lions and do not be a head to foxes."
+   ],
+   "correct": 3,
+   "distractors": "Head/tail reversed, the greeting made conditional, and the greeting narrowed to sages."
+  },
+  {
+   "mishnah": "4:15",
+   "n": 3,
+   "q": "What are Bartenura's two explanations of \"it is not in our hands\"?",
+   "tag": "Bartenura",
+   "options": [
+    "First: the matter is not known to us — why the way of the wicked succeeds and why the righteous are oppressed with afflictions. Second: in the time of exile we have neither the tranquility and quiet that the Holy One, blessed be He, usually gives the wicked in order to drive them from the World to Come, nor the afflictions designated for the righteous, which are afflictions of love that involve no neglect of Torah; that is, we have left the category of the wicked, but we have not reached the category of the righteous.",
+    "First: the matter is not known to us — why the way of the wicked succeeds and why the righteous are oppressed with afflictions. Second: in the time of exile we cannot repent as the righteous repented in the Land, and our afflictions therefore do not atone as theirs did",
+    "First: the matter is known to us, but it is hidden from the public and may not be taught openly. Second: in the time of exile we have neither the tranquility and quiet that the Holy One, blessed be He, usually gives the wicked in order to drive them from the World to Come, nor the afflictions designated for the righteous, which are afflictions of love that involve no neglect of Torah; that is, we have left the category of the wicked, but we have not reached the category of the righteous",
+    "First: we have in our hands the power to end the exile, but not to explain it. Second: the tranquility of the wicked and the afflictions of the righteous belong to the World to Come, and in this world we have neither"
+   ],
+   "correct": 0,
+   "distractors": "Pair variants: each wrong option keeps at most one of Bartenura's two explanations and pairs it with a different account of exile."
+  },
+  {
+   "mishnah": "4:15",
+   "n": 4,
+   "q": "Whom should one be first to greet, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Every Jew — but not a non-Jew, even in the marketplace",
+    "Every person — and even a non-Jew in the marketplace.",
+    "Every sage and every elder, who are owed honor",
+    "Every person — but only in the house of study, where greetings are exchanged in peace"
+   ],
+   "correct": 1,
+   "distractors": "The marketplace non-Jew excluded, the greeting narrowed to sages and elders, and the place restricted."
+  },
+  {
+   "mishnah": "4:15",
+   "n": 5,
+   "q": "What do \"a tail to lions\" and \"not a head to foxes\" mean, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "A tail to lions: to those lesser than you. Not a head to foxes: to those greater than you",
+    "A tail to lions: attach yourself to the wicked, who are strong. Not a head to foxes: do not lead the righteous, who are weak",
+    "A tail to lions: to those greater than you. Not a head to foxes: to those lesser than you.",
+    "A tail to lions: follow after kings. Not a head to foxes: do not lead judges in judgment"
+   ],
+   "correct": 2,
+   "distractors": "The greater/lesser mapping reversed, a wicked/righteous mapping, and a kings/judges mapping."
+  },
+  {
+   "mishnah": "4:16",
+   "n": 1,
+   "q": "To what did Rabbi Yaakov compare this world and the World to Come?",
+   "tag": "Mishnah",
+   "options": [
+    "The World to Come is like a vestibule (prozdor) before this world; prepare yourself in the World to Come so that you may enter this world",
+    "This world is like a banquet hall (traklin) before the World to Come; prepare yourself in the banquet hall so that you may enter the vestibule (prozdor)",
+    "This world is like a vestibule (prozdor) before the days of Mashiach; prepare yourself in the vestibule so that you may enter the banquet hall (traklin)",
+    "This world is like a vestibule (prozdor) before the World to Come; prepare yourself in the vestibule so that you may enter the banquet hall (traklin)."
+   ],
+   "correct": 3,
+   "distractors": "The two worlds reversed, prozdor and traklin swapped between the worlds, and the destination changed to the days of Mashiach."
+  },
+  {
+   "mishnah": "4:16",
+   "n": 2,
+   "q": "What is a prozdor, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "A gatehouse; the Targum of \"ulam\" (hall) is prozdora.",
+    "The place where the king sits",
+    "A banquet hall, where the king's guests eat and drink",
+    "A corridor inside the palace, where the servants stand and wait"
+   ],
+   "correct": 0,
+   "distractors": "The traklin of the same Mishnah (both its definition and its scene) and a servants'-corridor variant."
+  },
+  {
+   "mishnah": "4:16",
+   "n": 3,
+   "q": "What is a traklin, and what is the lesson, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "A gatehouse; the Targum of \"ulam\" (hall) is prozdora. So too, prepare yourself in this world so that you will merit the World to Come",
+    "The place where the king sits. So too, prepare yourself in this world so that you will merit the World to Come.",
+    "The place where the king sits. So too, enjoy this world while you are in it, for the World to Come is given without preparation",
+    "The place where the king sits. So too, prepare yourself in the World to Come so that you will merit this world"
+   ],
+   "correct": 1,
+   "distractors": "The prozdor definition of the previous card, the lesson reversed into enjoyment, and the two worlds swapped in the lesson."
+  },
+  {
+   "mishnah": "4:17",
+   "n": 1,
+   "q": "What did he say about one hour of teshuvah and good deeds in this world?",
+   "tag": "Mishnah",
+   "options": [
+    "Better is one hour of tranquility (koras ruach) in the World to Come than all the life of this world",
+    "Better is one hour of teshuvah and good deeds in the World to Come than all the life of this world",
+    "Better is one hour of teshuvah and good deeds in this world than all the life of the World to Come.",
+    "Better is all the life of this world than one hour of teshuvah and good deeds in this world"
+   ],
+   "correct": 2,
+   "distractors": "The next clause of the same Mishnah, teshuvah relocated to the World to Come, and the comparison reversed."
+  },
+  {
+   "mishnah": "4:17",
+   "n": 2,
+   "q": "What did he say about one hour of tranquility in the World to Come?",
+   "tag": "Mishnah",
+   "options": [
+    "Better is one hour of teshuvah and good deeds in this world than all the life of the World to Come",
+    "Better is one hour of tranquility (koras ruach) in this world than all the life of the World to Come",
+    "Better is all the life of the World to Come than one hour of tranquility (koras ruach) in the World to Come",
+    "Better is one hour of tranquility (koras ruach) in the World to Come than all the life of this world."
+   ],
+   "correct": 3,
+   "distractors": "The previous clause of the same Mishnah, tranquility relocated to this world, and the comparison reversed."
+  },
+  {
+   "mishnah": "4:17",
+   "n": 3,
+   "q": "Why is one hour of teshuvah in this world better than all the life of the World to Come?",
+   "tag": "Bartenura",
+   "options": [
+    "Because at that time teshuvah and good deeds do not benefit a person, for the World to Come is only to receive reward for what he fulfilled in this world.",
+    "Because teshuvah in this world is done with effort and struggle, and reward is given according to the effort",
+    "Because in the World to Come a person is too tranquil to repent, and his heart is at rest",
+    "Because one hour of this world is longer than all the years of the World to Come"
+   ],
+   "correct": 0,
+   "distractors": "Reward-according-to-effort, a tranquility obstacle, and a time-measure variant — in place of Bartenura's reason (no teshuvah is possible there)."
+  },
+  {
+   "mishnah": "4:18",
+   "n": 1,
+   "q": "What should one not do at the time of a friend's anger?",
+   "tag": "Mishnah",
+   "options": [
+    "Appease your friend at the time of his anger, before his anger grows against you",
+    "Do not appease your friend at the time of his anger.",
+    "Do not rebuke your friend at the time of his anger",
+    "Do not question your friend at the time of his anger"
+   ],
+   "correct": 1,
+   "distractors": "A reversal (appease at once), rebuke in place of appeasement, and the questioning clause of this Mishnah moved to anger."
+  },
+  {
+   "mishnah": "4:18",
+   "n": 2,
+   "q": "When should one not comfort a friend?",
+   "tag": "Mishnah",
+   "options": [
+    "Do not comfort him at the time of his anger",
+    "Do not comfort him after the burial either, for his grief will only be renewed",
+    "Do not comfort him at the time when his dead lies before him.",
+    "Comfort him at once, while his dead lies before him, so that he does not fall into despair"
+   ],
+   "correct": 2,
+   "distractors": "The anger clause of this Mishnah, an after-burial extension, and a reversal urging immediate comfort."
+  },
+  {
+   "mishnah": "4:18",
+   "n": 3,
+   "q": "When should one not question a friend, and when should one not strive to see him?",
+   "tag": "Mishnah",
+   "options": [
+    "Do not question him at the time of his disgrace, and do not strive to see him at the time of his vow",
+    "Do not question him at the time of his anger, and do not strive to see him at the time of his disgrace",
+    "Do not question him at the time of his vow, and do not strive to see him at the time of his vow either",
+    "Do not question him at the time of his vow, and do not strive to see him at the time of his disgrace."
+   ],
+   "correct": 3,
+   "distractors": "The two times swapped between the clauses, anger imported from the first clause, and the vow repeated in both."
+  },
+  {
+   "mishnah": "4:18",
+   "n": 4,
+   "q": "What proof does Bartenura bring for not appeasing at the time of anger?",
+   "tag": "Bartenura",
+   "options": [
+    "It is written, \"My face will go and I will give you rest\" — the Holy One, blessed be He, said to Moshe, \"Wait until the faces of wrath pass.\"",
+    "The ministering angels at the Churban, when the Holy One, blessed be He, said, \"Do not rush to console Me\"",
+    "It is written of Adam, that after he sinned the Holy One, blessed be He, did not reveal Himself to them until they made loincloths",
+    "\"Wait until the faces of wrath pass\" — the Holy One, blessed be He, said this to the ministering angels, and not to Moshe"
+   ],
+   "correct": 0,
+   "distractors": "Bartenura's proof for the comfort clause of this Mishnah, his Adam proof for the disgrace clause, and the correct words with the addressee changed."
+  },
+  {
+   "mishnah": "4:18",
+   "n": 5,
+   "q": "Why should one not question a person at the time of his vow, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "\"Question him\" means to ask him why he vowed, in order to rebuke him for vowing",
+    "\"Question him\" means to find openings to annul his vow; at that time, for every opening you find for him he will say, \"I vowed with that in mind,\" and afterwards you will no longer find him an opening.",
+    "\"Question him\" means to find openings to annul his vow; at that time, for every opening you find for him he will say, \"I vowed with that in mind,\" and afterwards it will be easier to find him an opening",
+    "\"Question him\" means to ask him whether he vowed deliberately or unwittingly"
+   ],
+   "correct": 1,
+   "distractors": "A rebuke reading, the correct definition with the outcome reversed, and the deliberate/unwitting distinction of 4:4."
+  },
+  {
+   "mishnah": "4:18",
+   "n": 6,
+   "q": "What is \"the time of his disgrace,\" according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "When his dead lies before him and he is in mourning",
+    "When he is standing before the court and being punished in public",
+    "When he has been ruined by sin, for he is ashamed before everyone; so too, when Adam sinned, the Holy One, blessed be He, did not reveal Himself to them until they made loincloths.",
+    "When he has been ruined by sin, for he is ashamed before everyone; so too, when Moshe's anger burned, the Holy One, blessed be He, waited until the faces of wrath passed"
+   ],
+   "correct": 2,
+   "distractors": "The mourning clause of this Mishnah, a public-punishment variant, and the correct definition with the anger card's proof attached."
+  },
+  {
+   "mishnah": "4:19",
+   "n": 1,
+   "q": "What verse did Shmuel HaKatan say about an enemy's fall?",
+   "tag": "Mishnah",
+   "options": [
+    "\"When your enemy falls, rejoice quietly in your heart, but do not show it outwardly\"",
+    "\"When your friend falls, do not rejoice, and when he stumbles, let your heart not be glad\"",
+    "\"When you see your enemy fallen, do not help him rise, and when he stumbles, pass by\"",
+    "\"When your enemy falls, do not rejoice, and when he stumbles, let your heart not be glad.\""
+   ],
+   "correct": 3,
+   "distractors": "A quiet-rejoicing permission, friend swapped for enemy, and a no-help verse variant."
+  },
+  {
+   "mishnah": "4:19",
+   "n": 2,
+   "q": "Why should one not rejoice at an enemy's fall?",
+   "tag": "Mishnah",
+   "options": [
+    "Lest Hashem see and it be bad in His eyes, and He turn His anger away from him.",
+    "Lest Hashem see and it be bad in His eyes, and He turn His anger toward him [upon your enemy] all the more",
+    "Lest your enemy see your joy and rise up to take revenge on you",
+    "Lest Hashem see and it be bad in His eyes, and He prolong the life of your enemy in this world"
+   ],
+   "correct": 0,
+   "distractors": "The anger's direction reversed, a revenge reason, and prolonging the enemy's life in place of turning the anger."
+  },
+  {
+   "mishnah": "4:19",
+   "n": 3,
+   "q": "Why is this Mishnah attributed to Shmuel HaKatan if it is a verse in Mishlei?",
+   "tag": "Bartenura",
+   "options": [
+    "Because Shmuel HaKatan composed this verse, and it was afterwards placed in Mishlei",
+    "It is a verse in Mishlei, but Shmuel HaKatan was accustomed to rebuke people with this trait.",
+    "Because Shmuel HaKatan had once rejoiced at the fall of his enemies, and he rebuked himself with this trait",
+    "Because the verse was said about Shmuel HaKatan by Shlomo, who foresaw his humility"
+   ],
+   "correct": 1,
+   "distractors": "Authorship reversed (he composed it), a personal-repentance account, and a said-about-him account."
+  },
+  {
+   "mishnah": "4:19",
+   "n": 4,
+   "q": "What is bad in Hashem's eyes about rejoicing at an enemy's fall, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "That you rejoiced while the punishment of your enemy was not yet complete",
+    "That you attributed your enemy's fall to your own strength and your own hand",
+    "That you have made Him in your heart as if He is your agent to fulfill your desire.",
+    "That you set yourself up as the judge of your enemy in place of Heaven"
+   ],
+   "correct": 2,
+   "distractors": "Incomplete punishment, self-attribution, and self-appointed judging (the judging theme of 4:7–4:8) in place of Bartenura's agent reason."
+  },
+  {
+   "mishnah": "4:19",
+   "n": 5,
+   "q": "What does \"and He will turn (veheshiv) His anger from him\" imply, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Since it is not written \"and He will turn (veheshiv)\" but \"and He will return (veshav),\" it implies He will remove it from upon your enemy and turn it upon you",
+    "He will remove it from upon your enemy and forgive him entirely, and the anger will rest on no one",
+    "He will remove it from upon your enemy and turn it upon your enemy's household after him",
+    "Since it is not written \"and He will return (veshav)\" but \"and He will turn (veheshiv),\" it implies He will remove it from upon your enemy and turn it upon you."
+   ],
+   "correct": 3,
+   "distractors": "The two verb forms swapped, the anger dissolved in forgiveness, and the anger redirected to the household."
+  },
+  {
+   "mishnah": "4:20",
+   "n": 1,
+   "q": "To what did Elisha ben Avuya compare one who learns as a child, and one who learns as an old man?",
+   "tag": "Mishnah",
+   "options": [
+    "One who learns as a child is like ink written on new paper; one who learns as an old man is like ink written on erased paper.",
+    "One who learns as a child is like ink written on erased paper; one who learns as an old man is like ink written on new paper",
+    "One who learns as a child is like one who eats unripe grapes; one who learns as an old man is like one who eats ripe grapes",
+    "One who learns as a child is like ink written on new paper; one who learns as an old man is like writing engraved on stone"
+   ],
+   "correct": 0,
+   "distractors": "New/erased paper reversed, Rabbi Yose bar Yehuda's grape comparison of the next clause, and a stone variant for the old man."
+  },
+  {
+   "mishnah": "4:20",
+   "n": 2,
+   "q": "To what did Rabbi Yose bar Yehuda of Kfar HaBavli compare one who learns from the young, and one who learns from the elders?",
+   "tag": "Mishnah",
+   "options": [
+    "One who learns from the young is like one who eats ripe grapes and drinks old wine; one who learns from the elders is like one who eats unripe grapes and drinks wine from its press",
+    "One who learns from the young is like one who eats unripe grapes and drinks wine from its press; one who learns from the elders is like one who eats ripe grapes and drinks old wine.",
+    "One who learns from the young is like ink written on new paper; one who learns from the elders is like ink written on erased paper",
+    "One who learns from the young is like one who eats ripe grapes and drinks wine from its press; one who learns from the elders is like one who eats unripe grapes and drinks old wine"
+   ],
+   "correct": 1,
+   "distractors": "Young/elders reversed, Elisha ben Avuya's paper comparison of the previous clause, and the grapes and wine cross-swapped between young and elders."
+  },
+  {
+   "mishnah": "4:20",
+   "n": 3,
+   "q": "What did Rabbi say about looking at the jug?",
+   "tag": "Mishnah",
+   "options": [
+    "Do not look at the jug, but at what is in it: there is a new jug full of new [wine], and an old [jug] full of old [wine]",
+    "Look at the jug, for the jug shows what is in it: a new jug holds new [wine], and an old [jug] holds old [wine]",
+    "Do not look at the jug, but at what is in it: there is a new jug full of old [wine], and an old [jug] in which there is not even new [wine].",
+    "Do not look at the jug, but at what is in it: there is a new jug that is empty, and an old [jug] full of old [wine]"
+   ],
+   "correct": 2,
+   "distractors": "Matched jug/wine ages, the rule itself reversed, and an empty new jug in place of the full one."
+  },
+  {
+   "mishnah": "4:20",
+   "n": 4,
+   "q": "Why is learning as a child like ink on new paper, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "New paper is smooth and white, so the ink spreads on it evenly and is easy to read",
+    "So too, the learning of youth is forgotten quickly, but it can be learned again easily",
+    "Because a child has no earlier writing on his heart to confuse the new learning",
+    "New paper is such that the writing lasts on it; so too, the learning of youth is not forgotten."
+   ],
+   "correct": 3,
+   "distractors": "A smoothness reason, the permanence reversed, and a no-prior-writing reason drawn from the erased-paper contrast."
+  },
+  {
+   "mishnah": "4:20",
+   "n": 5,
+   "q": "How does Bartenura explain the unripe grapes and the wine from its press?",
+   "tag": "Bartenura",
+   "options": [
+    "Unripe grapes have not fully ripened and set the teeth on edge; so too the wisdom of a child is not fully settled, and his words are not accepted or settled on the heart. Wine from its press has its sediment mixed in it; so too the wisdom of a child has a mixture of doubts in it.",
+    "Unripe grapes have their sediment mixed in them; so too the wisdom of a child is not fully settled. Wine from its press has not fully ripened and sets the teeth on edge; so too the wisdom of a child has a mixture of doubts in it",
+    "Unripe grapes are sour and harsh; so too the words of a child are harsh to the ear. Wine from its press is strong and burns; so too the wisdom of a child burns those who drink it",
+    "Unripe grapes have not fully ripened and set the teeth on edge; so too the wisdom of an elder is not fully settled. Wine from its press has its sediment mixed in it; so too the wisdom of an elder has a mixture of doubts in it"
+   ],
+   "correct": 0,
+   "distractors": "The two explanations swapped between grapes and wine, a sour/strong variant pair, and both explanations reassigned to the elder."
+  },
+  {
+   "mishnah": "4:20",
+   "n": 6,
+   "q": "How does Bartenura explain Rabbi's disagreement with Rabbi Yose bar Yehuda?",
+   "tag": "Bartenura",
+   "options": [
+    "Rabbi agrees with Rabbi Yose bar Yehuda, and brings the jug only as a support for his words",
+    "Rabbi disagrees with Rabbi Yose bar Yehuda and says: just as there is a new jug full of old wine, so there is a child whose reasoning is like the reasoning of elders, and there are elders who are lower in the level of wisdom than children.",
+    "Rabbi disagrees with Elisha ben Avuya and says: just as there is a new jug full of old wine, so there is a child whose reasoning is like the reasoning of elders",
+    "Rabbi says the reasoning of a child can never be like the reasoning of elders, and the jug teaches only about wine"
+   ],
+   "correct": 1,
+   "distractors": "Agreement in place of disagreement, the disagreement aimed at Elisha ben Avuya instead, and the jug's lesson denied."
+  },
+  {
+   "mishnah": "4:21",
+   "n": 1,
+   "q": "What three things did Rabbi Elazar HaKappar say remove a person from the world?",
+   "tag": "Mishnah",
+   "options": [
+    "Jealousy, desire, and anger remove a person from the world",
+    "Desire, honor, and sloth remove a person from the world",
+    "Jealousy, desire, and honor remove a person from the world.",
+    "Jealousy, honor, and greed remove a person from the world"
+   ],
+   "correct": 2,
+   "distractors": "Set variants of Rabbi Elazar HaKappar's three: anger, sloth, and greed each substituted for one member."
+  },
+  {
+   "mishnah": "4:21",
+   "n": 2,
+   "q": "What is \"desire\" (ta'avah), according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "That people should honor him",
+    "One who seeks wealth and possessions beyond his needs",
+    "One who envies the eating and drinking of others and craves what they have",
+    "One who seeks to fill his desire with eating and drinking and relations and the like."
+   ],
+   "correct": 3,
+   "distractors": "The honor definition of the next card, a wealth variant, and jealousy (the first of the three) dressed as desire."
+  },
+  {
+   "mishnah": "4:21",
+   "n": 3,
+   "q": "What is \"honor\" (kavod) here, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "That people should honor him.",
+    "That he should honor other people",
+    "One who seeks to fill his desire with eating and drinking and relations and the like",
+    "That they should seat him at the head and call him \"Rabbi\""
+   ],
+   "correct": 0,
+   "distractors": "Ben Zoma's honored-man of 4:1 (honoring others), the desire definition of the previous card, and the crown ambition of 4:5."
+  },
+  {
+   "mishnah": "4:22",
+   "n": 1,
+   "q": "What did he say about those born, those dead, and the living?",
+   "tag": "Mishnah",
+   "options": [
+    "Those born are to be judged, the dead are to die, and the living are to be revived",
+    "Those born are to die, the dead are to be revived, and the living are to be judged.",
+    "Those born are to die, the dead are to be judged, and the living are to be revived",
+    "Those born are to be revived, the dead are to be judged, and the living are to die"
+   ],
+   "correct": 1,
+   "distractors": "Set variants: the three destinies (die / be revived / be judged) permuted among born, dead, and living."
+  },
+  {
+   "mishnah": "4:22",
+   "n": 2,
+   "q": "What is Hashem called in this Mishnah?",
+   "tag": "Mishnah",
+   "options": [
+    "He is God; He is the Former, He is the Creator, He is the Discerner, He is the Judge, He is the Witness, He is the Advocate, and He is destined to judge",
+    "He is God; He is the Former, He is the Creator, He is the Accuser, He is the Judge, He is the Witness, He is the Litigant, and He is destined to judge",
+    "He is God; He is the Former, He is the Creator, He is the Discerner, He is the Judge, He is the Witness, He is the Litigant, and He is destined to judge.",
+    "He is God; He is the Former, He is the Creator, He is the Discerner, He is the Judge, He is the King of kings of kings, He is the Litigant, and He is destined to judge"
+   ],
+   "correct": 2,
+   "distractors": "Set variants: one title at a time replaced — the Advocate and the Accuser of 4:11, and the King of kings of this Mishnah's next clause."
+  },
+  {
+   "mishnah": "4:22",
+   "n": 3,
+   "q": "What is there not before Him, and what principle follows?",
+   "tag": "Mishnah",
+   "options": [
+    "Blessed is He — before Him there is no injustice, no forgetting, no favoritism, and no taking of bribes, for everything is recorded in a book; and know that everything is according to the reckoning",
+    "Blessed is He — before Him there is no injustice, no forgetting, no favoritism, and no bribery — except for a completely righteous person, whose light transgression He overlooks",
+    "Blessed is He — before Him there is no injustice, no sleep, no favoritism, and no taking of bribes, for everything is His; and know that everything is according to the reckoning",
+    "Blessed is He — before Him there is no injustice, no forgetting, no favoritism, and no taking of bribes, for everything is His; and know that everything is according to the reckoning."
+   ],
+   "correct": 3,
+   "distractors": "The reason clause replaced with a book, the favoritism Bartenura (citing the Rambam) denies in this Mishnah, and forgetting swapped for sleep."
+  },
+  {
+   "mishnah": "4:22",
+   "n": 4,
+   "q": "What should one's inclination not assure him, and what is done against one's will?",
+   "tag": "Mishnah",
+   "options": [
+    "Let your inclination not assure you that the grave is a place of refuge for you; for against your will you are formed, against your will you are born, against your will you live, against your will you die, and against your will you are destined to give judgment and reckoning before the King of kings of kings, the Holy One, blessed be He.",
+    "Let your inclination not assure you that the grave is a place of refuge for you until the revival; for against your will you are formed, against your will you are born, against your will you live, against your will you die, and against your will you are destined to give judgment and reckoning before the King of kings of kings, the Holy One, blessed be He",
+    "Let your inclination not assure you that the grave is a place of refuge for you; for against your will you are born, against your will you are formed, against your will you live, against your will you die, and against your will you are destined to give judgment and reckoning before the King of kings of kings, the Holy One, blessed be He",
+    "Let your inclination not assure you that the grave is a place of refuge for you; for against your will you are formed, against your will you are born, against your will you live, against your will you die, and against your will you are destined to give judgment and reckoning before the Heavenly court of the righteous"
+   ],
+   "correct": 0,
+   "distractors": "The refuge made temporary, formed/born swapped in the against-your-will list, and the King of kings replaced with a Heavenly court."
+  },
+  {
+   "mishnah": "4:22",
+   "n": 5,
+   "q": "What will happen to the dead, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "They are destined to live and to stand for the Day of Judgment — all of them to eternal life, for the revival is only for the righteous",
+    "They are destined to live and to stand for the Day of Judgment — these to eternal life, and these to disgrace and eternal contempt.",
+    "They are destined to live, but not to stand for the Day of Judgment; their judgment was already completed in their lifetimes",
+    "They are destined to live and to stand for the Day of Judgment — these to eternal life, and these to a second death and then to rest"
+   ],
+   "correct": 1,
+   "distractors": "The second group (disgrace and eternal contempt) dropped, judgment after revival denied, and a second-death-then-rest variant."
+  },
+  {
+   "mishnah": "4:22",
+   "n": 6,
+   "q": "What do \"to know,\" \"to make known,\" and \"to be made known\" mean, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "To know: to understand on one's own. To make known: from others. To be made known: to others",
+    "To know: to others. To make known: to understand on one's own. To be made known: from others",
+    "To know: from others. To make known: to others. To be made known: to understand on one's own.",
+    "To know: from others. To make known: to understand on one's own. To be made known: to others"
+   ],
+   "correct": 2,
+   "distractors": "Set variants: the three meanings (from others / to others / on one's own) permuted among know, make known, and be made known."
+  },
+  {
+   "mishnah": "4:22",
+   "n": 7,
+   "q": "Why is He called \"the Former\" and \"the Creator,\" according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "He is called \"the Former\" because He created the whole world from nothing; and \"the Creator\" because the whole world is in His hand like clay in the hand of the former, so He can do with it as He wishes",
+    "The whole world is in His hand like clay in the hand of the former; therefore a person has no free choice in his deeds at all",
+    "He formed the world from matter that was already in His hand, like clay in the hand of the former; and He is called \"the Creator\" because He gave it its shape",
+    "The whole world is in His hand like clay in the hand of the former; and the reason is that He is the Creator, who created the whole world from nothing, so He can do with it as He wishes."
+   ],
+   "correct": 3,
+   "distractors": "The two titles' reasons swapped, a no-free-choice inference, and creation-from-nothing replaced with pre-existing matter."
+  },
+  {
+   "mishnah": "4:22",
+   "n": 8,
+   "q": "What does Bartenura, citing the Rambam, say about no favoritism and no taking of bribes?",
+   "tag": "Bartenura",
+   "options": [
+    "He does not show favoritism even to a completely righteous person, to not punish him for a light transgression that came to his hand; and He does not take the bribe of a mitzvah in place of the transgression, but gives reward for the mitzvah and punishment for the transgression.",
+    "He shows favoritism to a completely righteous person, and does not punish him for a light transgression that came to his hand; and He does not take the bribe of a mitzvah in place of the transgression, but gives reward for the mitzvah and punishment for the transgression",
+    "He does not show favoritism even to a completely righteous person, to not punish him for a light transgression that came to his hand; and He takes the bribe of many mitzvos to cancel a single transgression, when the mitzvos outweigh it",
+    "He does not show favoritism even to a completely righteous person; and He does not take the bribe of a mitzvah in place of the transgression, but weighs the mitzvah against the transgression and judges by the greater part"
+   ],
+   "correct": 0,
+   "distractors": "Favoritism affirmed for the righteous, the bribe accepted when mitzvos are many, and a weighing-instead-of-separate-accounting variant."
+  },
+  {
+   "mishnah": "4:22",
+   "n": 9,
+   "q": "What does \"everything is according to the reckoning\" mean, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Small coins join together into a large reckoning; so too, light mitzvos, when they are many, rise up into a large reckoning of reward",
+    "Small coins join together into a large reckoning; so too, light transgressions, when they are many, rise up into a large reckoning.",
+    "Each light transgression is reckoned on its own, and small reckonings are never joined together",
+    "Large transgressions are broken down into small reckonings, so that a person can bear them one at a time"
+   ],
+   "correct": 1,
+   "distractors": "Mitzvos substituted for the transgressions of Bartenura's gloss, the joining denied, and the direction of joining reversed."
+  },
+  {
+   "mishnah": "4:22",
+   "n": 10,
+   "q": "Why is a person formed against his will, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "The soul does not want to leave the innards of a woman at birth and enter the world; an angel comes and takes it out against its will",
+    "The soul does not want to leave the pargod — the pure place where the souls rest — at the moment of death, and enter the grave",
+    "The soul does not want to leave the pargod — the pure place where the souls rest — and enter the innards of a woman in an impure place; an angel comes and takes it out against its will and puts it into the woman's innards.",
+    "The body does not want to be formed in the innards of a woman, but the soul enters willingly, for it desires to do mitzvos"
+   ],
+   "correct": 2,
+   "distractors": "The same refusal moved to birth and to death (the other against-your-will stages of this Mishnah), and the refusal transferred from the soul to the body."
+  }
+ ]
+}

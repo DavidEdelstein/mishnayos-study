@@ -1,0 +1,763 @@
+{
+ "perek": 6,
+ "title": "Mishnah Berachos - Perek 6 - Multiple Choice",
+ "note": "Rollout built 2026-11-15 under David's go-ahead, following the approved Perek 1 pilot and the Perakim 2-4 rollout. Every distractor is drawn from the perek's own taught material: the opposing opinion in the same Mishnah, a neighboring beracha or case, an attribution swap, or a minimal-pair variant of the correct statement. Provenance per question in 'distractors'. Correct answers are the locked Perek 6 set answers, verbatim in substance. At 6:6 the mugmar card follows Bartenura (the one who says birkas hamazon blesses over the mugmar), per the locked set.",
+ "questions": [
+  {
+   "mishnah": "6:1",
+   "n": 1,
+   "q": "What is the beracha on fruit of a tree, and what is the exception?",
+   "tag": "Mishnah",
+   "options": [
+    "Borei pri ha'adamah — except bread (pas), on which one says hamotzi lechem min ha'aretz",
+    "Borei pri ha'eitz on all tree fruit, with no exception — wine included",
+    "Borei pri ha'eitz — except wine, on which one says borei pri hagafen",
+    "Shehakol nih'yeh bidvaro — except wine, on which one says borei pri hagafen"
+   ],
+   "correct": 2,
+   "distractors": "The ground-produce rule of the same Mishnah (with its own bread exception); the same rule with the wine exception dropped; and shehakol substituted as the general beracha while keeping the wine exception."
+  },
+  {
+   "mishnah": "6:1",
+   "n": 2,
+   "q": "Why does wine get its own beracha, separate from other tree fruit?",
+   "tag": "Bartenura",
+   "options": [
+    "Because of its importance (chashivus), they fixed a beracha for it by itself — and so too with bread",
+    "Because of its importance (chashivus), they fixed a beracha for it by itself — but bread does not get the same treatment",
+    "Because wine comes from the grape, one of the shiv'as haminim, and everything of the seven species gets its own beracha",
+    "Because wine is drunk at a meal, and anything eaten at a meal gets its own beracha"
+   ],
+   "correct": 0,
+   "distractors": "A minimal-pair variant that drops Bartenura's bread parallel; the seven-species importance imported from 6:4; and a meal-based rationale Bartenura does not give."
+  },
+  {
+   "mishnah": "6:1",
+   "n": 3,
+   "q": "What is the beracha on produce of the ground, and what is the exception?",
+   "tag": "Mishnah",
+   "options": [
+    "Borei pri ha'eitz — except wine, on which one says borei pri hagafen",
+    "Borei pri ha'adamah on all produce of the ground, with no exception — bread included",
+    "Hamotzi lechem min ha'aretz on all produce of the ground",
+    "Borei pri ha'adamah — except bread (pas), on which one says hamotzi lechem min ha'aretz"
+   ],
+   "correct": 3,
+   "distractors": "The tree-fruit rule of the same Mishnah (with its wine exception); the same rule with the bread exception dropped; and the bread exception generalized into the rule for everything."
+  },
+  {
+   "mishnah": "6:1",
+   "n": 4,
+   "q": "What is the beracha on vegetables (yerakos)?",
+   "tag": "Mishnah",
+   "options": [
+    "Borei minei desha'im",
+    "Borei pri ha'adamah",
+    "Borei pri ha'eitz",
+    "Shehakol nih'yeh bidvaro"
+   ],
+   "correct": 1,
+   "distractors": "Rabbi Yehuda's beracha from the same Mishnah; the tree-fruit beracha of this Mishnah; and shehakol — the beracha Bartenura assigns in this Mishnah to vegetables eaten in an unusual way."
+  },
+  {
+   "mishnah": "6:1",
+   "n": 5,
+   "q": "What does Rabbi Yehuda say about vegetables?",
+   "tag": "Mishnah",
+   "options": [
+    "Borei pri ha'adamah",
+    "Borei pri ha'eitz",
+    "Borei minei desha'im",
+    "Shehakol nih'yeh bidvaro"
+   ],
+   "correct": 2,
+   "distractors": "The Tanna Kamma's beracha in the same Mishnah; the tree-fruit beracha; and shehakol, the perek's fallback beracha."
+  },
+  {
+   "mishnah": "6:1",
+   "n": 6,
+   "q": "Is the halacha like Rabbi Yehuda — that on vegetables one says borei minei desha'im?",
+   "tag": "Bartenura",
+   "options": [
+    "Yes — the halacha follows Rabbi Yehuda",
+    "No — the halacha does not follow Rabbi Yehuda",
+    "Yes — but only for vegetables eaten raw, not for cooked ones",
+    "No ruling is given — one may say either beracha"
+   ],
+   "correct": 1,
+   "distractors": "A flat reversal of Bartenura's statement; a raw/cooked condition imported from Bartenura's next comment in this Mishnah (the shehakol discussion); and an unresolved/no-ruling option in place of his explicit statement."
+  },
+  {
+   "mishnah": "6:1",
+   "n": 7,
+   "q": "What if vegetables are eaten in a way other than the way they are usually eaten — ones usually eaten raw eaten cooked, or ones usually eaten cooked eaten raw?",
+   "tag": "Bartenura",
+   "options": [
+    "One says borei minei desha'im on them, since they are not being eaten in their usual form",
+    "One says only shehakol on them — and vegetables that are eaten both raw and cooked also get only shehakol",
+    "No beracha at all is said on them, since they are not eaten in their usual way",
+    "One says only shehakol on them; but vegetables that are eaten both raw and cooked get borei pri ha'adamah either way"
+   ],
+   "correct": 3,
+   "distractors": "Rabbi Yehuda's beracha misapplied to the case; a minimal-pair variant extending shehakol to the both-ways vegetables, which Bartenura exempts from it; and the no-beracha approach of Rabbi Yehuda's min klalah rule in 6:3."
+  },
+  {
+   "mishnah": "6:2",
+   "n": 1,
+   "q": "One said borei pri ha'adamah on fruit of a tree — did he fulfill his obligation?",
+   "tag": "Mishnah",
+   "options": [
+    "Yes — yatza",
+    "No — lo yatza",
+    "Yes — yatza, and the same is true in reverse: borei pri ha'eitz on produce of the ground also works",
+    "No — he must repeat the beracha as borei pri ha'eitz before he may eat more"
+   ],
+   "correct": 0,
+   "distractors": "The ruling of the very next clause of the Mishnah, which concerns the reverse case; a false extension of this clause's ruling to that reverse case; and a reversal with an added repeat-the-beracha remedy."
+  },
+  {
+   "mishnah": "6:2",
+   "n": 2,
+   "q": "One said borei pri ha'eitz on produce of the ground — did he fulfill his obligation?",
+   "tag": "Mishnah",
+   "options": [
+    "Yes — yatza",
+    "Yes — yatza, just as borei pri ha'adamah on fruit of a tree works",
+    "No — lo yatza",
+    "Yes — but only for vegetables, not for other produce of the ground"
+   ],
+   "correct": 2,
+   "distractors": "The ruling of the previous clause of the Mishnah; the symmetry assumption between the two clauses, which the Mishnah rejects; and a vegetables-only condition drawn from this perek's vegetable discussions."
+  },
+  {
+   "mishnah": "6:2",
+   "n": 3,
+   "q": "One said shehakol nih'yeh on any food — did he fulfill his obligation?",
+   "tag": "Mishnah",
+   "options": [
+    "Lo yatza — shehakol is only for things that do not grow from the ground",
+    "Yatza — on all of them, shehakol works",
+    "Yatza on everything except bread and wine",
+    "Lo yatza on anything that has its own proper beracha"
+   ],
+   "correct": 1,
+   "distractors": "Shehakol's primary use in 6:3 misapplied as an exclusive limit; a bread-and-wine exclusion — the l'chatchila concern of the next Bartenura question turned into an after-the-fact exclusion, which Bartenura there rejects; and a flat reversal."
+  },
+  {
+   "mishnah": "6:2",
+   "n": 4,
+   "q": "What counts as an ilan (tree) for these berachos?",
+   "tag": "Bartenura",
+   "options": [
+    "Where the plant lives more than one year and regrows each year from its roots, even if it is cut down to the ground — that is a tree, and its fruit gets borei pri ha'eitz",
+    "Where the fruit grows on hard, tall wood — that is a tree, and its fruit gets borei pri ha'eitz",
+    "Where, when the fruit is taken, the branch remains — but the next year's fruit grows only from new branches, not from that branch itself — that is a tree",
+    "Where, when the fruit is taken, the branch remains and itself puts out fruit again the next year — that is a tree, and its fruit gets borei pri ha'eitz; where no branch remains to produce again the next year, its fruit gets only borei pri ha'adamah"
+   ],
+   "correct": 3,
+   "distractors": "Minimal-pair variants of Bartenura's definition: regrowth from the roots instead of from the remaining branch; an appearance test (hard, tall wood); and the branch remaining but not itself producing again — each drops one element of his branch-remains-and-produces-again condition."
+  },
+  {
+   "mishnah": "6:2",
+   "n": 5,
+   "q": "Does shehakol work even on bread and wine, and may one rely on it l'chatchila (from the outset)?",
+   "tag": "Bartenura",
+   "options": [
+    "After the fact, yes — even on bread and even on wine. But l'chatchila one should not eat any fruit if he does not first know the beracha that is proper for it",
+    "After the fact it works on everything except bread and wine, which are too important to be covered by shehakol",
+    "After the fact, yes — and l'chatchila too one may rely on shehakol for any food",
+    "No — shehakol never works on bread or wine, even after the fact"
+   ],
+   "correct": 0,
+   "distractors": "A bread-and-wine exclusion (the natural wrong guess, which Bartenura rejects); a variant dropping his l'chatchila restriction; and a flat reversal of the after-the-fact ruling."
+  },
+  {
+   "mishnah": "6:3",
+   "n": 1,
+   "q": "What is the beracha on something that does not grow from the ground?",
+   "tag": "Mishnah",
+   "options": [
+    "Borei pri ha'adamah",
+    "Borei nefashos rabos",
+    "Shehakol",
+    "No beracha is said on it at all"
+   ],
+   "correct": 2,
+   "distractors": "The beracha for produce of the ground (6:1); borei nefashos — the after-beracha of 6:8; and Rabbi Yehuda's no-beracha approach in this Mishnah."
+  },
+  {
+   "mishnah": "6:3",
+   "n": 2,
+   "q": "What beracha is said on vinegar (chometz), unripe fallen fruit (novelos) and locusts (govai)?",
+   "tag": "Mishnah",
+   "options": [
+    "Shehakol",
+    "No beracha is made on them at all",
+    "Borei pri ha'adamah",
+    "Borei pri ha'eitz on the novelos, and shehakol on the vinegar and the locusts"
+   ],
+   "correct": 0,
+   "distractors": "Rabbi Yehuda's min klalah ruling in this same Mishnah; the ground-produce beracha; and a split variant giving the novelos the tree-fruit beracha, since they fell from a tree."
+  },
+  {
+   "mishnah": "6:3",
+   "n": 3,
+   "q": "What are novelos?",
+   "tag": "Bartenura",
+   "options": [
+    "Fruit that ripened on the tree and fell when it was fully ripe",
+    "Fruit that fell from the tree before it had fully ripened",
+    "Fruit that was picked before it ripened and finished ripening after it was picked",
+    "The first fruits that fall at the start of the season, fully ripe"
+   ],
+   "correct": 1,
+   "distractors": "Minimal-pair variants of Bartenura's definition: fully ripe instead of unripe; picked instead of fallen; and a first-of-the-season variant — each changes one element of 'fell from the tree before fully ripening'."
+  },
+  {
+   "mishnah": "6:3",
+   "n": 4,
+   "q": "What is govai?",
+   "tag": "Bartenura",
+   "options": [
+    "Unripe fruit that fell from the tree (novelos)",
+    "Locusts of any kind, kosher or not",
+    "Locusts that are not kosher",
+    "Kosher locusts (chagavim tehorim)"
+   ],
+   "correct": 3,
+   "distractors": "The definition of novelos, the other term Bartenura explains in this Mishnah; and the kosher condition dropped, then inverted."
+  },
+  {
+   "mishnah": "6:3",
+   "n": 5,
+   "q": "What beracha is said on milk, cheese and eggs?",
+   "tag": "Mishnah",
+   "options": [
+    "Borei pri ha'adamah",
+    "Shehakol",
+    "No beracha is said before them — only borei nefashos rabos after them",
+    "Each of them gets its own beracha fixed by the Sages, like wine and bread"
+   ],
+   "correct": 1,
+   "distractors": "The ground-produce beracha; a before/after swap using the after-beracha of 6:8; and the chashivus idea of 6:1 (wine and bread getting their own berachos) misapplied to these foods."
+  },
+  {
+   "mishnah": "6:3",
+   "n": 6,
+   "q": "What does Rabbi Yehuda say about vinegar, novelos and locusts?",
+   "tag": "Mishnah",
+   "options": [
+    "Shehakol is said on them, as on everything else in this Mishnah",
+    "A beracha is made on them only after eating — borei nefashos rabos",
+    "Kol shehu min klalah ein mevarchin alav — on anything that is a kind of curse, we do not make a beracha at all",
+    "They are blessed only when they are eaten together with other foods"
+   ],
+   "correct": 2,
+   "distractors": "The Tanna Kamma's ruling in this Mishnah attributed to Rabbi Yehuda; a before/after swap with the after-beracha of 6:8; and the tefeilah (secondary food) idea of 6:7 imported as a condition."
+  },
+  {
+   "mishnah": "6:3",
+   "n": 7,
+   "q": "Is the halacha like Rabbi Yehuda — that no beracha is made on a min klalah?",
+   "tag": "Bartenura",
+   "options": [
+    "No — the halacha does not follow Rabbi Yehuda",
+    "Yes — the halacha follows Rabbi Yehuda",
+    "Yes for novelos and locusts, but vinegar still gets shehakol",
+    "No ruling is given — the matter was left open"
+   ],
+   "correct": 0,
+   "distractors": "A flat reversal; a split variant excluding vinegar from the 'curse' items of this Mishnah's list; and an unresolved/no-ruling option in place of Bartenura's explicit statement."
+  },
+  {
+   "mishnah": "6:4",
+   "n": 1,
+   "q": "Many kinds of food are before a person — on which does he bless first according to Rabbi Yehuda?",
+   "tag": "Mishnah",
+   "options": [
+    "He may bless on whichever one he wants",
+    "If one of them is from the shiv'as haminim (seven species), he blesses on it",
+    "He blesses on the food he loves (chaviv) most",
+    "He blesses first on whichever food's beracha is borei pri ha'eitz"
+   ],
+   "correct": 1,
+   "distractors": "The Chachamim's rule in the same Mishnah; Bartenura's chaviv rationale for the Chachamim in this Mishnah; and a tree-fruit priority drawn from the beracha order of 6:1."
+  },
+  {
+   "mishnah": "6:4",
+   "n": 2,
+   "q": "Which are the shiv'as haminim (seven species)?",
+   "tag": "Bartenura",
+   "options": [
+    "Wheat, barley, grape, fig, pomegranate, olive and almond",
+    "Wheat, barley, grape, fig, pomegranate, etrog and dates",
+    "Wheat, barley, grape, fig, apple, olive and dates",
+    "Wheat, barley, grape, fig, pomegranate, olive and dates"
+   ],
+   "correct": 3,
+   "distractors": "Single-member swaps of Bartenura's list: almond for dates, etrog for olive, apple for pomegranate — each list differs from the correct one in exactly one species."
+  },
+  {
+   "mishnah": "6:4",
+   "n": 3,
+   "q": "What do the Chachamim say when many kinds of food are before a person?",
+   "tag": "Mishnah",
+   "options": [
+    "He blesses on the one that is from the shiv'as haminim (seven species)",
+    "He blesses on the first one that was placed before him",
+    "He may bless on whichever one he wants",
+    "Everyone present blesses together on one food"
+   ],
+   "correct": 2,
+   "distractors": "Rabbi Yehuda's rule in the same Mishnah; an order-of-placement variant; and the one-blesses-for-all arrangement of 6:6 imported into this case."
+  },
+  {
+   "mishnah": "6:4",
+   "n": 4,
+   "q": "According to Bartenura, which opinion is followed when many kinds of food are before him?",
+   "tag": "Bartenura",
+   "options": [
+    "The Chachamim — he blesses on whichever he wants, because the food he loves (chaviv) takes precedence",
+    "Rabbi Yehuda — the seven species take precedence, because Eretz Yisrael was praised through them",
+    "The Chachamim — he blesses on whichever he wants, but not because of chaviv; all these berachos are simply equal",
+    "Rabbi Yehuda — because the food he loves (chaviv) takes precedence"
+   ],
+   "correct": 0,
+   "distractors": "Rabbi Yehuda's position paired with Bartenura's praise-of-Eretz-Yisrael rationale from this Mishnah; the correct sage with Bartenura's chaviv reason removed; and a sage/reason cross-swap between the two opinions."
+  },
+  {
+   "mishnah": "6:4",
+   "n": 5,
+   "q": "Who gives priority to the seven species — Rabbi Yehuda or the Chachamim?",
+   "tag": "Mishnah",
+   "options": [
+    "The Chachamim",
+    "Rabbi Yehuda",
+    "Both agree that the seven species come first",
+    "Neither — the first blessing goes to the food he loves (chaviv)"
+   ],
+   "correct": 1,
+   "distractors": "The opposing sage of the same Mishnah; a false-agreement variant; and Bartenura's chaviv rationale for the Chachamim offered as a third position."
+  },
+  {
+   "mishnah": "6:5",
+   "n": 1,
+   "q": "One blessed on wine before the meal — what about wine after the meal?",
+   "tag": "Mishnah",
+   "options": [
+    "It is not exempted — wine after the meal needs its own beracha",
+    "It exempts wine during the meal, but not wine after the meal",
+    "It is exempted (pater es hayayin she'l'achar hamazon)",
+    "It is exempted, but only the first cup drunk after the meal"
+   ],
+   "correct": 2,
+   "distractors": "A flat reversal; a during/after split drawn from the wine-during-the-meal case of 6:6; and a first-cup-only quantity condition."
+  },
+  {
+   "mishnah": "6:5",
+   "n": 2,
+   "q": "When does the beracha on wine before the meal exempt the wine after the meal?",
+   "tag": "Bartenura",
+   "options": [
+    "On every day — the Mishnah states the rule without any condition",
+    "Only on weekdays, when wine after the meal is not expected",
+    "Only when he actually had the after-meal wine in mind at the time of the beracha, and then on any day",
+    "Only on Shabbos and Yom Tov, when people regularly fix themselves on wine after the meal — then he blessed beforehand with that in mind; on other days it does not exempt it"
+   ],
+   "correct": 3,
+   "distractors": "The Mishnah's unqualified wording set against Bartenura's limitation; a weekday reversal of the Shabbos/Yom Tov condition; and an intent-based condition in place of Bartenura's regularity ground."
+  },
+  {
+   "mishnah": "6:5",
+   "n": 3,
+   "q": "One blessed on parperes (appetizers/relishes) before the meal — what about parperes after the meal?",
+   "tag": "Mishnah",
+   "options": [
+    "It is exempted",
+    "It is not exempted — parperes after the meal counts as a new eating",
+    "It is exempted only on Shabbos and Yom Tov",
+    "The parperes before the meal exempts the bread, not the parperes after the meal"
+   ],
+   "correct": 0,
+   "distractors": "A flat reversal; Bartenura's Shabbos/Yom Tov limitation from the wine question of this Mishnah imported into the parperes case; and a direction swap using the bread/parperes rulings later in this Mishnah."
+  },
+  {
+   "mishnah": "6:5",
+   "n": 4,
+   "q": "What is parperes?",
+   "tag": "Bartenura",
+   "options": [
+    "Anything eaten before the bread as an appetizer, such as fruit and nuts",
+    "Anything eaten as a relish with the bread — such as meat, eggs and fish",
+    "Only cooked dishes, such as levivos (pancakes)",
+    "The wine and the salted food brought at the start of the meal"
+   ],
+   "correct": 1,
+   "distractors": "A timing-based definition (before the bread) in place of Bartenura's with-the-bread definition; the definition of ma'aseh kedeirah from later in this Mishnah; and the maliach (salted food) case of 6:7."
+  },
+  {
+   "mishnah": "6:5",
+   "n": 5,
+   "q": "Does the beracha on bread exempt the parperes?",
+   "tag": "Mishnah",
+   "options": [
+    "No",
+    "Yes — and the parperes likewise exempts the bread",
+    "Yes — but it does not exempt a cooked dish (ma'aseh kedeirah)",
+    "Yes — berach al hapas, pater es haparperes"
+   ],
+   "correct": 3,
+   "distractors": "The answer to the reverse question in this Mishnah; a false symmetry with that reverse case; and Beis Shammai's cooked-dish limitation, which in the Mishnah attaches to the reverse case (parperes exempting bread), not to this one."
+  },
+  {
+   "mishnah": "6:5",
+   "n": 6,
+   "q": "Does the beracha on the parperes exempt the bread?",
+   "tag": "Mishnah",
+   "options": [
+    "Yes — berach al haparperes, pater es hapas",
+    "Yes, if the parperes is the main part (ikar) of the meal",
+    "No",
+    "No — and all views agree it does not even exempt a cooked dish (ma'aseh kedeirah)"
+   ],
+   "correct": 2,
+   "distractors": "The formula of the previous question reversed; the ikar/tefeilah framework of 6:7 imported as a condition; and Beis Shammai's addition in this Mishnah upgraded into a consensus, which the next Bartenura question rejects."
+  },
+  {
+   "mishnah": "6:5",
+   "n": 7,
+   "q": "What do Beis Shammai add about the beracha on parperes?",
+   "tag": "Mishnah",
+   "options": [
+    "It does not even exempt a cooked dish (af lo ma'aseh kedeirah)",
+    "It does not even exempt the bread",
+    "It exempts a cooked dish, but not the bread",
+    "A cooked dish needs hamotzi, like bread"
+   ],
+   "correct": 0,
+   "distractors": "The base rule of this Mishnah (parperes does not exempt bread) offered as Beis Shammai's addition; a reversal of the addition; and a status upgrade of the cooked dish to bread's beracha."
+  },
+  {
+   "mishnah": "6:5",
+   "n": 8,
+   "q": "What is ma'aseh kedeirah (a cooked dish)?",
+   "tag": "Bartenura",
+   "options": [
+    "Anything eaten as a relish with the bread — such as meat, eggs and fish",
+    "Things like harifos and ground Carmel barley, and flour cooked in water — such as levivos (pancakes) and the like",
+    "Any dish served in a pot at the table, including meat and fish",
+    "Only foods made from the five grains that were baked, not cooked"
+   ],
+   "correct": 1,
+   "distractors": "Bartenura's definition of parperes from this same Mishnah (a term swap); a literal 'served in a pot' reading; and a baked/cooked swap of his 'flour cooked in water' element."
+  },
+  {
+   "mishnah": "6:5",
+   "n": 9,
+   "q": "Is the halacha like Beis Shammai — that the parperes does not exempt even a cooked dish?",
+   "tag": "Bartenura",
+   "options": [
+    "Yes — the halacha follows Beis Shammai",
+    "Yes, for a cooked dish, but not for the bread rule",
+    "No — the halacha does not follow Beis Shammai",
+    "The halacha follows Beis Shammai on Shabbos and Yom Tov only"
+   ],
+   "correct": 2,
+   "distractors": "A flat reversal; a split variant limiting Beis Shammai's ruling to the cooked dish; and the Shabbos/Yom Tov condition from this Mishnah's wine question imported into this ruling."
+  },
+  {
+   "mishnah": "6:6",
+   "n": 1,
+   "q": "People were sitting (not reclining) to eat — who makes the beracha?",
+   "tag": "Mishnah",
+   "options": [
+    "One blesses for all of them",
+    "They combine for a zimmun, and one blesses for all of them",
+    "Each one blesses for himself, but they still combine for a zimmun",
+    "Each one blesses for himself"
+   ],
+   "correct": 3,
+   "distractors": "The reclining rule of the same Mishnah; Bartenura's invited-group case from the next question, where an arrangement to eat together counts as reclining; and a half-variant keeping the zimmun while splitting the beracha."
+  },
+  {
+   "mishnah": "6:6",
+   "n": 2,
+   "q": "If people said 'Let us go eat bread in such-and-such a place' but did not recline, how are they treated?",
+   "tag": "Bartenura",
+   "options": [
+    "It is as if they reclined — one blesses for all of them, and they combine for a zimmun as well",
+    "Each one still blesses for himself, since they did not actually recline",
+    "One blesses for all of them on the bread, but they do not combine for a zimmun",
+    "They combine for a zimmun, but each one still blesses for himself on the food"
+   ],
+   "correct": 0,
+   "distractors": "A literal-reclining requirement Bartenura rejects; and two half-variants splitting his combined ruling — one-for-all without zimmun, and zimmun without one-for-all."
+  },
+  {
+   "mishnah": "6:6",
+   "n": 3,
+   "q": "If they reclined (hesibu) together, who makes the beracha?",
+   "tag": "Mishnah",
+   "options": [
+    "Each one blesses for himself",
+    "One blesses for all of them",
+    "The host blesses for all of them",
+    "One blesses for all of them only if they had fixed the place beforehand"
+   ],
+   "correct": 1,
+   "distractors": "The sitting rule of the same Mishnah; a host-role variant; and the fixed-place arrangement of Bartenura's previous question imported as a condition on actual reclining."
+  },
+  {
+   "mishnah": "6:6",
+   "n": 4,
+   "q": "Wine was brought during the meal — who blesses on it?",
+   "tag": "Mishnah",
+   "options": [
+    "One blesses for all of them",
+    "One blesses for all of them, since they reclined together",
+    "Each one blesses for himself",
+    "No beracha is said on it — the beracha on the bread already covers it"
+   ],
+   "correct": 2,
+   "distractors": "The after-meal wine rule of the same Mishnah; the reclining rule misapplied to this case; and the bread-exempts idea of 6:5 misapplied to wine during the meal."
+  },
+  {
+   "mishnah": "6:6",
+   "n": 5,
+   "q": "Why does each one bless for himself on wine brought during the meal — what are Bartenura's two reasons?",
+   "tag": "Bartenura",
+   "options": [
+    "(1) The throat is not free and the diners' hearts are not turned toward the one blessing, since they are busy swallowing what is in their mouths. (2) Or: wine during the meal is not part of the meal, so the group never combined for it",
+    "(1) Each person's cup is poured separately, so no single beracha can cover them all. (2) Or: there is a concern he might choke when he comes to answer Amen",
+    "(1) The throat is not free and the diners' hearts are not turned toward the one blessing. (2) Or: wine is important (chashivus), so each person must make his own beracha on it",
+    "(1) The throat is not free and the diners' hearts are not turned toward the one blessing — they are busy swallowing what is in their mouths. (2) Or: there is a concern he might choke when he comes to answer Amen"
+   ],
+   "correct": 3,
+   "distractors": "Each wrong pair keeps one of Bartenura's two reasons and replaces the other: a group-combination rationale, a separate-cups rationale, and the chashivus idea of 6:1."
+  },
+  {
+   "mishnah": "6:6",
+   "n": 6,
+   "q": "Wine was brought after the meal — who blesses on it?",
+   "tag": "Mishnah",
+   "options": [
+    "One blesses for all of them",
+    "Each one blesses for himself",
+    "One blesses for all of them only on Shabbos and Yom Tov",
+    "The one who says birkas hamazon blesses for all of them"
+   ],
+   "correct": 0,
+   "distractors": "The during-the-meal wine rule of the same Mishnah; the Shabbos/Yom Tov condition of 6:5 imported; and the birkas hamazon sayer — the mugmar blesser of the next questions — imported as the blesser here."
+  },
+  {
+   "mishnah": "6:6",
+   "n": 7,
+   "q": "Who says the beracha on the incense (mugmar)?",
+   "tag": "Bartenura",
+   "options": [
+    "Each person blesses for himself, as with wine brought during the meal",
+    "The one who says birkas hamazon — he says the beracha (borei atzei besamim) over the mugmar, even though the mugmar is brought only after the seudah",
+    "Whoever is brought the mugmar first blesses for all of them",
+    "The one who blessed hamotzi at the start of the meal"
+   ],
+   "correct": 1,
+   "distractors": "The during-the-meal wine rule of this Mishnah; a first-recipient variant; and the hamotzi blesser — a different meal role from the one who says birkas hamazon. (Per the locked set, this card follows Bartenura against the deck/Davidson reading.)"
+  },
+  {
+   "mishnah": "6:6",
+   "n": 8,
+   "q": "What is the mugmar?",
+   "tag": "Bartenura",
+   "options": [
+    "A cup of wine brought after the meal, at the time of birkas hamazon",
+    "The salted food (maliach) brought at the start of the meal",
+    "Spice-woods (atzei besamim) that they used to bring in a pan on the fire after the meal, for a good fragrance",
+    "The incense burned in the Beis Hamikdash after the korbanos"
+   ],
+   "correct": 2,
+   "distractors": "The after-meal wine of this Mishnah; the maliach of 6:7; and the Beis Hamikdash incense — a term confusion with the Temple's ketores."
+  },
+  {
+   "mishnah": "6:7",
+   "n": 1,
+   "q": "Salted food (maliach) was brought first, with bread along with it — on what does one bless?",
+   "tag": "Mishnah",
+   "options": [
+    "On the salted food, and that exempts the bread",
+    "On the bread, and that exempts the salted food",
+    "On both — each with its own beracha",
+    "On the bread first, and then on the salted food"
+   ],
+   "correct": 0,
+   "distractors": "A reversal of the ikar/tefeilah direction of this Mishnah; a no-exemption variant; and an order variant putting the bread's beracha first."
+  },
+  {
+   "mishnah": "6:7",
+   "n": 2,
+   "q": "Why does the beracha on the salted food exempt the bread here?",
+   "tag": "Mishnah",
+   "options": [
+    "Because bread is always exempted by any beracha said at the start of a meal",
+    "Because the salted food is one of the shiv'as haminim (seven species)",
+    "Because the beracha said on salted food is hamotzi",
+    "Because the bread is secondary (tefeilah) to it"
+   ],
+   "correct": 3,
+   "distractors": "An overgeneral meal-start rule; the seven-species priority of 6:4 imported; and a beracha-identity variant giving the salted food bread's own beracha."
+  },
+  {
+   "mishnah": "6:7",
+   "n": 3,
+   "q": "Why is the bread tefeilah (secondary) to the salted food here, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Because he cannot eat the salty thing alone, he eats bread with it — but the bread is the ikar of the meal, and the salted food is tefeilah to the bread",
+    "One who ate very sweet fruits heavily eats something salty afterward to cut the moisture clinging in his body from the many fruits; since he cannot eat the salty thing alone, he eats bread with it — so the salted food alone is the ikar and the bread is tefeilah to it",
+    "Because the salty food and the bread are eaten as one food, and the beracha on a single combined food always follows the bread",
+    "Because whatever is eaten first is the ikar, and whatever is eaten after it is tefeilah"
+   ],
+   "correct": 1,
+   "distractors": "Bartenura's own explanation with its conclusion reversed (bread as ikar); a one-food variant whose beracha follows the bread; and an order-based ikar rule, against the klal of the next question, which defines ikar by primacy, not order."
+  },
+  {
+   "mishnah": "6:7",
+   "n": 4,
+   "q": "What is the general rule (zeh haklal) for a primary food eaten with a secondary one?",
+   "tag": "Mishnah",
+   "options": [
+    "One blesses on the tefeilah (secondary) and exempts the ikar (primary)",
+    "One blesses on both, each with its own beracha, since both are eaten",
+    "Whatever is ikar (primary) with something tefeilah (secondary) — one blesses on the ikar and exempts the tefeilah",
+    "One blesses on whichever of them was brought first, and it exempts the other"
+   ],
+   "correct": 2,
+   "distractors": "A reversal of the klal's direction; a no-exemption variant; and the order-based rule, against the klal's definition by primacy."
+  },
+  {
+   "mishnah": "6:8",
+   "n": 1,
+   "q": "What does Rabban Gamliel say one blesses after eating figs, grapes, or pomegranates?",
+   "tag": "Mishnah",
+   "options": [
+    "One beracha that is me'ein shalosh (a summary of the three)",
+    "Borei nefashos rabos v'chesronan",
+    "Two berachos — one for the fruit and one for the land",
+    "Shalosh berachos — three berachos (like birkas hamazon)"
+   ],
+   "correct": 3,
+   "distractors": "The Chachamim's ruling in the same Mishnah; the after-beracha Bartenura assigns to foods other than bread and the seven species; and a two-beracha middle variant."
+  },
+  {
+   "mishnah": "6:8",
+   "n": 2,
+   "q": "What do the Chachamim say about the beracha after these fruits?",
+   "tag": "Mishnah",
+   "options": [
+    "Shalosh berachos — three berachos",
+    "Borei nefashos rabos v'chesronan",
+    "One beracha that is me'ein shalosh (a summary of the three)",
+    "No beracha is said after fruit at all"
+   ],
+   "correct": 2,
+   "distractors": "Rabban Gamliel's ruling in the same Mishnah; the after-beracha for other foods in Bartenura's ruling later in this Mishnah; and a no-beracha variant."
+  },
+  {
+   "mishnah": "6:8",
+   "n": 3,
+   "q": "What does Rabbi Akiva say about the beracha after food?",
+   "tag": "Mishnah",
+   "options": [
+    "Even if one ate a boiled vegetable (shelek) and it is his main food (mezono), he says three berachos after it",
+    "Even a boiled vegetable that is his main food gets only borei nefashos rabos after it, since it is not of the seven species",
+    "A boiled vegetable that is his main food gets one beracha me'ein shalosh after it",
+    "Even if one ate a boiled vegetable — even if it is not his main food — he says three berachos after it"
+   ],
+   "correct": 0,
+   "distractors": "A Chachamim-style species limit applied to Rabbi Akiva's case; the Chachamim's me'ein shalosh as a middle position; and a minimal-pair variant dropping his 'and it is his main food (mezono)' condition."
+  },
+  {
+   "mishnah": "6:8",
+   "n": 4,
+   "q": "According to Bartenura, which opinion is followed for the beracha after foods?",
+   "tag": "Bartenura",
+   "options": [
+    "Rabban Gamliel — three berachos are said after the seven species as well as after bread",
+    "The Chachamim — the three berachos are said only after bread; after the seven species, one beracha me'ein shalosh; after everything else, borei nefashos rabos v'chesronan",
+    "Rabbi Akiva — three berachos are said after any food that is one's main food",
+    "The Chachamim — but after the seven species one says borei nefashos rabos, not me'ein shalosh"
+   ],
+   "correct": 1,
+   "distractors": "The two opposing opinions of the same Mishnah (Rabban Gamliel and Rabbi Akiva); and the correct sage with the seven-species after-beracha swapped from me'ein shalosh to borei nefashos."
+  },
+  {
+   "mishnah": "6:8",
+   "n": 5,
+   "q": "What does one bless on water he drinks because he is thirsty?",
+   "tag": "Mishnah",
+   "options": [
+    "Borei nefashos rabos",
+    "No beracha — water has no taste of its own",
+    "Borei pri ha'adamah — water comes from the ground",
+    "Shehakol nih'yeh bidvaro"
+   ],
+   "correct": 3,
+   "distractors": "Rabbi Tarfon's beracha in the same Mishnah; a no-beracha variant; and a ground-origin variant using the beracha of 6:1."
+  },
+  {
+   "mishnah": "6:8",
+   "n": 6,
+   "q": "Does one bless on water drunk not for thirst — for example, to wash down food stuck in his throat?",
+   "tag": "Bartenura",
+   "options": [
+    "No — the shehakol on water is only when drinking for thirst (litzma'o); water drunk to swallow food stuck in the throat gets no beracha",
+    "Yes — shehakol is said on all water, whatever the reason for drinking it",
+    "No beracha is said before it, but borei nefashos rabos is said after it",
+    "Yes — and the beracha is borei nefashos rabos, as Rabbi Tarfon holds"
+   ],
+   "correct": 0,
+   "distractors": "A variant dropping the Mishnah's litzma'o (for thirst) condition; an after-beracha-only variant; and Rabbi Tarfon's beracha from this Mishnah imported into the case."
+  },
+  {
+   "mishnah": "6:8",
+   "n": 7,
+   "q": "What does Rabbi Tarfon say about the water?",
+   "tag": "Mishnah",
+   "options": [
+    "Shehakol nih'yeh bidvaro",
+    "No beracha is said on water before drinking it",
+    "Borei nefashos rabos",
+    "Borei nefashos rabos is said only after the water, not before it"
+   ],
+   "correct": 2,
+   "distractors": "The Tanna Kamma's beracha in the same Mishnah; a no-beracha variant; and a timing variant moving Rabbi Tarfon's beracha to after drinking — his point is that it is said before."
+  },
+  {
+   "mishnah": "6:8",
+   "n": 8,
+   "q": "Is the halacha like Rabbi Tarfon — that one says borei nefashos rabos before drinking water?",
+   "tag": "Bartenura",
+   "options": [
+    "Yes — the halacha follows Rabbi Tarfon",
+    "Yes before drinking, but nothing is said after the water",
+    "No — nothing at all is said before or after water",
+    "No — the halacha does not follow Rabbi Tarfon. Before drinking one says shehakol, and after it borei nefashos rabos"
+   ],
+   "correct": 3,
+   "distractors": "A flat reversal; a half-variant keeping Rabbi Tarfon's before-beracha and dropping the after-beracha; and an overcorrection dropping both berachos on water."
+  },
+  {
+   "mishnah": "6:8",
+   "n": 9,
+   "q": "In borei nefashos rabos v'chesronan, what does chesronan mean?",
+   "tag": "Bartenura",
+   "options": [
+    "Their lacks — things like meat and wine, rich foods a person lacks when he has only bread and water",
+    "The lacks of the nefashos (souls) themselves — that every soul lacks its beracha until the beracha is said over it",
+    "Their lacks — things like bread and water, without which one cannot exist; and 'everything He created to give life to every living soul' likewise refers only to necessities",
+    "Their lacks — things like bread and water, without which one cannot exist — as against 'everything He created to give life to every living soul': things the world could exist without, which were created only for pleasure and added good"
+   ],
+   "correct": 3,
+   "distractors": "Minimal-pair variants of Bartenura's explanation: the examples of 'lacks' swapped from necessities (bread and water) to rich foods; a wordplay reading of chesronan; and the correct first half with the contrast to 'everything He created' negated."
+  }
+ ]
+}

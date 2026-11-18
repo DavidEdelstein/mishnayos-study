@@ -1,0 +1,345 @@
+{
+ "perek": 6,
+ "mishnayos": {
+  "1": [
+   {
+    "tag": "Mishnah",
+    "q": "What is the בְּרָכָה on fruit of a tree, and what is the exception?",
+    "a": "בּוֹרֵא פְּרִי הָעֵץ — except wine, on which one says בּוֹרֵא פְּרִי הַגָּפֶן.",
+    "evidence": "על פרות האילן אומר בורא פרי העץ חוץ מן היין שעל היין אומר בורא פרי הגפן"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why does wine get its own בְּרָכָה, separate from other tree fruit?",
+    "a": "Because of its importance (חֲשִׁיבוּת), they fixed a beracha for it by itself — and so too with bread.",
+    "evidence": "שמתוך חשיבותו קבעו לו ברכה לעצמו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What is the בְּרָכָה on produce of the ground, and what is the exception?",
+    "a": "בּוֹרֵא פְּרִי הָאֲדָמָה — except bread (פַּת), on which one says הַמּוֹצִיא לֶחֶם מִן הָאָרֶץ.",
+    "evidence": "ועל פרות הארץ אומר בורא פרי האדמה חוץ מן הפת שעל הפת הוא אומר המוציא לחם מן הארץ"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What is the בְּרָכָה on vegetables (יְרָקוֹת)?",
+    "a": "בּוֹרֵא פְּרִי הָאֲדָמָה (the Tanna Kamma).",
+    "evidence": "ועל הירקות אומר בורא פרי האדמה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבִּי יְהוּדָה say about vegetables?",
+    "a": "בּוֹרֵא מִינֵי דְשָׁאִים.",
+    "evidence": "רבי יהודה אומר בורא מיני דשאים"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Is the halacha like Rabbi Yehuda — that on vegetables one says בּוֹרֵא מִינֵי דְשָׁאִים?",
+    "a": "No — the halacha does not follow Rabbi Yehuda.",
+    "evidence": "ואין הלכה כרבי יהודה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What if vegetables are eaten in a way other than the way they are usually eaten — ones usually eaten raw eaten cooked, or ones usually eaten cooked eaten raw?",
+    "a": "One says only שֶׁהַכֹּל on them. But vegetables that are eaten both raw and cooked get בּוֹרֵא פְּרִי הָאֲדָמָה either way.",
+    "evidence": "אבל אותן שדרכן לאכלן חיין ואכלן מבשלים או שדרכן לאכלן מבשלים ואכלן חיין אינו מברך עליהן אלא שהכל"
+   }
+  ],
+  "2": [
+   {
+    "tag": "Mishnah",
+    "q": "One said בּוֹרֵא פְּרִי הָאֲדָמָה on fruit of a tree — did he fulfill his obligation?",
+    "a": "Yes — יָצָא.",
+    "evidence": "ברך על פרות האילן בורא פרי האדמה יצא"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "One said בּוֹרֵא פְּרִי הָעֵץ on produce of the ground — did he fulfill his obligation?",
+    "a": "No — לֹא יָצָא.",
+    "evidence": "ועל פרות הארץ בורא פרי העץ לא יצא"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "One said שֶׁהַכֹּל נִהְיָה on any food — did he fulfill his obligation?",
+    "a": "יָצָא — on all of them, שֶׁהַכֹּל works.",
+    "evidence": "על כלם אם אמר שהכל נהיה יצא"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What counts as an אִילָן (tree) for these בְּרָכוֹת?",
+    "a": "Where, when the fruit is taken, the branch remains and itself puts out fruit again the next year — that is called a tree, and its fruit gets בּוֹרֵא פְּרִי הָעֵץ. Where no branch remains to produce again the next year, its fruit gets only בּוֹרֵא פְּרִי הָאֲדָמָה.",
+    "evidence": "כל היכא דכי שקלי פירא איתיה לענף ואותו הענף עצמו חוזר ומוציא פרי לשנה האחרת מקרי אילן"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Does שֶׁהַכֹּל work even on bread and wine, and may one rely on it לְכַתְּחִלָּה?",
+    "a": "After the fact, yes — even on bread and even on wine. But לְכַתְּחִלָּה one should not eat any fruit if he does not first know the beracha that is proper for it.",
+    "evidence": "ואפלו על הפת ועל היין ומיהו לכתחלה אין לאכל שום פרי אם אינו יודע תחלה שיברך עליו ברכה הראויה לו"
+   }
+  ],
+  "3": [
+   {
+    "tag": "Mishnah",
+    "q": "What is the בְּרָכָה on something that does not grow from the ground?",
+    "a": "שֶׁהַכֹּל.",
+    "evidence": "על דבר שאין גדולו מן הארץ אומר שהכל"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What בְּרָכָה is said on vinegar (חֹמֶץ), unripe fallen fruit (נוֹבְלוֹת) and locusts (גּוֹבַאי)?",
+    "a": "שֶׁהַכֹּל.",
+    "evidence": "על החמץ ועל הנובלות ועל הגובאי אומר שהכל"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What are נוֹבְלוֹת?",
+    "a": "Fruit that fell from the tree before it had fully ripened.",
+    "evidence": "פרות שנפלו מן האילן קדם שנתבשלו כל צרכן"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is גּוֹבַאי?",
+    "a": "Kosher locusts (חֲגָבִים טְהוֹרִים).",
+    "evidence": "חגבים טהורים"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What בְּרָכָה is said on milk, cheese and eggs?",
+    "a": "שֶׁהַכֹּל.",
+    "evidence": "על החלב ועל הגבינה ועל הביצים אומר שהכל"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבִּי יְהוּדָה say?",
+    "a": "כָּל שֶׁהוּא מִין קְלָלָה אֵין מְבָרְכִין עָלָיו — on anything that is a kind of curse, we do not make a בְּרָכָה at all.",
+    "evidence": "רבי יהודה אומר כל שהוא מין קללה אין מברכין עליו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Is the halacha like Rabbi Yehuda — that no בְּרָכָה is made on a מִין קְלָלָה?",
+    "a": "No — the halacha does not follow Rabbi Yehuda. (Bartenura explains: novelos and locusts come about through a curse.)",
+    "evidence": "ואין הלכה כרבי יהודה"
+   }
+  ],
+  "4": [
+   {
+    "tag": "Mishnah",
+    "q": "Many kinds of food are before a person — on which does he bless first according to רַבִּי יְהוּדָה?",
+    "a": "If one of them is from the שִׁבְעַת הַמִּינִים (seven species), he blesses on it.",
+    "evidence": "אם יש ביניהם ממין שבעה מברך עליו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Which are the שִׁבְעַת הַמִּינִים (seven species)?",
+    "a": "Wheat, barley, grape, fig, pomegranate, olive and dates — these are preferred because Eretz Yisrael was praised through them.",
+    "evidence": "חטה ושעורה וגפן ותאנה ורמון זית ותמרים דהני עדיפי הואיל ונשתבחה בהן ארץ ישראל"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What do the חֲכָמִים say?",
+    "a": "He may bless on whichever one he wants.",
+    "evidence": "וחכמים אומרים מברך על איזה מהם שירצה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, which opinion is followed when many kinds of food are before him?",
+    "a": "The Chachamim — he blesses on whichever he wants, because the food he loves (חָבִיב) takes precedence.",
+    "evidence": "דחביב עדיף והלכה כחכמים"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Who gives priority to the seven species — רַבִּי יְהוּדָה or the חֲכָמִים?",
+    "a": "רַבִּי יְהוּדָה.",
+    "evidence": "רבי יהודה אומר אם יש ביניהם ממין שבעה מברך עליו"
+   }
+  ],
+  "5": [
+   {
+    "tag": "Mishnah",
+    "q": "One blessed on wine before the meal — what about wine after the meal?",
+    "a": "It is exempted (פָּטַר אֶת הַיַּיִן שֶׁלְּאַחַר הַמָּזוֹן).",
+    "evidence": "ברך על היין שלפני המזון פטר את היין שלאחר המזון"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "When does the בְּרָכָה on wine before the meal exempt the wine after the meal?",
+    "a": "Only on Shabbos and Yom Tov, when people regularly fix themselves on wine after the meal — then he blessed beforehand with that in mind. On other days it does not exempt it. (And “after the meal” in this Mishnah means after they withdrew their hands from the bread, before birkas hamazon.)",
+    "evidence": "הני מילי בשבתות וימים טובים שרגילים לקבע על היין לאחר המזון"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "One blessed on פַּרְפֶּרֶת (appetizers) before the meal — what about פַּרְפֶּרֶת after the meal?",
+    "a": "It is exempted.",
+    "evidence": "ברך על הפרפרת שלפני המזון פטר את הפרפרת שלאחר המזון"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is פַּרְפֶּרֶת?",
+    "a": "Anything eaten as a relish with the bread — such as meat, eggs and fish — is called פַּרְפֶּרֶת.",
+    "evidence": "כל דבר שמלפתים בו את הפת כגון בשר וביצים ודגים קרוים פרפרת"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Does the בְּרָכָה on bread exempt the פַּרְפֶּרֶת?",
+    "a": "Yes — בֵּרַךְ עַל הַפַּת, פָּטַר אֶת הַפַּרְפֶּרֶת.",
+    "evidence": "ברך על הפת פטר את הפרפרת"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Does the בְּרָכָה on the פַּרְפֶּרֶת exempt the bread?",
+    "a": "No.",
+    "evidence": "על הפרפרת לא פטר את הפת"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What do בֵּית שַׁמַּאי add?",
+    "a": "It does not even exempt a cooked dish (אַף לֹא מַעֲשֵׂה קְדֵרָה).",
+    "evidence": "בית שמאי אומרים אף לא מעשה קדרה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is מַעֲשֵׂה קְדֵרָה (a cooked dish)?",
+    "a": "Things like harifos and ground Carmel barley, and flour cooked in water — such as levivos (pancakes) and the like.",
+    "evidence": "כגון הריפות וגרש כרמל וקמח שנתבשל במים כגון הלביבות וכיוצא בהן"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Is the halacha like Beis Shammai — that the פַּרְפֶּרֶת does not exempt even a cooked dish?",
+    "a": "No — the halacha does not follow Beis Shammai.",
+    "evidence": "ואין הלכה כבית שמאי"
+   }
+  ],
+  "6": [
+   {
+    "tag": "Mishnah",
+    "q": "People were sitting (not reclining) to eat — who makes the בְּרָכָה?",
+    "a": "Each one blesses for himself.",
+    "evidence": "היו יושבין לאכל כל אחד ואחד מברך לעצמו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "If people said “Let us go eat bread in such-and-such a place” but did not recline, how are they treated?",
+    "a": "It is as if they reclined — one blesses for all of them, and they combine for a zimmun as well.",
+    "evidence": "אם אמרו ניזיל ניכול נהמא בדוכתא פלן אף על פי שלא הסבו כהסבו דמי ואחד מברך לכלם"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "If they reclined (הֵסֵבּוּ) together, who makes the בְּרָכָה?",
+    "a": "One blesses for all of them.",
+    "evidence": "הסבו אחד מברך לכלן"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Wine was brought during the meal — who blesses on it?",
+    "a": "Each one blesses for himself.",
+    "evidence": "בא להם יין בתוך המזון כל אחד ואחד מברך לעצמו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why does each one bless for himself on wine brought during the meal — what are Bartenura's two reasons?",
+    "a": "(1) The throat is not free and the diners' hearts are not turned toward the one blessing — they are busy swallowing what is in their mouths. (2) Or: there is a concern he might choke when he comes to answer Amen.",
+    "evidence": "הואיל ואין בית הבליעה פנוי ואין לב המסבים פונה אל המברך אלא לבלע מה שבפיהם"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Wine was brought after the meal — who blesses on it?",
+    "a": "One blesses for all of them.",
+    "evidence": "לאחר המזון אחד מברך לכלם"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Who says the בְּרָכָה on the incense (מֻגְמָר)?",
+    "a": "The one who says בִּרְכַּת הַמָּזוֹן — he says the beracha (בּוֹרֵא עֲצֵי בְשָׂמִים) over the mugmar, even though the mugmar is brought only after the seudah; since he began with one beracha, he does the other too.",
+    "evidence": "המברך ברכת המזון הוא מברך על המגמר בורא עצי בשמים"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is the מֻגְמָר?",
+    "a": "They used to bring spice-woods (עֲצֵי בְשָׂמִים) in a pan on the fire after the meal, for a good fragrance.",
+    "evidence": "רגילין היו להביא אחר הסעדה עצי בשמים במחתה על האש לריח טוב"
+   }
+  ],
+  "7": [
+   {
+    "tag": "Mishnah",
+    "q": "Salted food (מָלִיחַ) was brought first with bread along with it — on what does one bless?",
+    "a": "On the salted food, and that exempts the bread.",
+    "evidence": "הביאו לפניו מליח בתחלה ופת עמו מברך על המליח ופוטר את הפת"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Why does the בְּרָכָה on the salted food exempt the bread here?",
+    "a": "Because the bread is secondary (טְפֵלָה) to it.",
+    "evidence": "שהפת טפלה לו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why is the bread טְפֵלָה (secondary) to the salted food here, according to Bartenura?",
+    "a": "One who ate very sweet fruits heavily eats something salty afterward to cut the moisture clinging in his body from the many fruits; since he cannot eat the salty thing alone, he eats bread with it — so the salted food alone is the עִקָּר and the bread is טְפֵלָה to it.",
+    "evidence": "מפני שאינו יכול לאכל המליח לבדו אוכל מן הפת עמו אבל המליח לבדו עקר והפת טפלה לו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What is the general rule (זֶה הַכְּלָל)?",
+    "a": "Whatever is primary (עִקָּר) with something secondary (טְפֵלָה) — one blesses on the עִקָּר and exempts the טְפֵלָה.",
+    "evidence": "זה הכלל כל שהוא עקר ועמו טפלה מברך על העקר ופוטר את הטפלה"
+   }
+  ],
+  "8": [
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבָּן גַּמְלִיאֵל say one blesses after eating figs, grapes, or pomegranates?",
+    "a": "שָׁלֹשׁ בְּרָכוֹת — three בְּרָכוֹת (like בִּרְכַּת הַמָּזוֹן).",
+    "evidence": "אכל תאנים ענבים ורמונים מברך אחריהן שלש ברכות דברי רבן גמליאל"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What do the חֲכָמִים say about the בְּרָכָה after these fruits?",
+    "a": "One בְּרָכָה that is מֵעֵין שָׁלֹשׁ (a summary of the three).",
+    "evidence": "וחכמים אומרים ברכה אחת מעין שלש"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבִּי עֲקִיבָא say?",
+    "a": "Even if one ate a boiled vegetable (שֶׁלֶק) and it is his main food (מְזוֹנוֹ), he says three בְּרָכוֹת after it.",
+    "evidence": "רבי עקיבא אומר אפלו אכל שלק והוא מזונו מברך אחריו שלש ברכות"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, which opinion is followed for the בְּרָכָה after foods?",
+    "a": "The Chachamim — the three berachos are said only after bread; after the seven species, one beracha me'ein shalosh; after everything else, borei nefashos rabos v'chesronan.",
+    "evidence": "והלכה כחכמים שאין מברכין שלש ברכות אלא אלחם ועל שבעת המינין ברכה אחת מעין שלש"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does one bless on water he drinks because he is thirsty?",
+    "a": "שֶׁהַכֹּל נִהְיָה בִּדְבָרוֹ.",
+    "evidence": "השותה מים לצמאו אומר שהכל נהיה בדברו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Does one bless on water drunk not for thirst — for example, to wash down food stuck in his throat?",
+    "a": "No — the שֶׁהַכֹּל on water is only when drinking for thirst (לִצְמָאוֹ, specifically); water drunk to swallow food stuck in the throat gets no beracha.",
+    "evidence": "אבל השותה מים לבלע מאכל שנתחב לו בגרונו וכיוצא בזה אינו מברך"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבִּי טַרְפוֹן say about the water?",
+    "a": "בּוֹרֵא נְפָשׁוֹת רַבּוֹת.",
+    "evidence": "רבי טרפון אומר בורא נפשות רבות"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Is the halacha like Rabbi Tarfon — that one says בּוֹרֵא נְפָשׁוֹת רַבּוֹת before drinking water?",
+    "a": "No — the halacha does not follow Rabbi Tarfon. Before drinking one says שֶׁהַכֹּל, and after it בּוֹרֵא נְפָשׁוֹת רַבּוֹת.",
+    "evidence": "ואין הלכה כרבי טרפון אלא לפניהם מברך שהכל ולאחריהם בורא נפשות רבות"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "In בּוֹרֵא נְפָשׁוֹת רַבּוֹת וְחֶסְרוֹנָן, what does חֶסְרוֹנָן mean?",
+    "a": "Their lacks — things like bread and water, without which one cannot exist — as against “everything He created to give life to every living soul”: things the world could exist without, which were created only for pleasure and added good.",
+    "evidence": "פרוש חסרונן כמו לחם ומים שאי אפשר להתקים בלא הם"
+   }
+  ]
+ }
+}

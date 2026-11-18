@@ -1,0 +1,729 @@
+{
+ "perek": 5,
+ "mishnayos": {
+  "1": [
+   {
+    "tag": "Mishnah",
+    "q": "With how many maamaros (utterances) was the world created?",
+    "a": "With ten maamaros.",
+    "evidence": "בַּעֲשָׂרָה מַאֲמָרוֹת נִבְרָא הָעוֹלָם."
+   },
+   {
+    "tag": "Mishnah",
+    "q": "The world could have been created with a single utterance — why does the Mishnah teach that it was created with ten?",
+    "a": "To exact punishment from the wicked, who destroy a world that was created with ten maamaros, and to give good reward to the tzaddikim, who sustain a world that was created with ten maamaros.",
+    "evidence": "אֶלָּא לְהִפָּרַע מִן הָרְשָׁעִים שֶׁמְּאַבְּדִין אֶת הָעוֹלָם שֶׁנִּבְרָא בַעֲשָׂרָה מַאֲמָרוֹת, וְלִתֵּן שָׂכָר טוֹב לַצַּדִּיקִים שֶׁמְּקַיְּמִין אֶת הָעוֹלָם שֶׁנִּבְרָא בַעֲשָׂרָה מַאֲמָרוֹת:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "How does Bartenura count ten maamaros in the account of Creation?",
+    "a": "There are nine \"vayomer\" (\"and He said\") in Bereishis, and \"Bereishis\" itself is also counted as a maamar, as it is written: \"By the word of Hashem the heavens were made\" (Tehillim 33).",
+    "evidence": "תִּשְׁעָה וַיֹּאמֶר, וּבְרֵאשִׁית נַמִּי מַאֲמָר הוּא, דִּכְתִיב (תהלים לג) בִּדְבַר ה' שָׁמַיִם נַעֲשׂוּ:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "How do the wicked \"destroy the world,\" according to the explanation Bartenura found?",
+    "a": "Whoever destroys a single soul of Yisrael is considered as if he destroyed a full world; the wicked, who through their sins destroy their own souls, are therefore as if they destroy the world.",
+    "evidence": "שֶׁכָּל הַמְאַבֵּד נֶפֶשׁ אַחַת מִיִּשְׂרָאֵל כְּאִלּוּ אִבֵּד עוֹלָם מָלֵא, וְהָרְשָׁעִים שֶׁבַּעֲוֹנָם מְאַבְּדִים אֶת נַפְשָׁם כְּאִלּוּ מְאַבְּדִים אֶת הָעוֹלָם."
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is Bartenura's own explanation (\"and it appears to me\") of how the wicked destroy the world?",
+    "a": "They destroy the world literally: they tip the entire world to the side of guilt, so the world is lost on their account.",
+    "evidence": "וְלִי נִרְאֶה, שֶׁמְּאַבְּדִין אֶת הָעוֹלָם מַמָּשׁ, שֶׁמַּכְרִיעִים אֶת כָּל הָעוֹלָם כֻּלּוֹ לְכַף חוֹבָה, וְנִמְצָא הָעוֹלָם אָבֵד בִּשְׁבִילָם:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why does it matter that the world was created with ten maamaros rather than one, for the punishment and the reward?",
+    "a": "Destroying a work that was made over many days is not the same as destroying a work made in one day — the loss (and so the punishment, and the reward for sustaining it) is greater.",
+    "evidence": "וְאֵינוֹ דּוֹמֶה הַמְאַבֵּד מְלָאכָה שֶׁהִיא נַעֲשֵׂית בְּיוֹם אֶחָד לִמְלָאכָה שֶׁהִיא נַעֲשֵׂית בְּהַרְבֵּה יָמִים:"
+   }
+  ],
+  "2": [
+   {
+    "tag": "Mishnah",
+    "q": "How many generations were there from Adam until Noach, and what does this teach?",
+    "a": "Ten generations — to make known how great His patience (erech apayim) is: all those generations kept provoking Him, until He brought the waters of the Flood upon them.",
+    "evidence": "עֲשָׂרָה דוֹרוֹת מֵאָדָם וְעַד נֹחַ, לְהוֹדִיעַ כַּמָּה אֶרֶךְ אַפַּיִם לְפָנָיו, שֶׁכָּל הַדּוֹרוֹת הָיוּ מַכְעִיסִין וּבָאִין עַד שֶׁהֵבִיא עֲלֵיהֶם אֶת מֵי הַמַּבּוּל."
+   },
+   {
+    "tag": "Mishnah",
+    "q": "How many generations were there from Noach until Avraham, and what does this teach?",
+    "a": "Ten generations — to make known how great His patience is: all those generations kept provoking Him, until Avraham came and received the reward of them all.",
+    "evidence": "עֲשָׂרָה דוֹרוֹת מִנֹּחַ וְעַד אַבְרָהָם, לְהוֹדִיעַ כַּמָּה אֶרֶךְ אַפַּיִם לְפָנָיו, שֶׁכָּל הַדּוֹרוֹת הָיוּ מַכְעִיסִין וּבָאִין, עַד שֶׁבָּא אַבְרָהָם וְקִבֵּל עָלָיו שְׂכַר כֻּלָּם:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What lesson does Bartenura draw from Hashem's patience with the generations before the Flood?",
+    "a": "Do not wonder that He has been patient all these years with the nations of the world who enslave His children — He was even more patient with the generations from Adam until Noach, and afterwards they were washed away.",
+    "evidence": "אַף אַתָּה אַל תִּתְמַהּ שֶׁהֶאֱרִיךְ לְאֻמּוֹת הָעוֹלָם כָּל הַשָּׁנִים הַלָּלוּ שֶׁהֵן מִשְׁתַּעַבְּדִין בְּבָנָיו, שֶׁיּוֹתֵר הֶאֱרִיךְ לַדּוֹרוֹת שֶׁמֵּאָדָם וְעַד נֹחַ, וְאַחַר כָּךְ נִשְׁטְפוּ:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does it mean that Avraham \"received the reward of all of them\"?",
+    "a": "He performed good deeds corresponding to what all of them should have done, so they were all saved in his merit; and just as he took upon himself the yoke of mitzvos in this world corresponding to all of them, so he received reward in the World to Come corresponding to all of them.",
+    "evidence": "עָשָׂה מַעֲשִׂים טוֹבִים כְּנֶגֶד מַה שֶּׁהָיָה רָאוּי שֶׁיַּעֲשׂוּ כֻּלָּם, לְפִיכָךְ נִצּוֹלוּ כֻּלָּם בִּזְכוּתוֹ. וּכְמוֹ שֶׁנָּטַל עָלָיו עֹל מִצְוֹת בָּעוֹלָם הַזֶּה כְּנֶגֶד כֻּלָּם כָּךְ קִבֵּל בָּעוֹלָם הַבָּא שָׂכָר כְּנֶגֶד כֻּלָּם,"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What are the two portions that every person has, according to Bartenura?",
+    "a": "Every person has two portions — one in Gan Eden and one in Gehinnom. One who merits takes his own portion and his fellow's portion in Gan Eden; one who is liable takes his own portion and his fellow's portion in Gehinnom.",
+    "evidence": "שֶׁכָּל אָדָם יֵשׁ לוֹ שְׁנֵי חֲלָקִים, אֶחָד בְּגַן עֵדֶן וְאֶחָד בַּגֵּיהִנֹם, זָכָה נוֹטֵל חֶלְקוֹ וְחֵלֶק חֲבֵרוֹ בְּגַן עֵדֶן, נִתְחַיֵּב, נוֹטֵל חֶלְקוֹ וְחֵלֶק חֲבֵרוֹ בַּגֵּיהִנֹם"
+   }
+  ],
+  "3": [
+   {
+    "tag": "Mishnah",
+    "q": "With how many trials was Avraham Avinu tested, and how did he fare in them?",
+    "a": "He was tested with ten trials, and he stood firm in all of them.",
+    "evidence": "עֲשָׂרָה נִסְיוֹנוֹת נִתְנַסָּה אַבְרָהָם אָבִינוּ עָלָיו הַשָּׁלוֹם וְעָמַד בְּכֻלָּם,"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does Avraham's standing in the ten trials come to teach?",
+    "a": "To make known how great was the love (chibah) of Avraham Avinu.",
+    "evidence": "לְהוֹדִיעַ כַּמָּה חִבָּתוֹ שֶׁל אַבְרָהָם אָבִינוּ עָלָיו הַשָּׁלוֹם:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What were the ten trials of Avraham, according to Bartenura?",
+    "a": "1) Ur Kasdim — Nimrod threw him into the fiery furnace; 2) \"Lech lecha\" — go from your land; 3) the famine; 4) his wife was taken to Pharaoh's house; 5) the war of the kings; 6) the covenant between the pieces, where He showed him the subjugation of the kingdoms; 7) milah (circumcision); 8) Avimelech sent and took Sarah; 9) \"Expel this maidservant and her son\"; 10) the Akeidah.",
+    "evidence": "אֶחָד, אוּר כַּשְׂדִים, שֶׁהִשְׁלִיכוֹ נִמְרוֹד לְכִבְשַׁן הָאֵשׁ. שֵׁנִי, לֶךְ לְךָ מֵאַרְצְךָ. שְׁלִישִׁי, וַיְהִי רָעָב. רְבִיעִי, וַתֻּקַּח הָאִשָּׁה בֵּית פַּרְעֹה. חֲמִישִׁי, מִלְחֶמֶת הַמְּלָכִים. שִׁשִּׁי, מַעֲמַד בֵּין הַבְּתָרִים, שֶׁהֶרְאָהוּ שִׁעְבּוּד מַלְכֻיּוֹת. שְׁבִיעִי, הַמִּילָה. שְׁמִינִי, וַיִּשְׁלַח אֲבִימֶלֶךְ וַיִקַּח אֶת שָׂרָה. תְּשִׁיעִי, גָּרֵשׁ הָאָמָה הַזֹּאת וְאֶת בְּנָהּ. עֲשִׂירִי, הָעֲקֵדָה:"
+   }
+  ],
+  "4": [
+   {
+    "tag": "Mishnah",
+    "q": "How many miracles were performed for our ancestors in Egypt, and how many at the sea?",
+    "a": "Ten miracles in Egypt, and ten at the sea.",
+    "evidence": "עֲשָׂרָה נִסִּים נַעֲשׂוּ לַאֲבוֹתֵינוּ בְמִצְרַיִם וַעֲשָׂרָה עַל הַיָּם."
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What were the ten miracles performed for our ancestors in Egypt?",
+    "a": "That they were saved from the ten plagues — all of the plagues were upon the Egyptians, and not upon Yisrael.",
+    "evidence": "שֶׁנִּצּוֹלוּ מֵעֶשֶׂר מַכּוֹת. וְכֻלָּם הָיוּ בַּמִּצְרִיִּים וְלֹא בְּיִשְׂרָאֵל:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What were the ten miracles performed for our ancestors at the sea?",
+    "a": "1) The waters split; 2) the sea was made like a tent and Yisrael entered inside it; 3) the seabed became dry, without mud or clay; 4) the seabed where the Egyptians pursued turned soft, into mud and clay; 5) the frozen waters were not one block but small pieces, like bricks and building stones arranged side by side; 6) the frozen waters hardened like rocks; 7) the sea was divided into twelve divisions, so each tribe crossed on its own path; 8) the waters froze clear like sapphire, shoham and glass, so the tribes could see one another by the light of the pillar of fire; 9) sweet water flowed from them, which they drank; 10) after they drank what they wanted, the remaining water froze into heaps.",
+    "evidence": "אֶחָד, וַיִּבָּקְעוּ הַמָּיִם. שֵׁנִי, שֶׁנַּעֲשָׂה הַיָּם כְּמִין אֹהֶל וְנִכְנְסוּ יִשְׂרָאֵל לְתוֹכוֹ, דִּכְתִיב (חבקוק ג) נָקַבְתָּ בְמַטָּיו רֹאשׁ פְּרָזָיו. שְׁלִישִׁי, שֶׁנַּעֲשָׂה קַרְקָעִית הַיָּם יָבֵשׁ בְּלֹא חֹמֶר וְטִיט, דִּכְתִיב (שמות יד) וּבְנֵי יִשְׂרָאֵל הָלְכוּ בַיַּבָּשָׁה. רְבִיעִי, שֶׁקַּרְקָעִית הַיָּם שֶׁדָּרְכוּ בּוֹ הַמִּצְרִיִּים שֶׁהָיוּ רוֹדְפִים אַחֲרֵי יִשְׂרָאֵל נִתְחַלְחֵל וְנַעֲשָׂה חֹמֶר וְטִיט, דִּכְתִיב (חבקוק ג) חֹמֶר מַיִם רַבִּים. חֲמִישִׁי, שֶׁהַמַּיִם הַנִּקְפָּאִים בְּקַרְקַע הַיָּם לֹא הָיוּ חֲתִיכָה אַחַת אֶלָּא חֲתִיכוֹת קְטַנּוֹת, כְּעֵין לְבֵנִים וְאַבְנֵי הַבִּנְיָן מְסֻדָּרִים זֶה אֵצֶל זֶה, כְּדִכְתִיב (תהלים עד) אַתָּה פוֹרַרְתָּ בְעָזְּךָ יָם, שֶׁנַּעֲשָׂה כְּעֵין פֵּרוּרִים. שִׁשִּׁי, שֶׁנִּתְקַשּׁוּ הַמַּיִם הַנִּקְפָּאִים וְנַעֲשׂוּ קָשִׁים כִּסְלָעִים, כְּדִכְתִיב (שם) שִׁבַּרְתָּ רָאשֵׁי תַנִּינִים עַל הַמָּיִם, וְהַמִּצְרִיִּים נִקְרְאוּ תַּנִּינִים. שְׁבִיעִי, שֶׁנִּגְזַר הַיָּם לִשְׁנֵים עָשָׂר גְּזָרִים כְּדֵי שֶׁיַּעַבְרוּ כָּל שֵׁבֶט וְשֵׁבֶט בְּדֶרֶךְ אֶחָד לְבַדּוֹ, וְהַיְנוּ דִּכְתִיב (שם קלו) לְגוֹזֵר יַם סוּף לִגְזָרִים. שְׁמִינִי, שֶׁקָּפְאוּ הַמַּיִם כְּסַפִּיר וְשֹׁהַם וּזְכוּכִית, כְּדֵי שֶׁיִּרְאוּ הַשְּׁבָטִים אֵלּוּ אֶת אֵלּוּ, שֶׁעַמּוּד הָאֵשׁ הָיָה מֵאִיר לָהֶם, וְזֶהוּ שֶׁנֶּאֱמַר (שם יח) חֶשְׁכַת מַיִם עָבֵי שְׁחָקִים, כְּלוֹמַר קִבּוּץ הַמַּיִם הָיָה כָּעֳבִי שְׁחָקִים כְּעֶצֶם הַשָּׁמַיִם לָטֹהַר. תְּשִׁיעִי, שֶׁהָיוּ יוֹצְאִים מִמֶּנּוּ מַיִם מְתוּקִים שֶׁהָיוּ שׁוֹתִים אוֹתָם, וְזֶהוּ שֶׁנֶּאֱמַר נוֹזְלִים. עֲשִׂירִי, שֶׁלְּאַחַר שֶׁשָּׁתוּ מֵהֶם מַה שֶּׁרָצוּ, הַנּוֹתָרִים מֵהֶם הָיוּ נִקְפָּאִים וְנַעֲשִׂים עֲרֵמוֹת, דִּכְתִיב (שמות טו) נֶעֶרְמוּ מַיִם נִצְּבוּ כְמוֹ נֵד נוֹזְלִים:"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "How many plagues did the Holy One, blessed be He, bring upon the Egyptians in Egypt, and how many at the sea?",
+    "a": "Ten plagues in Egypt, and ten at the sea.",
+    "evidence": "עֶשֶׂר מַכּוֹת הֵבִיא הַקָּדוֹשׁ בָּרוּךְ הוּא עַל הַמִּצְרִיִּים בְּמִצְרַיִם וְעֶשֶׂר עַל הַיָּם."
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What were the ten plagues at the sea, according to Bartenura?",
+    "a": "They correspond to the ten \"fallings\" in the Song of \"Vayosha\": cast into the sea; shot into the sea; sunk in the Yam Suf; the depths covered them; they went down into the depths; You smashed the enemy; You destroyed those who rose against You; they ate them like straw; the sea covered them; they sank like lead. \"The earth swallowed them\" is not counted among the fallings, for that was for their benefit — that they merited burial.",
+    "evidence": "הֵן כְּנֶגֶד עֶשֶׂר נְפִילוֹת שֶׁבְּשִׁירַת וַיּוֹשַׁע. רָמָה בַיָּם, יָרָה בַיָּם, טֻבְּעוּ בְיַם סוּף, תְּהוֹמוֹת יְכַסְיֻמוּ, יָרְדוּ בִמְצוֹלוֹת, תִּרְעַץ אוֹיֵב, תַּהֲרֹס קָמֶיךָ, יֹאכְלֵמוֹ כַּקַּשׁ, כִּסָּמוֹ יָם, צָלְלוּ כַּעוֹפֶרֶת, הֲרֵי עֶשֶׂר נְפִילוֹת. וְתִבְלָעֵמוֹ אָרֶץ אֵינוֹ בְּחֶשְׁבּוֹן הַנְּפִילוֹת, שֶׁזּוֹ הִיא טוֹבָתָן שֶׁזָּכוּ לִקְבוּרָה:"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "With how many trials did our ancestors test the Holy One, blessed be He, in the wilderness, and which verse states it?",
+    "a": "With ten trials, as it is said: \"And they tested Me these ten times, and did not listen to My voice\" (Bamidbar 14).",
+    "evidence": "עֲשָׂרָה נִסְיוֹנוֹת נִסּוּ אֲבוֹתֵינוּ אֶת הַמָּקוֹם בָּרוּךְ הוּא בַמִּדְבָּר, שֶׁנֶּאֱמַר (במדבר יד) וַיְנַסּוּ אֹתִי זֶה עֶשֶׂר פְּעָמִים וְלֹא שָׁמְעוּ בְּקוֹלִי:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What were the ten trials with which our ancestors tested Hashem in the wilderness?",
+    "a": "Two at the sea — one at the descent (\"Were there no graves in Egypt?\") and one at the ascent (they came to Marah and complained); one at Refidim, where the people quarreled with Moshe; two with the manna (\"do not go out\" — and they went out; \"let no man leave any over\" — and they left over); two with the quail (the first — \"when we sat by the pot of meat\"; the second — the asafsuf, the mixed multitude); one with the Eigel (the golden calf); one with the misonenim (the complainers); and the meraglim (the spies), which was the tenth.",
+    "evidence": "שְׁנַיִם בַּיָּם, אֶחָד בַּיְרִידָה, שָׁם נֶאֱמָר (שם יד) הֲמִבְּלִי אֵין קְבָרִים בְּמִצְרַיִם, וְאֶחָד בָּעֲלִיָּה, וַיָּבֹאוּ מָרָתָה וַיִּלוֹנוּ. אֶחָד בִּרְפִידִים, וַיָּרֶב הָעָם עִם מֹשֶׁה. שְׁנַיִם בַּמָּן, לֹא תֵצְאוּ וְיָצְאוּ, אִישׁ אַל יוֹתֵר מִמֶּנּוּ וַיּוֹתִירוּ. שְׁנַיִם בַּשְּׂלָו, בָּרִאשׁוֹן בְּשִׁבְתֵּנוּ עַל סִיר הַבָּשָׂר, בַּשְּׂלָו הַשֵּׁנִי וְהָאסַפְסוּף אֲשֶׁר בְּקִרְבּוֹ. אֶחָד בָּעֵגֶל. וְאֶחָד בַּמִּתְאוֹנְנִים. וּבַמְרַגְּלִים, וְהוּא עֲשִׂירִי, שָׁם נֶאֱמָר וַיְּנַסּוּ אוֹתִי זֶה עֶשֶׂר פְּעָמִים וְלֹא שָׁמְעוּ בְּקוֹלִי:"
+   }
+  ],
+  "5": [
+   {
+    "tag": "Mishnah",
+    "q": "What are the first five of the ten miracles that were performed for our ancestors in the Beis HaMikdash?",
+    "a": "1) No woman ever miscarried from the smell of the holy meat; 2) holy meat never became spoiled; 3) no fly was ever seen in the slaughterhouse; 4) no keri (nocturnal impurity) ever happened to the Kohen Gadol on Yom Kippur; 5) rains never extinguished the fire of the wood-pile on the altar.",
+    "evidence": "לֹא הִפִּילָה אִשָּׁה מֵרֵיחַ בְּשַׂר הַקֹּדֶשׁ, וְלֹא הִסְרִיחַ בְּשַׂר הַקֹּדֶשׁ מֵעוֹלָם, וְלֹא נִרְאָה זְבוּב בְּבֵית הַמִּטְבָּחַיִם, וְלֹא אֵרַע קֶרִי לְכֹהֵן גָּדוֹל בְּיוֹם הַכִּפּוּרִים, וְלֹא כִבּוּ גְשָׁמִים אֵשׁ שֶׁל עֲצֵי הַמַּעֲרָכָה,"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What are the last five of the ten miracles that were performed for our ancestors in the Beis HaMikdash?",
+    "a": "6) The wind never overcame the column of smoke; 7) no disqualification was ever found in the omer, in the shtei halechem (two loaves), or in the lechem hapanim (showbread); 8) they stood crowded together, yet bowed down with ample space; 9) a snake or scorpion never harmed anyone in Yerushalayim; 10) no man ever said to his fellow: \"The place is too cramped for me to lodge in Yerushalayim.\"",
+    "evidence": "וְלֹא נָצְחָה הָרוּחַ אֶת עַמּוּד הֶעָשָׁן, וְלֹא נִמְצָא פְסוּל בָּעֹמֶר וּבִשְׁתֵּי הַלֶּחֶם וּבְלֶחֶם הַפָּנִים, עוֹמְדִים צְפוּפִים וּמִשְׁתַּחֲוִים רְוָחִים, וְלֹא הִזִּיק נָחָשׁ וְעַקְרָב בִּירוּשָׁלַיִם מֵעוֹלָם, וְלֹא אָמַר אָדָם לַחֲבֵרוֹ צַר לִי הַמָּקוֹם שֶׁאָלִין בִּירוּשָׁלַיִם:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why would keri happening to the Kohen Gadol have been especially disgraceful?",
+    "a": "Because it is a tumah (impurity) that comes out of his own body, it would have been more disgraceful and ugly than other forms of tumah.",
+    "evidence": "לְפִי שֶׁהִיא טֻמְאָה הַיּוֹצְאָה מִגּוּפוֹ, הָיָה הַדָּבָר מְגֻנֶּה וּמְכֹעָר יוֹתֵר מִשְּׁאָר טֻמְאוֹת:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why was it a special miracle that no disqualification was ever found in the omer, the shtei halechem, or the lechem hapanim?",
+    "a": "Because if a disqualification had been found in them before their mitzvah-time, it would have been impossible to offer others in their place: the omer was harvested at night, and they did not harvest extra; the shtei halechem were baked on erev Yom Tov, and their baking does not override Yom Tov; and the lechem hapanim was baked on erev Shabbos.",
+    "evidence": "שֶׁאִם הָיָה נִמְצָא בָּהֶם פְּסוּל קֹדֶם מִצְוָתָן לֹא הָיָה אֶפְשָׁר לְהַקְרִיב אֲחֵרִים תַּחְתָּם. שֶׁהָעֹמֶר נִקְצַר בַּלַּיְלָה וְלֹא הָיוּ מַרְבִּים לִקְצֹר. וּשְׁתֵּי הַלֶּחֶם נֶאֱפִים מֵעֶרֶב יוֹם טוֹב וְאֵין אֲפִיָּתָן דּוֹחָה יוֹם טוֹב. וְכֵן לֶחֶם הַפָּנִים נֶאֱפָה מֵעֶרֶב שַׁבָּת:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does \"tzefufim\" (crowded) mean in the miracle of standing in the Beis HaMikdash?",
+    "a": "It is from the expression \"floating on the surface of the water\": because of the great crowd, people were pressed against one another until their feet were lifted off the ground and they stood in the air.",
+    "evidence": "לְשׁוֹן צָף עַל פְּנֵי הַמַּיִם. מֵרֹב הַקָּהָל הָיוּ נִדְחָקִים אִישׁ בְּאָחִיו עַד שֶׁהָיוּ רַגְלֵיהֶם נְטוּלוֹת מִן הָאָרֶץ וְעוֹמְדִים בָּאֲוִיר:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What miracle happened when the people bowed down in the Beis HaMikdash?",
+    "a": "At the time of bowing, a miracle was made for them and they bowed with space — each person four amos away from his fellow — so that no one would hear his fellow confessing and mentioning his sins.",
+    "evidence": "בִּשְׁעַת הִשְׁתַּחֲוָיָה נַעֲשָׂה לָהֶם נֵס וּמִשְׁתַּחֲוִים בְּרֶוַח כָּל אֶחָד רָחוֹק מֵחֲבֵרוֹ אַרְבַּע אַמּוֹת, כְּדֵי שֶׁלֹּא יִשְׁמַע אֶת חֲבֵרוֹ כְּשֶׁהוּא מִתְוַדֶּה וּמַזְכִּיר עֲוֹנוֹתָיו:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "How does Bartenura explain the miracle that no one ever said, \"The place is too cramped for me to lodge in Yerushalayim\"?",
+    "a": "Our reading is \"she'alin\" (that I should lodge): because the place provided the residents with their livelihood, no one ever had to leave and say, \"My livelihood is pressed and I cannot live in Yerushalayim.\" In other books the reading is \"keshe'alin\" (when I lodge), and it refers to those who came up for the festival: none of them felt cramped when lodging in Yerushalayim because of the crowding.",
+    "evidence": "לְפִי שֶׁהָיָה הַמָּקוֹם מַזְמִין לָהֶם פַּרְנָסָתָן וְלֹא הֻצְרַךְ אֶחָד מֵהֶם לָצֵאת מִשָּׁם וְלוֹמַר פַּרְנָסָתִי [דְּחוּקָה] וְאֵינִי יָכוֹל לָדוּר בִּירוּשָׁלַיִם. וְיֵשׁ סְפָרִים שֶׁכָּתוּב בָּהֶן כְּשֶׁאָלִין. וְעַל הָעוֹלִים לָרֶגֶל נֶאֱמָר, שֶׁלֹּא הָיָה אֶחָד מֵהֶם מֵצֵר כְּשֶׁהָיָה לָן בִּירוּשָׁלַיִם מֵחֲמַת דֹּחַק הַמָּקוֹם. כְּמוֹ צַר לִי הַמָּקוֹם גְּשָׁה לִי וְאֵשֵׁבָה"
+   }
+  ],
+  "6": [
+   {
+    "tag": "Mishnah",
+    "q": "When were ten special things created, and what are they?",
+    "a": "They were created on Erev Shabbos at bein hashmashos (twilight): the mouth of the earth, the mouth of the well, the mouth of the donkey, the rainbow, the manna, the staff, the shamir, the script (kesav), the inscription (michtav), and the luchos (tablets).",
+    "evidence": "עֲשָׂרָה דְבָרִים נִבְרְאוּ בְּעֶרֶב שַׁבָּת בֵּין הַשְּׁמָשׁוֹת, וְאֵלּוּ הֵן, פִּי הָאָרֶץ, וּפִי הַבְּאֵר, וּפִי הָאָתוֹן, וְהַקֶּשֶׁת, וְהַמָּן, וְהַמַּטֶּה, וְהַשָּׁמִיר, וְהַכְּתָב, וְהַמִּכְתָּב, וְהַלּוּחוֹת."
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What do \"some say\" add to the ten things created at bein hashmashos?",
+    "a": "They add: the mazikim (demons), the burial place of Moshe, and the ram of Avraham Avinu.",
+    "evidence": "וְיֵשׁ אוֹמְרִים, אַף הַמַּזִּיקִין, וּקְבוּרָתוֹ שֶׁל משֶׁה, וְאֵילוֹ שֶׁל אַבְרָהָם אָבִינוּ."
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What do others add to the things created at bein hashmashos?",
+    "a": "They add: tongs that were made with tongs.",
+    "evidence": "וְיֵשׁ אוֹמְרִים, אַף צְבָת בִּצְבָת עֲשׂוּיָה:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What are the \"mouth of the earth\" and the \"mouth of the well\"?",
+    "a": "The mouth of the earth — to swallow Korach and his assembly. The mouth of the well — the well of Miriam, which traveled with Yisrael in the wilderness on all their journeys; and some say that it opened its mouth and sang, as it is said: \"Rise up, O well — sing to it\" (Bamidbar 21).",
+    "evidence": "פִּי הָאָרֶץ. לִבְלֹעַ קֹרַח וַעֲדָתוֹ: וּפִי הַבְּאֵר. בְּאֵרָהּ שֶׁל מִרְיָם שֶׁהָיְתָה הוֹלֶכֶת עִם יִשְׂרָאֵל בַּמִּדְבָּר בְּכָל הַמַּסָּעוֹת. וְיֵשׁ אוֹמְרִים, שֶׁפָּתְחָה פִּיהָ וְאָמְרָה שִׁירָה, שֶׁנֶּאֱמַר (במדבר כא) עֲלִי בְאֵר עֱנוּ לָהּ:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is the shamir?",
+    "a": "A kind of worm, its size like a barley grain. When they showed it to stones that were marked with ink, the stones split on their own; and with it the stones of the ephod and the choshen were engraved.",
+    "evidence": "כְּמִין תּוֹלַעַת, בְּרִיָּתוֹ כִּשְׂעֹרָה, כְּשֶׁהָיוּ מַרְאִים אוֹתוֹ עַל הָאֲבָנִים הָרְשׁוּמוֹת בַּדְּיוֹ, הֵן נִבְקָעוֹת מֵאֲלֵיהֶן. וּבוֹ פִּתְּחוּ אַבְנֵי הָאֵפוֹד וְהַחֹשֶׁן,"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What are the kesav (script) and the michtav (inscription) of the luchos?",
+    "a": "The kesav is the shape of the letters that were engraved in the luchos; the michtav is that they could be read from all four sides.",
+    "evidence": "צוּרַת הָאוֹתִיּוֹת שֶׁהָיוּ חֲקוּקִים בַּלּוּחוֹת: וְהַמִּכְתָּב. שֶׁהָיוּ נִקְרָאִים מִכָּל הָאַרְבָּעָה צְדָדִים:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why are the mazikim counted among the things created at bein hashmashos?",
+    "a": "These are the shedim (demons): after the Holy One, blessed be He, created Adam and Chavah, He was engaged in creating them; when He had created their spirits, He did not manage to create their bodies before the day became holy, so they remained spirits without a body.",
+    "evidence": "אֵלּוּ הַשֵּׁדִים. שֶׁלְּאַחַר שֶׁבָּרָא הַקָּדוֹשׁ בָּרוּךְ הוּא אָדָם וְחַוָּה הָיָה מִתְעַסֵּק בִּבְרִיאָתָן, וּכְשֶׁבָּרָא רוּחוֹתֵיהֶן לֹא הִסְפִּיק לִבְרֹא גּוּפֵיהֶן עַד שֶׁקִּדַּשׁ הַיּוֹם, וְנִשְׁאֲרוּ רוּחוֹת בְּלֹא גּוּף:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why would the first tongs have had to be created at bein hashmashos — and what does Bartenura note about this?",
+    "a": "Tongs can only be made with other tongs — so who made the first one? It must have been made by Heaven, created at bein hashmashos. But Bartenura notes that this is rejected in the Gemara (Pesachim 54): the first tongs could have been made in a mold — the copper was melted in the fire, poured into the mold, and the tongs were formed at once.",
+    "evidence": "הַצְּבָת אֵינָהּ נַעֲשֵׂית אֶלָּא בִּצְבָת אַחֶרֶת, וְרִאשׁוֹנָה מִי עֲשָׂאָהּ, עַל כָּרְחֲךָ מֵאֵלֶיהָ נַעֲשֵׂית בִּידֵי שָׁמַיִם, וְנִבְרֵאת בֵּין הַשְּׁמָשׁוֹת. וְזֶה נִדְחָה בַּגְּמָרָא בְּפֶרֶק מָקוֹם שֶׁנָּהֲגוּ (פסחים דף נד), וְאָמְרוּ, אֶפְשָׁר שֶׁהַצְּבָת הָרִאשׁוֹנָה נַעֲשֵׂית בִּדְפוּס, שֶׁהִתִּיכוּ הַנְּחֹשֶׁת בָּאֵשׁ וְהִצִּיקוּהוּ בְּתוֹךְ הַדְּפוּס וְנַעֲשֵׂית הַצְּבָת מִיָּד:"
+   }
+  ],
+  "7": [
+   {
+    "tag": "Mishnah",
+    "q": "How many things are found in the golem (the unformed person), and how many in the chacham (the wise person)?",
+    "a": "Seven things in the golem, and seven in the chacham.",
+    "evidence": "שִׁבְעָה דְבָרִים בַּגֹּלֶם וְשִׁבְעָה בֶחָכָם."
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What are the seven things found in the chacham?",
+    "a": "1) He does not speak in the presence of one who is greater than him in wisdom and in number; 2) he does not break into his fellow's words; 3) he is not hasty to answer; 4) he asks to the point and answers in accordance with the halacha; 5) he speaks of the first thing first and of the last thing last; 6) about what he has not heard, he says, \"I have not heard\"; 7) he admits the truth.",
+    "evidence": "חָכָם אֵינוֹ מְדַבֵּר בִּפְנֵי מִי שֶׁהוּא גָדוֹל מִמֶּנּוּ בְחָכְמָה וּבְמִנְיָן, וְאֵינוֹ נִכְנָס לְתוֹךְ דִּבְרֵי חֲבֵרוֹ, וְאֵינוֹ נִבְהָל לְהָשִׁיב, שׁוֹאֵל כָּעִנְיָן וּמֵשִׁיב כַּהֲלָכָה, וְאוֹמֵר עַל רִאשׁוֹן רִאשׁוֹן וְעַל אַחֲרוֹן אַחֲרוֹן, וְעַל מַה שֶּׁלֹּא שָׁמַע, אוֹמֵר לֹא שָׁמָעְתִּי, וּמוֹדֶה עַל הָאֱמֶת."
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What is found in the golem, in contrast to the seven things of the chacham?",
+    "a": "Their opposites are found in the golem.",
+    "evidence": "וְחִלּוּפֵיהֶן בַּגֹּלֶם:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is a \"golem\"?",
+    "a": "It is from the expression \"galmei keilim\" — vessels whose work has not been finished. So too, a person who is not finished in his mind — neither in middos nor in wisdom — is called a golem.",
+    "evidence": "לְשׁוֹן גָּלְמֵי כֵּלִים, שֶׁלֹּא נִגְמְרָה מְלַאכְתָּן. כָּךְ אָדָם שֶׁאֵינוֹ נִגְמָר בְּדַעְתּוֹ לֹא בְּמִדּוֹת וְלֹא בְּחָכְמָה קָרוּי גֹּלֶם:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why are \"he asks to the point\" and \"he answers in accordance with the halacha\" counted as a single one of the seven things?",
+    "a": "They are counted here as one matter: the student asks about the very topic they are engaged in, and then the teacher answers correctly. But if the student asks off-topic, he causes the teacher to answer incorrectly — as Rabbi Chiya said to Rav: when Rabbi is engaged in one masechta, do not ask him about another masechta.",
+    "evidence": "לְדָבָר אֶחָד הוּא נִמְנָה כָּאן. וְהָכִי פֵּרוּשׁוֹ, הַתַּלְמִיד שׁוֹאֵל כָּעִנְיָן כְּלוֹמַר בְּאוֹתוֹ עִנְיָן שֶׁהֵם עֲסוּקִים בּוֹ, וְאָז הָרַב מֵשִׁיב כַּהֲלָכָה. אֲבָל אִם יִשְׁאַל הַתַּלְמִיד שֶׁלֹּא כְּעִנְיָן, הוּא מֵבִיא לָרַב שֶׁיָּשִׁיב שֶׁלֹּא כַּהֲלָכָה. עַל דֶּרֶךְ שֶׁאָמַר רַבִּי חִיָּא לְרַב (שבת דף ג) כִּי קָאֵי רַבִּי בְּהַאי מַסֶּכְתָּא לֹא תְשַׁיְלֵיהּ בְּמַסֶּכְתָּא אַחֲרִיתִי."
+   },
+   {
+    "tag": "Bartenura",
+    "q": "If a person decides a ruling from his own reasoning, what must he not say, according to Bartenura?",
+    "a": "He must not say, \"So I heard from my teachers\" — this is the meaning of \"about what he has not heard, he says: I have not heard.\"",
+    "evidence": "אִם פּוֹסֵק דִּין מִן הַסְּבָרָא מִדַּעְתּוֹ לֹא יֹאמַר כָּךְ שָׁמַעְתִּי מֵרַבּוֹתַי."
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does \"he admits the truth\" mean, and what example does Bartenura give?",
+    "a": "He admits the truth even though he could have upheld his own words with the arguments he has. So we find with Moshe: when Aharon refuted him, \"Moshe heard, and it was good in his eyes\" — he admitted, and was not ashamed to say, not \"I did not hear,\" but \"I heard and I forgot.\"",
+    "evidence": "וְאַף עַל פִּי שֶׁיָּכוֹל לְהַעֲמִיד אֶת דְּבָרָיו עַל יְדֵי טְעָנוֹת שֶׁבְּיָדוֹ. וְכֵן מָצִינוּ בְּמֹשֶׁה (ויקרא י), כְּשֶׁסִּלְּקוֹ אַהֲרֹן וְאָמַר לוֹ, אִם שָׁמַעְתָּ בְּקָדְשֵׁי שָׁעָה אֵין לְךָ לְהָקֵל בְּקָדְשֵׁי דּוֹרוֹת, וַיִּשְׁמַע מֹשֶׁה וַיִּיטַב בְּעֵינָיו, הוֹדָה וְלֹא בּוֹשׁ לוֹמַר לֹא שָׁמַעְתִּי, אֶלָּא שָׁמַעְתִּי וְשָׁכַחְתִּי:"
+   }
+  ],
+  "8": [
+   {
+    "tag": "Mishnah",
+    "q": "How many kinds of punishment come to the world, and on account of how many categories of sin?",
+    "a": "Seven kinds of punishment come to the world on account of seven categories of sin.",
+    "evidence": "שִׁבְעָה מִינֵי פֻרְעָנֻיּוֹת בָּאִין לָעוֹלָם עַל שִׁבְעָה גוּפֵי עֲבֵרָה."
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What punishment comes when some people tithe and others do not — and when they resolve not to tithe at all?",
+    "a": "When some tithe and some do not, a famine of drought comes, and some are hungry and some are satisfied. When they resolve not to tithe at all, a famine of turmoil and of drought comes.",
+    "evidence": "מִקְצָתָן מְעַשְּׂרִין וּמִקְצָתָן אֵינָן מְעַשְּׂרִין, רָעָב שֶׁל בַּצֹּרֶת בָּאָה, מִקְצָתָן רְעֵבִים וּמִקְצָתָן שְׂבֵעִים. גָּמְרוּ שֶׁלֹּא לְעַשֵּׂר, רָעָב שֶׁל מְהוּמָה וְשֶׁל בַּצֹּרֶת בָּאָה."
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What comes for not taking challah, and on account of what does dever (pestilence) come to the world?",
+    "a": "For not taking challah, a famine of destruction comes. Dever comes to the world on account of the death penalties stated in the Torah that were not handed over to beis din, and on account of the produce of Shevi'is (the seventh year).",
+    "evidence": "וְשֶׁלֹּא לִטֹּל אֶת הַחַלָּה, רָעָב שֶׁל כְּלָיָה בָאָה. דֶּבֶר בָּא לָעוֹלָם עַל מִיתוֹת הָאֲמוּרוֹת בַּתּוֹרָה שֶׁלֹּא נִמְסְרוּ לְבֵית דִּין, וְעַל פֵּרוֹת שְׁבִיעִית."
+   },
+   {
+    "tag": "Mishnah",
+    "q": "On account of what does the sword come to the world?",
+    "a": "On account of the delaying of judgment, on account of the perverting of judgment, and on account of those who teach Torah not in accordance with the halacha.",
+    "evidence": "חֶרֶב בָּאָה לָעוֹלָם עַל עִנּוּי הַדִּין, וְעַל עִוּוּת הַדִּין, וְעַל הַמּוֹרִים בַּתּוֹרָה שֶׁלֹּא כַהֲלָכָה:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What are the three kinds of famine mentioned in this Mishnah?",
+    "a": "A famine of drought — the rains are few, and as a result prices rise. A famine of turmoil — because of the troops, people cannot gather in the produce. A famine of destruction — the heavens are like iron and the earth like copper.",
+    "evidence": "הַגְּשָׁמִים מֻעָטִים וּמִתּוֹךְ כָּךְ הַשַּׁעַר מִתְיַקֵּר: רָעָב שֶׁל מְהוּמָה. מִפְּנֵי הַגְּיָסוֹת אֵין יְכוֹלִין לֶאֱסֹף הַתְּבוּאָה: רָעָב שֶׁל כְּלָיָה. הַשָּׁמַיִם כַּבַּרְזֶל וְהָאָרֶץ כַּנְּחוּשָׁה:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What are inui hadin (delaying of judgment) and ivus hadin (perverting of judgment)?",
+    "a": "Inui hadin — they know which way the judgment leans, but they delay and do not decide it. Ivus hadin — acquitting the guilty and convicting the innocent.",
+    "evidence": "שֶׁיּוֹדְעִים לְהֵיכָן הַדִּין נוֹטֶה וּמְעַכְּבִין וְאֵין פּוֹסְקִין אוֹתוֹ: עִוּוּת הַדִּין. לְזַכּוֹת אֶת הַחַיָּב וּלְחַיֵּב אֶת הַזַּכַּאי:"
+   }
+  ],
+  "9": [
+   {
+    "tag": "Mishnah",
+    "q": "On account of what do wild beasts come to the world?",
+    "a": "On account of a vain oath, and on account of chillul Hashem (desecration of the Name).",
+    "evidence": "חַיָּה רָעָה בָאָה לָעוֹלָם עַל שְׁבוּעַת שָׁוְא, וְעַל חִלּוּל הַשֵּׁם."
+   },
+   {
+    "tag": "Mishnah",
+    "q": "On account of what does exile come to the world?",
+    "a": "On account of idol worship, on account of gilui arayos (forbidden relations), on account of murder, and on account of the release of the land — not keeping Shemittah.",
+    "evidence": "גָּלוּת בָּאָה לָעוֹלָם עַל עוֹבְדֵי עֲבוֹדָה זָרָה, וְעַל גִלּוּי עֲרָיוֹת, וְעַל שְׁפִיכוּת דָּמִים, וְעַל הַשְׁמָטַת הָאָרֶץ."
+   },
+   {
+    "tag": "Mishnah",
+    "q": "At which four times does dever (pestilence) increase?",
+    "a": "In the fourth year, in the seventh year, at the close of the seventh year, and at the close of the festival (Sukkos) in every single year.",
+    "evidence": "בְּאַרְבָּעָה פְרָקִים הַדֶּבֶר מִתְרַבֶּה, בָּרְבִיעִית, וּבַשְּׁבִיעִית, וּבְמוֹצָאֵי שְׁבִיעִית, וּבְמוֹצָאֵי הֶחָג שֶׁבְּכָל שָׁנָה וְשָׁנָה."
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Why does dever increase at each of those four times?",
+    "a": "In the fourth year — because of the maaser ani (the poor man's tithe) of the third year. In the seventh year — because of the maaser ani of the sixth year. At the close of the seventh year — because of the produce of Shevi'is. At the close of the festival in every year — because of the stealing of the gifts of the poor.",
+    "evidence": "בָּרְבִיעִית, מִפְּנֵי מַעְשַׂר עָנִי שֶׁבַּשְּׁלִישִׁית. בַּשְּׁבִיעִית, מִפְּנֵי מַעְשַׂר עָנִי שֶׁבַּשִּׁשִּׁית. וּבְמוֹצָאֵי שְׁבִיעִית, מִפְּנֵי פֵרוֹת שְׁבִיעִית. וּבְמוֹצָאֵי הֶחָג שֶׁבְּכָל שָׁנָה וְשָׁנָה, מִפְּנֵי גֶזֶל מַתְּנוֹת עֲנִיִּים:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is chillul Hashem, according to Bartenura?",
+    "a": "One who transgresses a sin publicly, brazenly. Alternatively: that people see his deeds and learn from them.",
+    "evidence": "הָעוֹבֵר עֲבֵרָה בְּפַרְהֶסְיָא בְּיָד רָמָה. אִי נַמִּי, שֶׁבְּנֵי אָדָם רוֹאִים וְלוֹמְדִים מִמַּעֲשָׂיו:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why is maaser ani (the poor man's tithe) given in the third and sixth years?",
+    "a": "Because in place of maaser sheni (the second tithe), which is separated in the other years of the Shemittah cycle, in the third and sixth years maaser ani is separated instead.",
+    "evidence": "שֶׁבִּמְקוֹם מַעֲשֵׂר שֵׁנִי שֶׁמַּפְרִישִׁים בִּשְׁאָר שָׁנִים שֶׁל שְׁמִיטָה, בַּשְּׁלִישִׁית וּבַשִּׁשִּׁית מַפְרִישִׁין מַעֲשַׂר עָנִי:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What are the \"gifts of the poor\" that the Mishnah says are stolen?",
+    "a": "Leket (fallen gleanings), shikchah (forgotten produce), pe'ah (the corner of the field), peret (fallen grapes) and olelos (incompletely formed grape clusters).",
+    "evidence": "לֶקֶט שִׁכְחָה וּפֵאָה פֶּרֶט וְעוֹלְלוֹת:"
+   }
+  ],
+  "10": [
+   {
+    "tag": "Mishnah",
+    "q": "What are the four middos (attitudes) in a person regarding property, and how is each one labeled?",
+    "a": "\"Mine is mine and yours is yours\" — this is an average trait; and some say, this is the trait of Sodom. \"Mine is yours and yours is mine\" — an am ha'aretz. \"Mine is yours and yours is yours\" — a chasid. \"Mine is mine and yours is mine\" — a rasha.",
+    "evidence": "אַרְבַּע מִדּוֹת בָּאָדָם. הָאוֹמֵר שֶׁלִּי שֶׁלִּי וְשֶׁלְּךָ שֶׁלָּךְ, זוֹ מִדָּה בֵינוֹנִית. וְיֵשׁ אוֹמְרִים, זוֹ מִדַּת סְדוֹם. שֶׁלִּי שֶׁלְּךָ וְשֶׁלְּךָ שֶׁלִּי, עַם הָאָרֶץ. שֶׁלִּי שֶׁלְּךָ וְשֶׁלְּךָ שֶׁלָּךְ, חָסִיד. שֶׁלִּי שֶׁלִּי וְשֶׁלְּךָ שֶׁלִּי, רָשָׁע:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does the person who says \"Mine is mine and yours is yours\" mean?",
+    "a": "\"I do not want to benefit you — and would that you not benefit me either.\"",
+    "evidence": "אֵינִי רוֹצֶה לְהַנּוֹתְךָ, וְהַלְוַאי שֶׁלֹּא תְּהַנֶּה אוֹתִי:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why do some say that \"mine is mine and yours is yours\" is the trait of Sodom?",
+    "a": "The matter is close to leading to the trait of Sodom: since he is accustomed to this, even in a case where his fellow would benefit and he would lose nothing, he will not want to benefit his fellow. And that was the trait of Sodom — they intended to eliminate wayfarers from among them, even though the land before them was broad and they lacked nothing at all.",
+    "evidence": "קָרוֹב הַדָּבָר לָבֹא לִידֵי מִדַּת סְדוֹם, שֶׁמִּתּוֹךְ שֶׁהוּא רָגִיל בְּכָךְ, אֲפִלּוּ בְּדָבָר שֶׁחֲבֵרוֹ נֶהֱנֶה וְהוּא אֵינוֹ חָסֵר לֹא יִרְצֶה לְהַנּוֹת אֶת חֲבֵרוֹ, וְזוֹ הָיְתָה מִדַּת סְדוֹם, שֶׁהָיוּ מִתְכַּוְּנִים לְכַלּוֹת הָרֶגֶל מִבֵּינֵיהֶם, וְאַף עַל פִּי שֶׁהָיְתָה הָאָרֶץ רַחֲבַת יָדַיִם לִפְנֵיהֶם וְלֹא הָיוּ חֲסֵרִים כְּלוּם:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why is the person who says \"Mine is yours and yours is mine\" called an am ha'aretz?",
+    "a": "He benefits others and benefits from others equally, and that is the settling of the land; but he does not know the verse, \"One who hates gifts shall live\" (Mishlei 15). This is the meaning of \"am ha'aretz\" everywhere: one who wants the proper order of the land, but has no wisdom to distinguish the arrangements that are fitting.",
+    "evidence": "שֶׁנֶּהֱנֶה וּמְהַנֶּה בְּשָׁוֶה, וְזֶהוּ יִשּׁוּבָהּ שֶׁל הָאָרֶץ, אֲבָל אֵינוֹ יוֹדֵעַ קְרָא דִּכְתִיב (משלי טו) וְשׂוֹנֵא מַתָּנוֹת יִחְיֶה. וְזֶהוּ לְשׁוֹן עַם הָאָרֶץ הָאָמוּר בְּכָל מָקוֹם, שֶׁרוֹצֶה בְּתִקּוּנָהּ שֶׁל הָאָרֶץ אֲבָל אֵין בּוֹ חָכְמָה לְהַבְדִּיל בַּתִּקּוּנִין הָרְאוּיִין:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why is the person who says \"Mine is yours and yours is yours\" called a chasid?",
+    "a": "He benefits other people from his property, and he himself does not benefit from others — he acts beyond the letter of the law (lifnim mishuras hadin).",
+    "evidence": "מְהַנֶּה אֶת הַבְּרִיּוֹת מִנְּכָסָיו, וְהוּא אֵינוֹ נֶהֱנֶה מֵאֲחֵרִים: חָסִיד. שֶׁעוֹשֶׂה לִפְנִים מִשּׁוּרַת הַדִּין:"
+   }
+  ],
+  "11": [
+   {
+    "tag": "Mishnah",
+    "q": "What are the four middos of temperament (de'os)?",
+    "a": "Quick to anger and quick to be appeased — his gain is lost in his loss. Hard to anger and hard to be appeased — his loss is lost in his gain. Hard to anger and quick to be appeased — a chasid. Quick to anger and hard to be appeased — a rasha.",
+    "evidence": "אַרְבַּע מִדּוֹת בַּדֵּעוֹת. נוֹחַ לִכְעֹס וְנוֹחַ לִרְצוֹת, יָצָא שְׂכָרוֹ בְהֶפְסֵדוֹ. קָשֶׁה לִכְעֹס וְקָשֶׁה לִרְצוֹת, יָצָא הֶפְסֵדוֹ בִשְׂכָרוֹ. קָשֶׁה לִכְעֹס וְנוֹחַ לִרְצוֹת, חָסִיד. נוֹחַ לִכְעֹס וְקָשֶׁה לִרְצוֹת, רָשָׁע:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why does the quick-tempered person's gain disappear in his loss, while the slow-tempered person's loss disappears in his gain?",
+    "a": "A person who gets angry quickly at everything — even though he is quickly appeased — his loss is greater than his gain, because most of his deeds are ruined, since he is quick to anger at every single thing. But one who is hard to anger — even though he has the bad trait of being hard to appease — his small loss (being hard to appease) is lost within his great gain (being hard to anger), and most of his deeds are in order.",
+    "evidence": "אָדָם שֶׁכּוֹעֵס מַהֵר עַל כָּל דָּבָר, אַף עַל פִּי שֶׁהוּא חוֹזֵר וּמִתְרַצֶּה מְהֵרָה, הֶפְסֵדוֹ מְרֻבֶּה מִשְּׂכָרוֹ, שֶׁרֹב מַעֲשָׂיו מְקֻלְקָלִים מֵאַחַר שֶׁהוּא נוֹחַ לִכְעֹס עַל כָּל דָּבָר וְדָבָר. אֲבָל הַקָּשֶׁה לִכְעֹס, אַף עַל פִּי שֶׁיֵּשׁ לוֹ מִדָּה רָעָה שֶׁהוּא קָשֶׁה לִרְצוֹת, יָצָא הֶפְסֵדוֹ הַמֻּעָט שֶׁהוּא קָשֶׁה לִרְצוֹת בִּשְׂכָרוֹ הַמְרֻבֶּה שֶׁהוּא קָשֶׁה לִכְעֹס, וְרֹב מַעֲשָׂיו מְתֻקָּנִים."
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does Bartenura record about the reading (girsa) of this Mishnah?",
+    "a": "This is our reading: \"Quick to anger and quick to be appeased — his gain is in his loss; hard to anger and hard to be appeased — his loss is in his gain.\" Some read the two clauses in reverse, but this reading appears to Bartenura to be the main one.",
+    "evidence": "הָכִי גָּרְסִינַן נוֹחַ לִכְעֹס וְנוֹחַ לִרְצוֹת יָצָא שְׂכָרוֹ בְהֶפְסֵדוֹ, קָשֶׁה לִכְעֹס וְקָשֶׁה לִרְצוֹת יָצָא הֶפְסֵדוֹ בִשְׂכָרוֹ. אָדָם שֶׁכּוֹעֵס מַהֵר עַל כָּל דָּבָר, אַף עַל פִּי שֶׁהוּא חוֹזֵר וּמִתְרַצֶּה מְהֵרָה, הֶפְסֵדוֹ מְרֻבֶּה מִשְּׂכָרוֹ, שֶׁרֹב מַעֲשָׂיו מְקֻלְקָלִים מֵאַחַר שֶׁהוּא נוֹחַ לִכְעֹס עַל כָּל דָּבָר וְדָבָר. אֲבָל הַקָּשֶׁה לִכְעֹס, אַף עַל פִּי שֶׁיֵּשׁ לוֹ מִדָּה רָעָה שֶׁהוּא קָשֶׁה לִרְצוֹת, יָצָא הֶפְסֵדוֹ הַמֻּעָט שֶׁהוּא קָשֶׁה לִרְצוֹת בִּשְׂכָרוֹ הַמְרֻבֶּה שֶׁהוּא קָשֶׁה לִכְעֹס, וְרֹב מַעֲשָׂיו מְתֻקָּנִים. וְאִית דְּגַרְסֵי אִפְּכָא. וְגִרְסָא זוֹ נִרְאֵית לִי עִקָּר:"
+   }
+  ],
+  "12": [
+   {
+    "tag": "Mishnah",
+    "q": "What are the four middos in students?",
+    "a": "Quick to hear and quick to lose — his gain is lost in his loss. Hard to hear and hard to lose — his loss is lost in his gain. Quick to hear and hard to lose — a chacham. Hard to hear and quick to lose — this is a bad portion.",
+    "evidence": "אַרְבַּע מִדּוֹת בַּתַּלְמִידִים. מַהֵר לִשְׁמֹעַ וּמַהֵר לְאַבֵּד, יָצָא שְׂכָרוֹ בְהֶפְסֵדוֹ. קָשֶׁה לִשְׁמֹעַ וְקָשֶׁה לְאַבֵּד, יָצָא הֶפְסֵדוֹ בִשְׂכָרוֹ. מַהֵר לִשְׁמֹעַ וְקָשֶׁה לְאַבֵּד, חָכָם. קָשֶׁה לִשְׁמֹעַ וּמַהֵר לְאַבֵּד, זֶה חֵלֶק רָע:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why is the gain of the student who is quick to hear and quick to lose lost within his loss?",
+    "a": "Since he forgets what he learns, what benefit is there in his being quick to hear? It turns out that his loss is greater than his gain.",
+    "evidence": "דְּמֵאַחַר שֶׁשּׁוֹכֵחַ מַה שֶּׁלּוֹמֵד מַה הֲנָאָה יֵשׁ בְּמַה שֶּׁהוּא מַהֵר לִשְׁמֹעַ, נִמְצָא הֶפְסֵדוֹ גָּדוֹל מִשְּׂכָרוֹ:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "If there are two students and we can provide food for only one of them, which student comes first — and why?",
+    "a": "The student who is hard to lose (who does not forget) comes before the one who is quick to hear, because the good trait in him outweighs the defective trait: what he heard after difficulty, he remembers and does not forget.",
+    "evidence": "שֶׁמִּדָּה טוֹבָה שֶׁיֵּשׁ בּוֹ יְתֵרָה עַל הַמִּדָּה הַנִּפְסֶדֶת, הוֹאִיל וּמַה שֶּׁשָּׁמַע אַחַר הַקֹּשִׁי הוּא זוֹכֵר וְאֵינוֹ שׁוֹכֵחַ. וְנָפְקָא מִנַּהּ, שֶׁאִם יֵשׁ לְפָנֵינוּ שְׁנֵי תַּלְמִידִים וְאֵין לָנוּ לְסַפֵּק מָזוֹן אֶלָּא לְאֶחָד מֵהֶם, נַקְדִּים הַקָּשֶׁה לְאַבֵּד עַל הַמַּהֵר לִשְׁמֹעַ:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why is the last student called \"a bad portion\" rather than a chasid or a rasha?",
+    "a": "It would not have been fitting to teach \"chasid\" or \"rasha\" here, because this is not something that depends on a person's choice; it is a deficiency that was in him from the very start of his creation.",
+    "evidence": "לֹא הֲוָה שַׁיָּךְ לְמִתְנֵי הָכָא חָסִיד אוֹ רָשָׁע, שֶׁאֵין זֶה דָּבָר הַתָּלוּי בִּבְחִירָתוֹ שֶׁל אָדָם, אֶלָּא חִסָּרוֹן שֶׁהָיָה בּוֹ מֵעִקַּר בְּרִיָּתוֹ:"
+   }
+  ],
+  "13": [
+   {
+    "tag": "Mishnah",
+    "q": "What are the four middos regarding the giving of tzedakah?",
+    "a": "One who wants to give, but does not want others to give — his eye is evil toward what belongs to others. One who wants others to give, but he himself does not give — his eye is evil toward his own. One who gives and wants others to give — a chasid. One who does not give and does not want others to give — a rasha.",
+    "evidence": "אַרְבַּע מִדּוֹת בְּנוֹתְנֵי צְדָקָה. הָרוֹצֶה שֶׁיִּתֵּן וְלֹא יִתְּנוּ אֲחֵרִים, עֵינוֹ רָעָה בְּשֶׁל אֲחֵרִים. יִתְּנוּ אֲחֵרִים וְהוּא לֹא יִתֵּן, עֵינוֹ רָעָה בְשֶׁלּוֹ. יִתֵּן וְיִתְּנוּ אֲחֵרִים, חָסִיד. לֹא יִתֵּן וְלֹא יִתְּנוּ אֲחֵרִים, רָשָׁע:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does the heading \"four middos in those who give tzedakah\" really mean?",
+    "a": "It means: in the giving of tzedakah — not literally \"in the givers of tzedakah,\" since among them is one who does not give at all. Likewise, the next Mishnah, \"in those who go to the beis midrash,\" means: in the going to the beis midrash.",
+    "evidence": "כְּלוֹמַר בִּנְתִינַת הַצְּדָקָה, וְלֹא בְּנוֹתְנֵי צְדָקָה מַמָּשׁ, דְּהָא אִיכָּא בְּהוּ מִי שֶׁאֵינוֹ נוֹתֵן. וְכֵן בְּסָמוּךְ בְּהוֹלְכֵי לְבֵית הַמִּדְרָשׁ, הַיְנוּ בַּהֲלִיכַת בֵּית הַמִּדְרָשׁ:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why is the person who wants to give but does not want others to give called \"his eye is evil toward others'\"?",
+    "a": "He knows that tzedakah makes a person rich, and he does not want others to become rich. Another explanation: some people are more sparing of their relatives' money than of their own; even though he himself gives, he does not want his relatives to give, lest they lose their money — just like \"his eye is evil toward his own\" at the end of the Mishnah.",
+    "evidence": "דְּיוֹדֵעַ שֶׁהַצְּדָקָה מְעַשֶּׁרֶת וְאֵינוֹ רוֹצֶה שֶׁאֲחֵרִים יִתְעַשְּׁרוּ. פֵּרוּשׁ אַחֵר, יֵשׁ מִי שֶׁחָס עַל מָמוֹן קְרוֹבָיו יוֹתֵר מֵעַל מָמוֹנוֹ, וְאַף עַל פִּי שֶׁהוּא נוֹתֵן אֵינוֹ רוֹצֶה שֶׁקְּרוֹבָיו יִתְּנוּ, שֶׁלֹּא יְאַבְּדוּ אֶת מָמוֹנָם, וְהַיְנוּ עֵינוֹ רָעָה בְּשֶׁל אֲחֵרִים דּוּמְיָא דְּעֵינוֹ רָעָה בְּשֶׁלּוֹ דִּבְסֵיפָא:"
+   }
+  ],
+  "14": [
+   {
+    "tag": "Mishnah",
+    "q": "What are the four middos in those who go to the beis midrash?",
+    "a": "One who goes but does not do — the reward of going is in his hand. One who does but does not go — the reward of doing is in his hand. One who goes and does — a chasid. One who neither goes nor does — a rasha.",
+    "evidence": "אַרְבַּע מִדּוֹת בְּהוֹלְכֵי לְבֵית הַמִּדְרָשׁ. הוֹלֵךְ וְאֵינוֹ עוֹשֶׂה, שְׂכַר הֲלִיכָה בְיָדוֹ. עוֹשֶׂה וְאֵינוֹ הוֹלֵךְ, שְׂכַר מַעֲשֶׂה בְיָדוֹ. הוֹלֵךְ וְעוֹשֶׂה, חָסִיד. לֹא הוֹלֵךְ וְלֹא עוֹשֶׂה, רָשָׁע:"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What reward does the one who goes but does not do have, and what reward does the one who does but does not go have?",
+    "a": "The one who goes but does not do has the reward of going in his hand; the one who does but does not go has the reward of doing in his hand.",
+    "evidence": "הוֹלֵךְ וְאֵינוֹ עוֹשֶׂה, שְׂכַר הֲלִיכָה בְיָדוֹ. עוֹשֶׂה וְאֵינוֹ הוֹלֵךְ, שְׂכַר מַעֲשֶׂה בְיָדוֹ."
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What do \"goes but does not do\" and \"does but does not go\" mean, according to Bartenura?",
+    "a": "\"Goes but does not do\" — he goes to the beis midrash to hear, but he does not review and learn, and does not understand. \"Does but does not go\" — he learns and reviews in the beis midrash that is in his own home.",
+    "evidence": "הוֹלֵךְ לְבֵית הַמִּדְרָשׁ לִשְׁמֹעַ וְאֵינוֹ שׁוֹנֶה וְלוֹמֵד וְלֹא מֵבִין: עוֹשֶׂה וְאֵינוֹ הוֹלֵךְ. לוֹמֵד וְשׁוֹנֶה בְּבֵית הַמִּדְרָשׁ שֶׁבְּבֵיתוֹ:"
+   }
+  ],
+  "15": [
+   {
+    "tag": "Mishnah",
+    "q": "What are the four middos in those who sit before the sages, and what does each one do?",
+    "a": "A sponge — it absorbs everything. A funnel — it takes in at one end and lets out at the other. A strainer (meshames) — it lets out the wine and retains the dregs. And a sieve (nafeh) — it lets out the flour and retains the fine flour (soles).",
+    "evidence": "אַרְבַּע מִדּוֹת בְּיוֹשְׁבִים לִפְנֵי חֲכָמִים. סְפוֹג, וּמַשְׁפֵּךְ, מְשַׁמֶּרֶת, וְנָפָה. סְפוֹג, שֶׁהוּא סוֹפֵג אֶת הַכֹּל. מַשְׁפֵּךְ, שֶׁמַּכְנִיס בְּזוֹ וּמוֹצִיא בְזוֹ. מְשַׁמֶּרֶת, שֶׁמּוֹצִיאָה אֶת הַיַּיִן וְקוֹלֶטֶת אֶת הַשְּׁמָרִים. וְנָפָה, שֶׁמּוֹצִיאָה אֶת הַקֶּמַח וְקוֹלֶטֶת אֶת הַסֹּלֶת:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "How does this Mishnah differ from the earlier \"four middos in students\" (5:12)?",
+    "a": "The earlier Mishnah dealt with memory and forgetting; this one deals with sound reasoning — sifting the true matter from the untrue.",
+    "evidence": "לְעֵיל בְּאַרְבַּע מִדּוֹת בַּתַּלְמִידִים אַיְרֵי בְּעִנְיַן הַזִּכָּרוֹן וְהַשִּׁכְחָה, וְהַשְׁתָּא מַיְרֵי בְּעִנְיַן הַסְּבָרָא הַיְשָׁרָה וּבְרֵרַת הַדָּבָר הַצּוֹדֵק מֵהַבִּלְתִּי צוֹדֵק:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is the sponge-like student?",
+    "a": "A sponge absorbs the water, whether turbid or clear; so too there is a person whose heart is broad and who receives everything he hears, and he has no power to sift the truth from the falsehood.",
+    "evidence": "הוּא סוֹפֵג אֶת הַמַּיִם, בֵּין עֲכוּרִים בֵּין צְלוּלִים, כָּךְ יֵשׁ מִי שֶׁלִּבּוֹ רָחָב וּמְקַבֵּל כָּל מַה שֶּׁשּׁוֹמֵעַ, וְאֵין בּוֹ כֹּחַ לִבְרֹר הָאֱמֶת מִן הַשֶּׁקֶר:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is the strainer-like (meshames) student?",
+    "a": "He puts out everything he hears in the beis midrash, and retains only a worthless matter.",
+    "evidence": "מוֹצִיא כָּל מַה שֶּׁשּׁוֹמֵעַ בְּבֵית הַמִּדְרָשׁ, וְקוֹלֵט דָּבָר שֶׁל בַּטָּלָה:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is the sieve-like (nafeh) student?",
+    "a": "There is a person who has the power to sift and clarify his teachings, and he retains the truth from the falsehood and the worthless.",
+    "evidence": "כָּךְ יֵשׁ מִי שֶׁיֵּשׁ בּוֹ כֹּחַ לִבְרֹר וּלְלַבֵּן שְׁמוּעוֹתָיו, וְקוֹלֵט הָאֱמֶת מִן הַשֶּׁקֶר וְהַבָּטֵל:"
+   }
+  ],
+  "16": [
+   {
+    "tag": "Mishnah",
+    "q": "What is the rule about a love that depends on a thing, and a love that does not depend on a thing?",
+    "a": "Any love that depends on a thing — when the thing is gone, the love is gone. And a love that does not depend on a thing is never gone, forever.",
+    "evidence": "כָּל אַהֲבָה שֶׁהִיא תְלוּיָה בְדָבָר, בָּטֵל דָּבָר, בְּטֵלָה אַהֲבָה. וְשֶׁאֵינָהּ תְּלוּיָה בְדָבָר, אֵינָהּ בְּטֵלָה לְעוֹלָם."
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What are the Mishnah's examples of each kind of love?",
+    "a": "A love that depends on a thing — this is the love of Amnon and Tamar. A love that does not depend on a thing — this is the love of David and Yehonasan.",
+    "evidence": "אֵיזוֹ הִיא אַהֲבָה הַתְּלוּיָה בְדָבָר, זוֹ אַהֲבַת אַמְנוֹן וְתָמָר. וְשֶׁאֵינָהּ תְּלוּיָה בְדָבָר, זוֹ אַהֲבַת דָּוִד וִיהוֹנָתָן:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does \"a thing\" mean in each case, according to Bartenura?",
+    "a": "A \"thing\" that is not enduring: when the thing that was the cause of that love is gone, the love is gone too. A love that does not depend on a thing means it depends on an enduring thing — such as the love of tzaddikim and chachamim — and it is never gone.",
+    "evidence": "שֶׁאֵינוֹ מִתְקַיֵּם, כְּשֶׁיִּתְבַּטֵּל הַדָּבָר שֶׁהָיָה סִבָּה לְאוֹתָהּ אַהֲבָה, גַּם הָאַהֲבָה בְּטֵלָה. וְכָל אַהֲבָה שֶׁאֵינָהּ תְּלוּיָה בְּדָבָר בָּטֵל אֶלָּא בְּדָבָר קַיָּם, כְּגוֹן אַהֲבַת הַצַּדִּיקִים וְהַחֲכָמִים, אֵינָהּ בְּטֵלָה לְעוֹלָם."
+   },
+   {
+    "tag": "Bartenura",
+    "q": "On what did Amnon's love depend, and on what did the love of David and Yehonasan depend?",
+    "a": "Amnon's love was because of her beauty. The love of David and Yehonasan was to fulfill the will of their Creator — as Yehonasan said to David: \"You will be king over Yisrael, and I will be second to you.\"",
+    "evidence": "מִפְּנֵי יָפְיָהּ: אַהֲבַת דָּוִד וְיוֹנָתָן. לְהַשְׁלִים רְצוֹן קוֹנָם. דְּאָמַר לוֹ יְהוֹנָתָן לְדָוִד אַתָּה תִּהְיֶה לְמֶלֶךְ עַל יִשְׂרָאֵל וַאֲנִי אֶהֱיֶה לְךָ לְמִשְׁנֶה:"
+   }
+  ],
+  "17": [
+   {
+    "tag": "Mishnah",
+    "q": "What is the rule about a dispute that is for the sake of Heaven, and one that is not for the sake of Heaven?",
+    "a": "Any dispute that is for the sake of Heaven — its end will endure. And one that is not for the sake of Heaven — its end will not endure.",
+    "evidence": "כָּל מַחֲלֹקֶת שֶׁהִיא לְשֵׁם שָׁמַיִם, סוֹפָהּ לְהִתְקַיֵּם. וְשֶׁאֵינָהּ לְשֵׁם שָׁמַיִם, אֵין סוֹפָהּ לְהִתְקַיֵּם."
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What are the Mishnah's examples of each kind of dispute?",
+    "a": "A dispute for the sake of Heaven — this is the dispute of Hillel and Shammai. A dispute not for the sake of Heaven — this is the dispute of Korach and his whole assembly.",
+    "evidence": "אֵיזוֹ הִיא מַחֲלֹקֶת שֶׁהִיא לְשֵׁם שָׁמַיִם, זוֹ מַחֲלֹקֶת הִלֵּל וְשַׁמַּאי. וְשֶׁאֵינָהּ לְשֵׁם שָׁמַיִם, זוֹ מַחֲלֹקֶת קֹרַח וְכָל עֲדָתוֹ:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does \"its end will endure\" mean, in Bartenura's first explanation?",
+    "a": "It means that the people of that dispute endure and are not lost — like the dispute of Hillel and Shammai, where neither the students of Beis Shammai nor the students of Beis Hillel were lost; but Korach and his assembly were lost.",
+    "evidence": "כְּלוֹמַר שֶׁאַנְשֵׁי הַמַּחֲלֹקֶת הַהִיא מִתְקַיְּמִים וְאֵינָם אוֹבְדִין, כְּמַחֲלֹקֶת הִלֵּל וְשַׁמַּאי שֶׁלֹּא אָבְדוּ לֹא תַּלְמִידֵי בֵּית שַׁמַּאי וְלֹא תַּלְמִידֵי בֵּית הִלֵּל. אֲבָל קֹרַח וַעֲדָתוֹ אָבְדוּ."
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is the explanation of \"its end will endure\" that Bartenura heard from others?",
+    "a": "\"Its end\" means its sought-after purpose. The purpose sought from a dispute for the sake of Heaven is to attain the truth, and that endures — for through argument the truth is clarified, as it was clarified in the dispute of Hillel and Shammai, where the halacha is like Beis Hillel. A dispute not for the sake of Heaven seeks authority and the love of victory, and that end does not endure — as with Korach and his assembly, whose aim was honor and authority, and it turned out the opposite for them.",
+    "evidence": "וַאֲנִי שָׁמַעְתִּי, פֵּרוּשׁ סוֹפָהּ, תַּכְלִיתָהּ הַמְבֻקָּשׁ מֵעִנְיָנָהּ. וְהַמַּחֲלֹקֶת שֶׁהִיא לְשֵׁם שָׁמַיִם, הַתַּכְלִית וְהַסּוֹף הַמְבֻקָּשׁ מֵאוֹתָהּ מַחֲלֹקֶת לְהַשִּׂיג הָאֱמֶת, וְזֶה מִתְקַיֵּם, כְּמוֹ שֶׁאָמְרוּ מִתּוֹךְ הַוִּכּוּחַ יִתְבָּרֵר הָאֱמֶת, וּכְמוֹ שֶׁנִּתְבָּאֵר בְּמַחֲלֹקֶת הִלֵּל וְשַׁמַּאי שֶׁהֲלָכָה כְּבֵית הִלֵּל. וּמַחֲלֹקֶת שֶׁאֵינָהּ לְשֵׁם שָׁמַיִם, תַּכְלִית הַנִּרְצֶה בָּהּ הִיא בַּקָּשַׁת הַשְּׂרָרָה וְאַהֲבַת הַנִּצּוּחַ, וְזֶה הַסּוֹף אֵינוֹ מִתְקַיֵּם, כְּמוֹ שֶׁמָּצִינוּ בְּמַחֲלֹקֶת קֹרַח וַעֲדָתוֹ שֶׁתַּכְלִית וְסוֹף כַּוָּנָתָם הָיְתָה בַּקָּשַׁת הַכָּבוֹד וְהַשְּׂרָרָה וְהָיוּ לְהֶפֶךְ:"
+   }
+  ],
+  "18": [
+   {
+    "tag": "Mishnah",
+    "q": "What is said about one who brings merit to the many, and about one who causes the many to sin?",
+    "a": "Whoever brings merit to the many — no sin comes about through him. And whoever causes the many to sin — they do not give him the opportunity to do teshuvah.",
+    "evidence": "כָּל הַמְזַכֶּה אֶת הָרַבִּים, אֵין חֵטְא בָּא עַל יָדוֹ. וְכָל הַמַּחֲטִיא אֶת הָרַבִּים, אֵין מַסְפִּיקִין בְּיָדוֹ לַעֲשׂוֹת תְּשׁוּבָה."
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Who are the Mishnah's examples of bringing merit to the many and of causing the many to sin, and what verses are cited?",
+    "a": "Moshe merited and brought merit to the many, and the merit of the many is attributed to him, as it is said: \"He performed the righteousness of Hashem, and His judgments with Yisrael\" (Devarim 33). Yeravam sinned and caused the many to sin, and the sin of the many is attributed to him, as it is said: \"For the sins of Yeravam (son of Nevat), who sinned and who caused Yisrael to sin\" (Melachim I 15).",
+    "evidence": "משֶׁה זָכָה וְזִכָּה אֶת הָרַבִּים, זְכוּת הָרַבִּים תָּלוּי בּוֹ, שֶׁנֶּאֱמַר (דברים לג) צִדְקַת ה' עָשָׂה וּמִשְׁפָּטָיו עִם יִשְׂרָאֵל. יָרָבְעָם חָטָא וְהֶחֱטִיא אֶת הָרַבִּים, חֵטְא הָרַבִּים תָּלוּי בּוֹ, שֶׁנֶּאֱמַר (מלכים א טו) עַל חַטֹּאות יָרָבְעָם (בֶּן נְבָט) אֲשֶׁר חָטָא וַאֲשֶׁר הֶחֱטִיא אֶת יִשְׂרָאֵל:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why does no sin come about through one who brings merit to the many — and why is one who causes the many to sin not given the opportunity to repent?",
+    "a": "So that he should not be in Gehinnom while his students are in Gan Eden; and for the one who causes the many to sin — so that he should not be in Gan Eden while his students are in Gehinnom.",
+    "evidence": "כְּדֵי שֶׁלֹּא יְהֵא הוּא בַּגֵּיהִנֹּם וְתַלְמִידָיו בְּגַן עֵדֶן: אֵין מַסְפִּיקִין בְּיָדוֹ לַעֲשׂוֹת תְּשׁוּבָה. שֶׁלֹּא יְהֵא הוּא בְּגַן עֵדֶן וְתַלְמִידָיו בַּגֵּיהִנֹּם:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "How do we know that the sin of the many is attributed entirely to Yeravam?",
+    "a": "Because the verse does not say \"for the sins of Yeravam and Yisrael\" — we learn from this that everything depends on Yeravam.",
+    "evidence": "מִדְּלֹא קָאָמַר עַל חַטֹּאת יָרָבְעָם וְיִשְׂרָאֵל, שְׁמַע מִנַּהּ שֶׁהַכֹּל תָּלוּי בְּיָרָבְעָם:"
+   }
+  ],
+  "19": [
+   {
+    "tag": "Mishnah",
+    "q": "Which three traits mark a person as being of the students of Avraham Avinu, and which three mark him as being of the students of Bilam the wicked?",
+    "a": "A good eye, a humble spirit, and a lowly soul — these are of the students of Avraham Avinu. An evil eye, a haughty spirit, and a broad soul — these are of the students of Bilam the wicked.",
+    "evidence": "עַיִן טוֹבָה, וְרוּחַ נְמוּכָה, וְנֶפֶשׁ שְׁפָלָה, מִתַּלְמִידָיו שֶׁל אַבְרָהָם אָבִינוּ. עַיִן רָעָה, וְרוּחַ גְּבוֹהָה, וְנֶפֶשׁ רְחָבָה, מִתַּלְמִידָיו שֶׁל בִּלְעָם הָרָשָׁע."
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What is the difference between the students of Avraham Avinu and the students of Bilam the wicked?",
+    "a": "The students of Avraham Avinu eat in this world and inherit the World to Come, as it is said: \"To cause those who love Me to inherit substance (yesh), and their treasuries I shall fill\" (Mishlei 8). But the students of Bilam the wicked inherit Gehinnom and descend to the pit of destruction, as it is said: \"And You, God, shall bring them down to the pit of destruction; men of blood and deceit shall not live out half their days — but I shall trust in You\" (Tehillim 55).",
+    "evidence": "מַה בֵּין תַּלְמִידָיו שֶׁל אַבְרָהָם אָבִינוּ לְתַלְמִידָיו שֶׁל בִּלְעָם הָרָשָׁע. תַּלְמִידָיו שֶׁל אַבְרָהָם אָבִינוּ, אוֹכְלִין בָּעוֹלָם הַזֶּה וְנוֹחֲלִין בָּעוֹלָם הַבָּא, שֶׁנֶּאֱמַר (משלי ח) לְהַנְחִיל אֹהֲבַי יֵשׁ, וְאֹצְרֹתֵיהֶם אֲמַלֵּא. אֲבָל תַּלְמִידָיו שֶׁל בִּלְעָם הָרָשָׁע יוֹרְשִׁין גֵּיהִנֹּם וְיוֹרְדִין לִבְאֵר שַׁחַת, שֶׁנֶּאֱמַר (תהלים נה) וְאַתָּה אֱלֹהִים תּוֹרִידֵם לִבְאֵר שַׁחַת, אַנְשֵׁי דָמִים וּמִרְמָה לֹא יֶחֱצוּ יְמֵיהֶם, וַאֲנִי אֶבְטַח בָּךְ:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is a \"good eye\" (ayin tovah), and how is it seen in Avraham?",
+    "a": "He is satisfied with what he has and does not covet the money of others — as we find with Avraham, who said to the king of Sodom: \"If from a thread to a shoelace-strap, and if I take anything that is yours\" (Bereishis 14).",
+    "evidence": "מִסְתַּפֵּק בְּמַה שֶּׁיֵּשׁ לוֹ וְאֵינוֹ חוֹמֵד מָמוֹן אֲחֵרִים. שֶׁכֵּן מָצִינוּ בְּאַבְרָהָם שֶׁאָמַר לְמֶלֶךְ סְדוֹם (בראשית יד) אִם מִחוּט וְעַד שְׂרוֹךְ נַעַל וְאִם אֶקַּח מִכָּל אֲשֶׁר לְךָ:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is a \"humble spirit\" (ruach nemuchah), and how is it seen in Avraham?",
+    "a": "Exceeding humility — as we find Avraham saying: \"And I am dust and ashes\" (Bereishis 18).",
+    "evidence": "עֲנָוָה יְתֵרָה. וְכֵן מָצִינוּ אַבְרָהָם אוֹמֵר (שם יח) וְאָנֹכִי עָפָר וָאֵפֶר:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is a \"broad soul\" (nefesh rechavah), and how is it seen in Bilam?",
+    "a": "Great appetite and desire: had he not been full of desire, he would not have advised making the daughters of Moav available for immorality.",
+    "evidence": "שֶׁאִם לֹא הָיָה רַב הַתַּאֲוָה לֹא הָיָה יוֹעֵץ לְהַפְקִיר בְּנוֹת מוֹאָב לִזְנוּת."
+   },
+   {
+    "tag": "Bartenura",
+    "q": "How does Bartenura divide the verse \"To cause those who love Me to inherit yesh (substance), and their treasuries I shall fill\" between this world and the World to Come?",
+    "a": "Avraham is called \"My lover,\" as it is written: \"the seed of Avraham, My lover\" (Yeshayah 41). \"Yesh\" refers to the World to Come, and \"their treasuries I shall fill\" refers to this world.",
+    "evidence": "אַבְרָהָם אִקְּרֵי אוֹהֵב, דִּכְתִיב (ישעיה מא) זֶרַע אַבְרָהָם אוֹהֲבִי. יֵשׁ, בָּעוֹלָם הַבָּא, וְאוֹצְרוֹתֵיהֶם אֲמַלֵּא, בָּעוֹלָם הַזֶּה:"
+   }
+  ],
+  "20": [
+   {
+    "tag": "Mishnah",
+    "q": "Who said \"Be bold as a leopard,\" and what are the four comparisons he taught?",
+    "a": "Yehudah ben Teima said: Be bold as a leopard, light as an eagle, run like a deer, and strong as a lion — to do the will of your Father in Heaven.",
+    "evidence": "יְהוּדָה בֶן תֵּימָא אוֹמֵר, הֱוֵי עַז כַּנָּמֵר, וְקַל כַּנֶּשֶׁר, וְרָץ כַּצְּבִי, וְגִבּוֹר כָּאֲרִי, לַעֲשׂוֹת רְצוֹן אָבִיךָ שֶׁבַּשָּׁמָיִם."
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What else did Yehudah ben Teima say about the brazen-faced and the shame-faced?",
+    "a": "The brazen-faced (az panim) is destined for Gehinnom, and the shame-faced (bushes panim) is destined for Gan Eden.",
+    "evidence": "עַז פָּנִים לְגֵיהִנֹּם, וּבֹשֶׁת פָּנִים לְגַן עֵדֶן."
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What prayer did Yehudah ben Teima add?",
+    "a": "\"May it be Your will, Hashem our God, that You build Your city speedily in our days, and give us our portion in Your Torah.\"",
+    "evidence": "יְהִי רָצוֹן מִלְּפָנֶיךָ יְיָ אֱלֹהֵינוּ שֶׁתִּבְנֶה עִירְךָ בִּמְהֵרָה בְיָמֵינוּ וְתֵן חֶלְקֵנוּ בְתוֹרָתֶךָ:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does \"bold as a leopard\" teach a student, according to Bartenura?",
+    "a": "The leopard is naturally brazen-faced; so too you — be bold, and do not be ashamed to ask your teacher what you did not understand, as we learned: \"The bashful person cannot learn.\"",
+    "evidence": "אַף אַתָּה הֱוֵי עַז וְלֹא תִּתְבַּיֵּשׁ לִשְׁאֹל מֵרַבְּךָ מַה שֶּׁלֹּא הֵבַנְתָּ, כְּאוֹתָהּ שֶׁשָּׁנִינוּ לֹא הַבַּיְשָׁן לָמֵד:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What do \"light as an eagle,\" \"run like a deer,\" and \"strong as a lion\" each refer to?",
+    "a": "\"Light as an eagle\" — to return again and again to your learning, and not tire. \"Run like a deer\" — to chase after the mitzvos. \"Strong as a lion\" — to conquer your inclination, away from sins.",
+    "evidence": "לַחֲזֹר אַחַר תַּלְמוּדְךָ, וְלֹא תִיגַע. כְּדִכְתִיב (ישעיה מ) יַעֲלוּ אֵבֶר כַּנְּשָׁרִים יָרוּצוּ וְלֹא יִיגָעוּ: וְרָץ כַּצְּבִי. לִרְדֹּף אַחַר הַמִּצְוֹת: וְגִבּוֹר כָּאֲרִי. לִכְבֹּשׁ אֶת יִצְרְךָ מִן הָעֲבֵרוֹת:"
+   }
+  ],
+  "21": [
+   {
+    "tag": "Mishnah",
+    "q": "At what ages does Yehudah ben Teima assign Mikra, Mishnah, mitzvos, Talmud, and chuppah?",
+    "a": "At five years old — Mikra (Scripture); at ten — Mishnah; at thirteen — mitzvos; at fifteen — Talmud; at eighteen — chuppah (marriage).",
+    "evidence": "בֶּן חָמֵשׁ שָׁנִים לַמִּקְרָא, בֶּן עֶשֶׂר לַמִּשְׁנָה, בֶּן שְׁלשׁ עֶשְׂרֵה לַמִּצְוֹת, בֶּן חֲמֵשׁ עֶשְׂרֵה לַתַּלְמוּד, בֶּן שְׁמֹנֶה עֶשְׂרֵה לַחֻפָּה,"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does Yehudah ben Teima assign to the ages from twenty to one hundred?",
+    "a": "At twenty — to pursue; at thirty — strength; at forty — understanding; at fifty — counsel; at sixty — old age (ziknah); at seventy — ripe old age (seivah); at eighty — gevurah (mighty age); at ninety — to bend over (lashuach); at one hundred — he is as if he were dead, and has passed and ceased from the world.",
+    "evidence": "בֶּן עֶשְׂרִים לִרְדֹּף, בֶּן שְׁלשִׁים לַכֹּחַ, בֶּן אַרְבָּעִים לַבִּינָה, בֶּן חֲמִשִּׁים לָעֵצָה, בֶּן שִׁשִּׁים לַזִּקְנָה, בֶּן שִׁבְעִים לַשֵּׂיבָה, בֶּן שְׁמֹנִים לַגְּבוּרָה, בֶּן תִּשְׁעִים לָשׁוּחַ, בֶּן מֵאָה כְּאִלּוּ מֵת וְעָבַר וּבָטֵל מִן הָעוֹלָם:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "From where is \"at five years old, Mikra\" learned, according to Bartenura?",
+    "a": "It is learned from orlah: \"Three years it shall be orlah to you... and in the fourth year, all its fruit shall be holy, praise to Hashem\" (Vayikra 19) — in the fourth year his father teaches him the shapes of the letters and the recognition of the vowels; \"and in the fifth year you may eat its fruit, to increase its produce for you\" — from then on, feed him like an ox (teach him in earnest).",
+    "evidence": "מֵעָרְלָה יָלְפִינַן, דִּכְתִיב (ויקרא יט) שָׁלֹשׁ שָׁנִים יִהְיֶה לָכֶם עֲרֵלִים וְגוֹ' וּבַשָּׁנָה הָרְבִיעִית יִהְיֶה כָּל פִּרְיוֹ קֹדֶשׁ הִלּוּלִים, שֶׁאָבִיו מְלַמְּדוֹ צוּרַת הָאוֹתִיּוֹת וְהֶכֵּר הַנְּקֻדּוֹת. וּבַשָּׁנָה הַחֲמִישִׁית תֹּאכְלוּ אֶת פִּרְיוֹ לְהוֹסִיף לָכֶם תְּבוּאָתוֹ, מִכָּאן וְאֵילָךְ סְפֵי לֵיהּ כְּתוֹרָא:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What are the two explanations of \"at twenty, to pursue\" (lirdo)?",
+    "a": "First: to pursue after his livelihood — after he has learned Mikra, Mishnah and Gemara, married and had children, he must go back and seek his livelihood. Second: at twenty, Heaven pursues him and punishes him for his deeds, for the Heavenly court does not punish anyone under twenty.",
+    "evidence": "לְאַחַר שֶׁלָּמַד מִקְרָא מִשְׁנָה וּגְמָרָא וְנָשָׂא אִשָּׁה וְהוֹלִיד בָּנִים, צָרִיךְ הוּא לַחֲזֹר וּלְבַקֵּשׁ אַחַר מְזוֹנוֹת. פֵּרוּשׁ אַחֵר, בֶּן עֶשְׂרִים לִרְדֹּף אוֹתוֹ מִן הַשָּׁמַיִם וּלְהַעֲנִישׁוֹ עַל מַעֲשָׂיו, שֶׁאֵין בֵּית דִּין שֶׁל מַעֲלָה מַעֲנִישִׁין פָּחוֹת מִבֶּן עֶשְׂרִים:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why is fifty the age for counsel?",
+    "a": "It is said of the Levi'im: \"And from the age of fifty years he shall return from the service of the work, and shall serve no more; and he shall serve his brothers\" (Bamidbar 8) — and what is that service? That he give them counsel.",
+    "evidence": "שֶׁנֶּאֱמַר בַּלְּוִיִּם (במדבר ח) וּמִבֶּן חֲמִשִּׁים שָׁנָה יָשׁוּב מִצְּבָא הָעֲבוֹדָה וְלֹא יַעֲבֹד עוֹד וְשֵׁרֵת אֶת אֶחָיו וְגוֹ', וּמַהוּ הַשֵּׁרוּת, שֶׁיִּתֵּן לָהֶם עֵצָה:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does \"at ninety, to bend\" (lashuach) mean?",
+    "a": "He walks bent and stooped. And some say it is from the expression \"shuchah amukah\" — a deep pit.",
+    "evidence": "הוֹלֵךְ שָׁחוּחַ וְכָפוּף. וְיֵשׁ אוֹמְרִים, לְשׁוֹן שׁוּחָה עֲמֻקָּה:"
+   }
+  ],
+  "22": [
+   {
+    "tag": "Mishnah",
+    "q": "What did Ben Bag Bag say?",
+    "a": "\"Turn it and turn it, for everything is in it. And look into it, and grow old and wear out in it, and do not move from it — for you have no better measure (middah) than it.\"",
+    "evidence": "בֶּן בַּג בַּג אוֹמֵר, הֲפֹךְ בָּהּ וַהֲפֹךְ בָּהּ, דְּכֹלָּא בָהּ. וּבָהּ תֶּחֱזֵי, וְסִיב וּבְלֵה בָהּ, וּמִנַּהּ לֹא תָזוּעַ, שֶׁאֵין לְךָ מִדָּה טוֹבָה הֵימֶנָּה:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does \"turn it and turn it\" refer to, and what does \"grow old and wear out in it\" mean?",
+    "a": "\"Turn it and turn it\" — in the Torah. \"Grow old and wear out in it\" — even until old age and grey hair, do not abandon it.",
+    "evidence": "הֲפֹךְ בָּהּ וַהֲפֹךְ בָּהּ. בַּתּוֹרָה: דְּכֹלָּא בָהּ. שֶׁהַכֹּל תִּמְצָא בָּהּ: וְסִיב וּבְלֵה בָהּ. גַּם עַד זִקְנָה וְשֵׂיבָה לֹא תַּעַזְבֶנָּה:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does \"do not move from it\" warn against, according to Bartenura?",
+    "a": "Do not say: \"I have learned the wisdom of Yisrael; I will go and learn Greek wisdom\" — for Greek wisdom may be learned only in a place where it is forbidden to think words of Torah, such as a bathhouse or a bathroom. As Rabbi Yehoshua answered, when asked about teaching one's son Greek wisdom: teach it to him at an hour that is neither day nor night — for it is written, \"And you shall meditate in it day and night.\"",
+    "evidence": "שֶׁלֹּא תֹּאמַר לָמַדְתִּי חָכְמַת יִשְׂרָאֵל אֵלֵךְ וְאֶלְמַד חָכְמַת יְוָנִית, שֶׁאֵין מֻתָּר לִלְמֹד חָכְמַת יְוָנִית אֶלָּא בְּמָקוֹם שֶׁאָסוּר לְהַרְהֵר בְּדִבְרֵי תּוֹרָה, כְּגוֹן בְּבֵית הַמֶּרְחָץ אוֹ בְּבֵית הַכִּסֵּא. שֶׁשָּׁאֲלוּ אֶת רַבִּי יְהוֹשֻׁעַ מַהוּ לְלַמֵּד אָדָם אֶת בְּנוֹ חָכְמַת יְוָנִית, אָמַר לָהֶם יְלַמְּדֶנּוּ בְּשָׁעָה שֶׁאֵינוֹ לֹא יוֹם וְלֹא לַיְלָה, דְּהָא כְּתִיב וְהָגִיתָ בּוֹ יוֹמָם וָלַיְלָה:"
+   }
+  ],
+  "23": [
+   {
+    "tag": "Mishnah",
+    "q": "What did Ben He He say?",
+    "a": "\"Lefum tza'ara agra\" — according to the suffering is the reward.",
+    "evidence": "בֶּן הֵא הֵא אוֹמֵר, לְפוּם צַעֲרָא אַגְרָא:"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does \"lefum tza'ara agra\" mean, according to Bartenura?",
+    "a": "In proportion to the great suffering that you endure in the learning of Torah and the doing of the mitzvah, so will your reward be great.",
+    "evidence": "כְּפִי רֹב הַצַּעַר שֶׁאַתָּה סוֹבֵל בְּלִמּוּד הַתּוֹרָה וַעֲשִׂיַּת הַמִּצְוָה, יִהְיֶה שְׂכָרְךָ מְרֻבֶּה:"
+   }
+  ]
+ }
+}

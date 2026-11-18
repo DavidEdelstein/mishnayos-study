@@ -1,0 +1,1435 @@
+{
+ "note": "Built 2026-11-17 from the locked, verifier-PASS Avos Perek 3 set. Every distractor is drawn from the perek's own taught material: the opposing clause in the same Mishnah, a neighboring saying, an attribution swap, or a minimal-pair variant of the correct statement. Provenance per question in 'distractors'. Correct answers are the locked Perek 3 answers, verbatim in substance. Two locked-set flags are carried through: the 3:7 walker question names no sage (the attribution is a girsa question), and in 3:6 Bartenura's reversed proof-order is kept out of the [Mishnah] question's options so the layers stay unblurred.",
+ "perek": 3,
+ "questions": [
+  {
+   "correct": 0,
+   "distractors": "Minimal-pair swaps: each wrong option replaces one of the Mishnah's own three contemplations with a neighboring idea.",
+   "mishnah": "3:1",
+   "n": 1,
+   "options": [
+    "From where he came, to where he is going, and before whom he is destined to give a reckoning (din vecheshbon)",
+    "From where he came, to where he is going, and what he will leave behind him in the world",
+    "Who his father is, where he is going, and before whom he is destined to give a reckoning (din vecheshbon)",
+    "From where he came, what he has acquired, and before whom he is destined to give a reckoning (din vecheshbon)"
+   ],
+   "q": "What three things did Akavya ben Mahalalel say a person should contemplate in order not to come to sin?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 2,
+   "distractors": "Minimal-pair swaps on each of the Mishnah's three answers in turn (dust for the drop, fathers' grave for the place of dust, an earthly court for the King of kings).",
+   "mishnah": "3:1",
+   "n": 2,
+   "options": [
+    "From dust; to a place of dust, worms and maggots; and before the King of the kings of kings, the Holy One, blessed be He",
+    "From a putrid drop; to the grave of his fathers; and before the King of the kings of kings, the Holy One, blessed be He",
+    "From a putrid drop; to a place of dust, worms and maggots; and before the King of the kings of kings, the Holy One, blessed be He",
+    "From a putrid drop; to a place of dust, worms and maggots; and before the court of the Sanhedrin in Jerusalem"
+   ],
+   "q": "What are the answers to Akavya ben Mahalalel's three questions - from where did you come, where are you going, and before whom will you give a reckoning?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 1,
+   "distractors": "Timing/direction variants of Bartenura's own explanation - when it spoils, where, and whether a spoiled drop can fertilize.",
+   "mishnah": "3:1",
+   "n": 3,
+   "options": [
+    "It is a drop of semen that is already spoiled at the time of conception, and that is why it is called a putrid drop",
+    "It is a drop of semen. Although at the time of conception it is not putrid - it does not spoil in the woman's womb until after three days, and once spoiled it is not fit to fertilize - it is called a putrid drop because it is close to spoiling immediately when it is outside the woman's innards",
+    "It is a drop of semen. It is called putrid because it spoils the moment it enters the woman's womb, before conception",
+    "It is a drop of semen. It is called putrid because after three days outside the womb it can still fertilize, but only in a spoiled state"
+   ],
+   "q": "What is the 'putrid drop' (tipah seruchah), and why is it called putrid, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 3,
+   "distractors": "Rotations of Bartenura's three contemplation-to-rescue pairings; only one option keeps all three pairings as he gives them.",
+   "mishnah": "3:1",
+   "n": 4,
+   "options": [
+    "Contemplating that he came from a putrid drop saves him from desire; contemplating that he is going to a place of dust saves him from pride (gaavah); and contemplating the reckoning saves him from craving for money",
+    "Contemplating that he came from a putrid drop saves him from pride (gaavah); contemplating that he is going to a place of dust saves him from sin; and contemplating the reckoning saves him from desire and craving for money",
+    "Contemplating that he came from a putrid drop saves him from craving for money; contemplating that he is going to a place of dust saves him from pride (gaavah); and contemplating the reckoning saves him from desire",
+    "Contemplating that he came from a putrid drop saves him from pride (gaavah); contemplating that he is going to a place of dust, worms and maggots saves him from desire and from craving for money; and contemplating that he will give a reckoning makes him separate from sin and not stumble in transgression"
+   ],
+   "q": "From what does each of Akavya's three contemplations save a person, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 2,
+   "distractors": "Reason/outcome variants of the Mishnah's own statement - the swallowing image and the duty to pray are the Mishnah's; the others swap the reason or reverse the duty.",
+   "mishnah": "3:2",
+   "n": 1,
+   "options": [
+    "Pray for the welfare of the government, for if not for fear of it, a man would steal from his fellow in secret",
+    "Pray for the welfare of the government, for if not for its taxes and officers, the roads and markets would fall into ruin",
+    "Pray for the welfare of the government, for if not for fear of it, a man would swallow his fellow alive",
+    "Do not pray for the welfare of the government, for its rule over Israel is a burden and a punishment"
+   ],
+   "q": "What did Rabbi Chanina, the deputy Kohen Gadol, say about praying for the government?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 0,
+   "distractors": "Scope variants: Bartenura's point is the extension to non-Jewish governments; the wrong options narrow the scope in different ways.",
+   "mishnah": "3:2",
+   "n": 2,
+   "options": [
+    "For the welfare of the government - even that of the nations of the world",
+    "For the welfare of the government of Israel only",
+    "For the welfare of a king descended from the house of David only",
+    "For the welfare of the government only when it rules justly over Israel"
+   ],
+   "q": "For which governments did Rabbi Chanina say to pray, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 3,
+   "distractors": "Bartenura's own mashal with the animal and the outcome swapped; only one option keeps both the fish and the swallowing.",
+   "mishnah": "3:2",
+   "n": 3,
+   "options": [
+    "Like the fish of the sea: just as the small fish flee and hide from the big ones, so people would flee from the strong and abandon the cities",
+    "Like the beasts of the field: just as the lion hunts the weaker animals, so the strong would hunt the weak among people",
+    "It is literal: without a government, people would come to blows at once and shed each other's blood in the streets",
+    "Like the fish of the sea (Chavakuk 1): just as among the fish of the sea, each one bigger than his fellow swallows his fellow, so too among people - were it not for fear of the government, each one bigger than his fellow would swallow his fellow"
+   ],
+   "q": "How does Bartenura explain 'a man would swallow his fellow alive' (chayim bela'o)?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 1,
+   "distractors": "Name/verse minimal pairs drawn from the same verse in Tehillim 1 and from labels used elsewhere in this perek.",
+   "mishnah": "3:2",
+   "n": 4,
+   "options": [
+    "It is a session of idlers (moshav bateilim), as it is said (Tehillim 1): 'and in the session of scorners he did not sit'",
+    "It is a session of scorners (moshav leitzim), as it is said (Tehillim 1): 'and in the session of scorners he did not sit'",
+    "It is a session of scorners (moshav leitzim), as it is said (Tehillim 1): 'Happy is the man who did not walk in the counsel of the wicked'",
+    "It is a session of the unlearned (amei haaretz), as it is said (Tehillim 1): 'and in the session of scorners he did not sit'"
+   ],
+   "q": "What did Rabbi Chanina ben Tradyon say about two people who sit together with no words of Torah between them, and from which verse?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 1,
+   "distractors": "Proof-text swaps within the perek: the Eichah verse is this Mishnah's proof for one learner, and the Tehillim 82 verse is 3:6's proof for ten.",
+   "mishnah": "3:2",
+   "n": 5,
+   "options": [
+    "The Shechinah rests between them, as it is said (Eichah 3): 'He sits alone and is silent, for he has taken it upon himself (ki natal alav)'",
+    "The Shechinah rests between them, as it is said (Malachi 3): 'Then those who fear Hashem spoke, each to his fellow, and Hashem listened and heard, and a book of remembrance was written before Him'",
+    "A book of remembrance is written for them, but the Shechinah rests only among ten who learn together",
+    "Hashem fixes a reward for them, as it is said (Tehillim 82): 'God stands in the congregation of God'"
+   ],
+   "q": "What did Rabbi Chanina ben Tradyon say about two who sit together with words of Torah between them?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 3,
+   "distractors": "Cross-mishnah proof swaps: the Shemos verse is 3:6's proof for one, the Malachi verse is this Mishnah's proof for two, and the Tehillim verse is its proof for the session of scorners.",
+   "mishnah": "3:2",
+   "n": 6,
+   "options": [
+    "The Shechinah rests with him, as it is said (Shemos 20): 'In every place where I mention My name, I will come to you and bless you'",
+    "He is counted as a session of two, as it is said (Malachi 3): 'Then those who fear Hashem spoke, each to his fellow, and Hashem listened and heard'",
+    "The Holy One, blessed be He, fixes a reward for him, as it is said (Tehillim 1): 'and in the session of scorners he did not sit'",
+    "The Holy One, blessed be He, fixes a reward for him, as it is said (Eichah 3): 'He sits alone and is silent, for he has taken it upon himself (ki natal alav)'"
+   ],
+   "q": "What does the Mishnah say about even one person who sits and engages in Torah, and what is the proof?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 0,
+   "distractors": "Two-part pairing variants: each wrong option keeps at most one half of Bartenura's explanation of the verse.",
+   "mishnah": "3:2",
+   "n": 7,
+   "options": [
+    "'Vayidom' is an expression of a still, small voice (kol demamah dakah) - as is the way of one who learns alone, that he learns in a whisper. And 'ki natal alav' means: it is as if the giving of the entire Torah was for his sake alone",
+    "'Vayidom' means complete silence, saying nothing aloud at all. And 'ki natal alav' means: it is as if the giving of the entire Torah was for his sake alone",
+    "'Vayidom' is an expression of a still, small voice (kol demamah dakah) - one who learns alone learns in a whisper. And 'ki natal alav' means: he has taken upon himself the yoke of Torah (ol Torah)",
+    "'Vayidom' means he waits in silence until a partner joins him. And 'ki natal alav' means: he has taken the yoke of the mitzvos upon himself"
+   ],
+   "q": "How does Bartenura explain 'and is silent' (vayidom) and 'for he has taken it upon himself' (ki natal alav) for the single learner?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 2,
+   "distractors": "Description/verse swaps within the same Mishnah: the Yechezkel verse is the proof for the positive half of the Mishnah.",
+   "mishnah": "3:3",
+   "n": 1,
+   "options": [
+    "It is as if they ate from the table of idols, as it is said (Yeshayah 28): 'For all tables are full of vomit and filth, without the Omnipresent (bli makom)'",
+    "It is as if they ate from the offerings of the dead (zivchei meisim), as it is said (Yechezkel 41): 'And He said to me: this is the table that is before Hashem'",
+    "It is as if they ate from the offerings of the dead (zivchei meisim), as it is said (Yeshayah 28): 'For all tables are full of vomit and filth, without the Omnipresent (bli makom)'",
+    "It is as if they ate a meal without any berachah, as it is said (Yeshayah 28): 'For all tables are full of vomit and filth, without the Omnipresent (bli makom)'"
+   ],
+   "q": "What did Rabbi Shimon say about three who ate at one table and did not say words of Torah over it?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 3,
+   "distractors": "Swaps within the same Mishnah: the negative description and the negative verse are the distractors.",
+   "mishnah": "3:3",
+   "n": 2,
+   "options": [
+    "It is as if they ate in the Beis HaMikdash itself, as it is said (Yechezkel 41): 'And He said to me: this is the table that is before Hashem'",
+    "It is as if they ate from the offerings of the dead (zivchei meisim), as it is said (Yechezkel 41): 'And He said to me: this is the table that is before Hashem'",
+    "It is as if they ate from the table of the Omnipresent, blessed be He, as it is said (Yeshayah 28): 'For all tables are full of vomit and filth, without the Omnipresent (bli makom)'",
+    "It is as if they ate from the table of the Omnipresent, blessed be He, as it is said (Yechezkel 41): 'And He said to me: this is the table that is before Hashem'"
+   ],
+   "q": "What did Rabbi Shimon say about three who ate at one table and did say words of Torah over it?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 1,
+   "distractors": "Berachah/practice variants at the same table; Bartenura's received tradition ('kakh shamati') names Birkas HaMazon.",
+   "mishnah": "3:3",
+   "n": 3,
+   "options": [
+    "Through the berachah of hamotzi that they bless before eating, they fulfill their obligation",
+    "Through the Birkas HaMazon that they bless over the table, they fulfill their obligation, and it is considered as if they said words of Torah over it - 'so I heard' (kakh shamati)",
+    "Through the zimmun of the three before Birkas HaMazon, they fulfill their obligation",
+    "Only if one of them actually says a teaching of Torah aloud at the table; Birkas HaMazon alone does not fulfill it"
+   ],
+   "q": "How, according to Bartenura, do people who ate together fulfill the requirement of words of Torah at the table?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 2,
+   "distractors": "Definition/verse swaps: the Yeshayah verse belongs to the Mishnah's own statement, the Tehillim verse to Bartenura's definition.",
+   "mishnah": "3:3",
+   "n": 4,
+   "options": [
+    "Food eaten in a house of mourning for the dead, as it is written (Tehillim 106): 'And they attached themselves to Baal Peor and ate offerings of the dead'",
+    "Offerings brought on behalf of a dead person, to atone for him, as it is written (Tehillim 106): 'And they attached themselves to Baal Peor and ate offerings of the dead'",
+    "The offerings of idol worship, as it is written (Tehillim 106): 'And they attached themselves to Baal Peor and ate offerings of the dead'",
+    "The offerings of idol worship, as it is written (Yeshayah 28): 'For all tables are full of vomit and filth, without the Omnipresent (bli makom)'"
+   ],
+   "q": "What are 'offerings of the dead' (zivchei meisim), according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 0,
+   "distractors": "Literal readings of 'makom' against Bartenura's explanation - the missing mention of Hashem's name.",
+   "mishnah": "3:3",
+   "n": 5,
+   "options": [
+    "It is because they did not mention the name of the Omnipresent, blessed be He, over the table",
+    "It is because the table stood in no fixed place (makom) in the house",
+    "It is because no Torah scholar was present at the place (makom) of the meal",
+    "It is because they did not leave a place (makom) at the table for a poor guest"
+   ],
+   "q": "What does 'without the Omnipresent' (bli makom) mean in the verse, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 0,
+   "distractors": "Al-tikrei variants: the reading direction and the identity of the 'three' are swapped; only one option has both the imos reading and the study-triad.",
+   "mishnah": "3:3",
+   "n": 6,
+   "options": [
+    "Do not read 'amos' (cubits) but 'imos' (mothers) - as in 'there is a mother to the reading': the three correspond to Torah, Nevi'im and Kesuvim, and some say to Mikra, Mishnah and Talmud, which a person must speak about at the table; then it is called 'the table that is before Hashem'",
+    "Do not read 'amos' (cubits) but 'imos' (mothers): the three correspond to the three Avos - Avraham, Yitzchak and Yaakov - whom a person must mention at the table",
+    "Read 'amos' (cubits) as written: the altar's three cubits correspond to Torah, Nevi'im and Kesuvim, which a person must speak about at the table",
+    "Do not read 'imos' but 'amos': the three cubits correspond to Mikra, Mishnah and Talmud, which a person must speak about at the table"
+   ],
+   "q": "What do 'some say' (as Rashi explained) about the beginning of the verse, 'the altar of wood, three cubits (amos)'?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 2,
+   "distractors": "Consequence swaps: the 'session of scorners' label is 3:2's, and the other two soften or replace this Mishnah's own consequence.",
+   "mishnah": "3:4",
+   "n": 1,
+   "options": [
+    "Behold, his gathering is a session of scorners (moshav leitzim)",
+    "Behold, he has merely wasted his time, but he is in no danger",
+    "Behold, he is liable for his life (mischayev benafsho)",
+    "Behold, he is liable to bring a chatas offering for the Torah time he wasted"
+   ],
+   "q": "What did Rabbi Chanina ben Chakinai say about one who stays awake at night, walks on the road alone, and turns his heart to idle matters?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 1,
+   "distractors": "Thought-content variants: Bartenura specifies thoughts of foolishness, not business, caution, or sleep.",
+   "mishnah": "3:4",
+   "n": 2,
+   "options": [
+    "He is reviewing the accounts of his business in his heart",
+    "He is thinking thoughts of foolishness (divrei havai) in his heart",
+    "He is thinking about the dangers of the road and how to avoid them",
+    "He is dozing as he walks, and his heart is empty of all thought"
+   ],
+   "q": "What is such a person doing while awake at night and walking alone, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 3,
+   "distractors": "Minimal-pair variants of Bartenura's two dangers plus the guarding clause; only one option keeps both dangers and the guard.",
+   "mishnah": "3:4",
+   "n": 3,
+   "options": [
+    "Because night is the time of the mazikim (harmful spirits), and had he been thinking words of Torah they would have guarded him - but the road itself is safe, even for one who walks alone",
+    "Because one who walks alone is in danger from robbers, and had he been thinking words of Torah they would have kept him awake - but the night itself holds no special danger",
+    "Because he neglected the evening Shema while he was awake, and its time passed him by",
+    "Because night is the time of the mazikim (harmful spirits), and one who walks on the road alone is in danger from robbers and many bad encounters; and had he been thinking words of Torah, they would have guarded him"
+   ],
+   "q": "Why is such a person liable for his life, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 2,
+   "distractors": "Yoke-pair variants built from the yokes named in this perek; only one option has the Mishnah's exact pair and direction.",
+   "mishnah": "3:5",
+   "n": 1,
+   "options": [
+    "They remove from him the yoke of the mitzvos and the yoke of government (ol malchus)",
+    "They remove from him the yoke of worldly occupation (ol derech eretz), but the yoke of government (ol malchus) remains on him",
+    "They remove from him the yoke of government (ol malchus) and the yoke of worldly occupation (ol derech eretz)",
+    "They place upon him the yoke of Heaven and the yoke of the mitzvos in addition"
+   ],
+   "q": "What did Rabbi Nechunya ben HaKanah say about one who accepts upon himself the yoke of Torah?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 0,
+   "distractors": "Mirror variants of the Mishnah's first half: full reversal, partial placing, and a doubled-Torah variant.",
+   "mishnah": "3:5",
+   "n": 2,
+   "options": [
+    "They place upon him the yoke of government (ol malchus) and the yoke of worldly occupation (ol derech eretz)",
+    "They remove from him the yoke of government (ol malchus) and the yoke of worldly occupation (ol derech eretz)",
+    "They place upon him the yoke of government (ol malchus) only, but not the yoke of worldly occupation",
+    "They place the yoke of Torah back upon him doubled, until he accepts it willingly"
+   ],
+   "q": "What did Rabbi Nechunya ben HaKanah say about one who casts off the yoke of Torah from himself?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 3,
+   "distractors": "Definition variants: each wrong option keeps one of Bartenura's two definitions and replaces the other.",
+   "mishnah": "3:5",
+   "n": 3,
+   "options": [
+    "The yoke of government is the taxes a man pays to the king. Derech eretz is the toil and strain of earning a livelihood - from which he is freed because his work is blessed",
+    "The yoke of government is the burden of a king and officers. Derech eretz is the manners and customs of the land, in which he no longer needs to trouble himself",
+    "The yoke of government is the burden of a king and officers. Derech eretz is the toil of earning a livelihood, which grows heavier on him so that he learns its worth",
+    "The yoke of government is the burden of a king and officers. Derech eretz is the toil and strain of earning a livelihood - from which he is freed because his work is blessed"
+   ],
+   "q": "What are the 'yoke of government' and the 'yoke of derech eretz', according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 1,
+   "distractors": "Subject variants: Bartenura's definition is the spoken refusal, not circumstance, prior state, or failure to teach.",
+   "mishnah": "3:5",
+   "n": 4,
+   "options": [
+    "One who is so pressed by his livelihood that he has no time left to learn",
+    "One who says: the yoke of Torah is too hard and I cannot bear it",
+    "One who never accepted the yoke of Torah in the first place",
+    "One who learns Torah but refuses to teach it to others"
+   ],
+   "q": "Who is 'one who casts off the yoke of Torah' (haporek), according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 1,
+   "distractors": "Set-form rotations of the Mishnah's own three verses across its three numbers. Bartenura's different ordering for five and three (worksheet flag 2) is deliberately NOT used as an option, to keep the [Mishnah] and [Bartenura] layers unblurred.",
+   "mishnah": "3:6",
+   "n": 1,
+   "options": [
+    "Ten - 'in the midst of judges He judges' (Tehillim 82); five - 'God stands in the congregation of God' (Tehillim 82); three - 'and His band (agudah) He founded on the earth' (Amos 9)",
+    "Ten - 'God stands in the congregation of God' (Tehillim 82); five - 'and His band (agudah) He founded on the earth' (Amos 9); three - 'in the midst of judges He judges' (Tehillim 82)",
+    "Ten - 'and His band (agudah) He founded on the earth' (Amos 9); five - 'in the midst of judges He judges' (Tehillim 82); three - 'God stands in the congregation of God' (Tehillim 82)",
+    "Ten - 'in the midst of judges He judges' (Tehillim 82); five - 'and His band (agudah) He founded on the earth' (Amos 9); three - 'God stands in the congregation of God' (Tehillim 82)"
+   ],
+   "q": "Which set correctly matches the numbers in Rabbi Chalafta ben Dosa's teaching with their proof-verses, as the Mishnah gives them?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 3,
+   "distractors": "Set-form proof swaps: the two verses are swapped with each other, and the Eichah verse (3:2's proof for one) and the Tehillim verse (this Mishnah's proof for ten) are substituted.",
+   "mishnah": "3:6",
+   "n": 2,
+   "options": [
+    "Two - 'In every place where I mention My name, I will come to you and bless you' (Shemos 20); one - 'Then those who fear Hashem spoke, each to his fellow, and Hashem listened and heard' (Malachi 3)",
+    "Two - 'God stands in the congregation of God' (Tehillim 82); one - 'He sits alone and is silent, for he has taken it upon himself' (Eichah 3)",
+    "Two - 'Then those who fear Hashem spoke, each to his fellow, and Hashem listened and heard' (Malachi 3); one - 'He sits alone and is silent, for he has taken it upon himself' (Eichah 3)",
+    "Two - 'Then those who fear Hashem spoke, each to his fellow, and Hashem listened and heard' (Malachi 3); one - 'In every place where I mention My name, I will come to you and bless you' (Shemos 20)"
+   ],
+   "q": "Which set correctly matches two people and one person who engage in Torah with their proof-verses, as Rabbi Chalafta gives them?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 0,
+   "distractors": "Number/source variants of Bartenura's derivation from the spies; only one option keeps both the source and the count after Yehoshua and Kalev are excluded.",
+   "mishnah": "3:6",
+   "n": 3,
+   "options": [
+    "From the spies (Bamidbar 14): 'until when [will I bear with] this evil congregation' - excluding Yehoshua and Kalev, there were ten",
+    "From the spies (Bamidbar 14): 'until when [will I bear with] this evil congregation' - excluding Yehoshua and Kalev, there were twelve",
+    "From the congregation of Israel at Sinai: the word 'edah' is first used of the six hundred thousand who stood at the mountain",
+    "From the ten men of the city in the book of Rus, whom Boaz gathered as a congregation"
+   ],
+   "q": "How does Bartenura know that a 'congregation' (edah) is no fewer than ten?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 2,
+   "distractors": "Reading variants for the Mishnah's opening phrase; the table variant borrows 3:3's setting.",
+   "mishnah": "3:6",
+   "n": 4,
+   "options": [
+    "We read (garsinan): 'ten who were sitting and engaging in Torah' (asarah shehayu yoshvim ve'oskim baTorah)",
+    "We read (garsinan): 'ten who were sitting at one table' (asarah shehayu yoshvim al shulchan echad)",
+    "We read (garsinan): 'ten who were sitting in judgment' (asarah shehayu yoshvim badin)",
+    "We read (garsinan): 'ten who were sitting in the beis midrash' (asarah shehayu yoshvim beveis midrash)"
+   ],
+   "q": "What variant reading (girsa) does Bartenura note at the start of this Mishnah?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 3,
+   "distractors": "Element/stalk-count variants of Bartenura's two proofs for three; the hand-and-fingers option is his 'some books' explanation for five, not for three.",
+   "mishnah": "3:6",
+   "n": 5,
+   "options": [
+    "Fire, air and water are three, and they surround the foundation of the earth - behold, three are called a band. And the 'band of hyssop' (agudas ezov) is five stalks",
+    "Earth, fire and water are three, and they surround the foundation of the earth - behold, three are called a band. And the 'band of hyssop' (agudas ezov) is three stalks",
+    "Three are called a band because a man binds things together in one hand, and the fingers bound in the hand are called an agudah",
+    "Fire, air and water are three, and they surround the foundation of the earth - behold, three are called a band. And we also find three called a band in the 'band of hyssop' (agudas ezov), which is three stalks"
+   ],
+   "q": "How does Bartenura explain that three are called an 'agudah' (band)?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 1,
+   "distractors": "Five-derivation variants: the other options borrow the 'three' explanations (hyssop, the elements) and restate them for five; only one keeps the fingers of one hand.",
+   "mishnah": "3:6",
+   "n": 6,
+   "options": [
+    "'And His band (agudah) He founded on the earth' - because the five books of the Torah are bound together as one, they are called an agudah",
+    "'And His band (agudah) He founded on the earth' - because a man binds things together in one hand, and the whole of the fingers in the hand, five in number, are called an agudah. And the beginning of the verse, 'He who builds His upper chambers in the heavens,' means that the Shechinah comes down to earth when there is a band engaged in Torah there",
+    "'And His band (agudah) He founded on the earth' - because a band of hyssop (agudas ezov), which is five stalks, is bound together on the earth",
+    "'And His band (agudah) He founded on the earth' - because fire, air and water, together with earth and heaven, are five, and they are called an agudah"
+   ],
+   "q": "What do 'some books' read for the proof of five, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 2,
+   "distractors": "Wording/verse variants: the first half is reversed, the proof-verse is swapped for another 'Hashem owns all' verse, and a tzedakah framing replaces the Mishnah's statement.",
+   "mishnah": "3:7",
+   "n": 1,
+   "options": [
+    "'Give Him from what is yours, for your body and your possessions are your own.' And so David said (Divrei HaYamim I 29): 'For everything is from You, and from Your hand we have given You'",
+    "'Give Him from what is His, for you and what is yours are His.' And so David said (Chaggai 2): 'Mine is the silver and Mine is the gold, says Hashem'",
+    "'Give Him from what is His, for you and what is yours are His.' And so David said (Divrei HaYamim I 29): 'For everything is from You, and from Your hand we have given You'",
+    "'Give to the poor from what is yours, for tzedakah is a loan to Hashem.' And so David said (Divrei HaYamim I 29): 'For everything is from You, and from Your hand we have given You'"
+   ],
+   "q": "What did Rabbi Elazar of Bartosa say about giving to Hashem, and what did David say about it?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 0,
+   "distractors": "Scope variants of Bartenura's requirement - body, money, or a capped amount; he names body and money without a cap.",
+   "mishnah": "3:7",
+   "n": 2,
+   "options": [
+    "Do not hold back from engaging in the matters of Heaven, whether with your body or with your money - for you are not giving from your own, neither from your body nor from your money, since you and your money are His",
+    "Engage in the matters of Heaven with your money, but not with your body - for your body is your own",
+    "Engage in the matters of Heaven with your body, but hold back your money - for money a man acquires is his own",
+    "Give of your money only up to a fifth of it; beyond a fifth, you would be giving from what is your own"
+   ],
+   "q": "What does 'give Him from what is His' require in practice, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 0,
+   "distractors": "Consequence variants within the perek: the stem deliberately names no sage (worksheet flag 1 - the attribution of this teaching is a girsa question). The first distractor is 3:4's outright 'liable for his life' against this Mishnah's 'as if liable' - the perek's own minimal pair.",
+   "mishnah": "3:7",
+   "n": 3,
+   "options": [
+    "Scripture accounts it to him as if he were liable for his life (ke'ilu mischayev benafsho)",
+    "Behold, he is liable for his life (mischayev benafsho), with no 'as if'",
+    "Scripture accounts it to him as if he had forgotten one thing from his learning",
+    "Nothing is held against him, since his remark praises the work of Hashem's hands"
+   ],
+   "q": "What does the Mishnah say about one who walks on the road reviewing his learning, interrupts his learning, and says 'how beautiful is this tree, how beautiful is this plowed field'?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 2,
+   "distractors": "Definition variants on Bartenura's gloss - furrow, field, plow, or lamp - all tied to the same proof-verse.",
+   "mishnah": "3:7",
+   "n": 4,
+   "options": [
+    "A newly plowed field before its sowing, as in (Yirmeyah 4): 'plow for yourselves a furrow (niru lachem nir)'",
+    "The plow itself, as in (Yirmeyah 4): 'plow for yourselves a furrow (niru lachem nir)'",
+    "The furrow of the plow, as in (Yirmeyah 4): 'plow for yourselves a furrow (niru lachem nir)'",
+    "A lamp (ner), read here as nir - a light to show the wayfarer the road"
+   ],
+   "q": "What is a nir?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 1,
+   "distractors": "Scope variants plus the 'some say' clause and its reversal: the blessing does not remove the account, because he interrupted his learning.",
+   "mishnah": "3:7",
+   "n": 5,
+   "options": [
+    "Yes - it applies only to remarks about a tree or a field, which draw the eye away from learning",
+    "No - the same applies to all idle talk; the Mishnah spoke of the usual case, since it is the way of wayfarers to speak about what they see with their eyes. And some say it teaches a novelty: even though through the remark he will bless 'Blessed is He who has such in His world,' Scripture still accounts it as if he were liable for his life, because he interrupted his learning",
+    "No - it applies to all talk on the road, including words of Torah spoken with a companion",
+    "No - it applies to all idle talk; but if through the remark he blesses 'Blessed is He who has such in His world,' nothing is accounted against him"
+   ],
+   "q": "Does the rule about interrupting one's learning apply only to remarks about a tree or a field, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 3,
+   "distractors": "Attribution swaps within the Mishnah's own chain - the teacher, the transmitter, and the direction of transmission.",
+   "mishnah": "3:8",
+   "n": 1,
+   "options": [
+    "Rabbi Dostai son of Rabbi Yannai said in the name of Rabbi Akiva: whoever forgets one thing from his learning, Scripture accounts it to him as if he were liable for his life",
+    "Rabbi Yannai said in the name of his son Rabbi Dostai: whoever forgets one thing from his learning, Scripture accounts it to him as if he were liable for his life",
+    "Rabbi Meir said it in his own name, not in the name of another: whoever forgets one thing from his learning, Scripture accounts it to him as if he were liable for his life",
+    "Rabbi Dostai son of Rabbi Yannai said in the name of Rabbi Meir: whoever forgets one thing from his learning, Scripture accounts it to him as if he were liable for his life, as it is said (Devarim 4): 'Only guard yourself and guard your soul greatly, lest you forget the things that your eyes saw'"
+   ],
+   "q": "Who said this teaching, and in whose name? What did he say about one who forgets one thing from his learning?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 2,
+   "distractors": "Condition variants: difficulty, circumstance, and publicity against the Mishnah's own test - deliberate removal from the heart.",
+   "mishnah": "3:8",
+   "n": 2,
+   "options": [
+    "Even if his learning overpowered him (it was too hard for him), he is liable, for he should have reviewed it until it was no longer too hard",
+    "He is not liable only if he forgot through illness or old age; if it was merely too hard for him, he is liable",
+    "Even if his learning overpowered him (it was too hard for him), he is not liable. From 'and lest they depart from your heart all the days of your life' we learn that he is liable only when he sits and removes them from his heart (deliberately)",
+    "He is liable only when he forgets in public and others learn wrongly from him"
+   ],
+   "q": "When is one who forgets his learning not liable for his life, and from which words is it learned?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 0,
+   "distractors": "Cause variants: Bartenura names the difficulty of the learning itself, not its length, the man's work, or the teacher.",
+   "mishnah": "3:8",
+   "n": 3,
+   "options": [
+    "It was hard for him, and because of the difficulty in it, he forgot it",
+    "It was long for him, and because of its length he forgot its end",
+    "His livelihood overpowered him, and because of his work he forgot it",
+    "His teacher taught it to him too quickly, and because of the speed he forgot it"
+   ],
+   "q": "What does 'his learning overpowered him' (takfah alav mishnaso) mean, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 3,
+   "distractors": "Bartenura's two reasons kept distinct by the stem ('first reason'): the second reason is offered as a distractor here and is the correct answer to the next question.",
+   "mishnah": "3:8",
+   "n": 4,
+   "options": [
+    "Because that mishnah (teaching) was guarding him, and now that he has forgotten it, it no longer guards him",
+    "Because forgetting itself transgresses the verse 'guard yourself and guard your soul greatly,' even if no mishap follows",
+    "Because others who see him forget will learn to be careless about reviewing their own learning",
+    "Because he did not review it. Through his forgetting he will come to permit the forbidden, and a mishap will come about through him, and his unintentional sin is counted as deliberate"
+   ],
+   "q": "Why is forgetting one thing from one's learning treated as if he were liable for his life - Bartenura's first reason?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 1,
+   "distractors": "Mirror of the previous question: Bartenura's first reason is the distractor; the guarding-teaching reason is his second.",
+   "mishnah": "3:8",
+   "n": 5,
+   "options": [
+    "Because he did not review it, through his forgetting he will come to permit the forbidden, and his unintentional sin is counted as deliberate",
+    "That mishnah (teaching) was guarding him, and now that he has forgotten it, it no longer guards him",
+    "Because the forgotten teaching rises and testifies against him before the Heavenly court",
+    "Because his forgetting drives the Shechinah away from the beis midrash where he learned it"
+   ],
+   "q": "What is Bartenura's second reason that forgetting one's learning is treated as if he were liable for his life?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 1,
+   "distractors": "The Mishnah's own two clauses, their full reversal, and the two flattening variants (always/never endures).",
+   "mishnah": "3:9",
+   "n": 1,
+   "options": [
+    "If his fear of sin precedes his wisdom, his wisdom does not endure. If his wisdom precedes his fear of sin, his wisdom endures",
+    "If his fear of sin precedes his wisdom, his wisdom endures. If his wisdom precedes his fear of sin, his wisdom does not endure",
+    "Whether his fear of sin precedes his wisdom or his wisdom precedes his fear of sin, his wisdom endures",
+    "Whether his fear of sin precedes his wisdom or his wisdom precedes his fear of sin, his wisdom does not endure"
+   ],
+   "q": "What did Rabbi Chanina ben Dosa say about one whose fear of sin precedes his wisdom, and one whose wisdom precedes his fear of sin?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 3,
+   "distractors": "The Mishnah's second pair, with the same reversal and flattening variants as the first pair.",
+   "mishnah": "3:9",
+   "n": 2,
+   "options": [
+    "One whose deeds exceed his wisdom - his wisdom does not endure. One whose wisdom exceeds his deeds - his wisdom endures",
+    "One whose deeds exceed his wisdom - his wisdom endures. One whose wisdom exceeds his deeds - his wisdom also endures",
+    "One whose deeds exceed his wisdom - his wisdom does not endure. One whose wisdom exceeds his deeds - his wisdom does not endure",
+    "One whose deeds exceed his wisdom - his wisdom endures. One whose wisdom exceeds his deeds - his wisdom does not endure"
+   ],
+   "q": "What else did Rabbi Chanina ben Dosa used to say, about deeds and wisdom?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 0,
+   "distractors": "Bartenura's heard explanation - precedence in thought and intention - against chronological, practical, and verbal readings of 'precedes.'",
+   "mishnah": "3:9",
+   "n": 3,
+   "options": [
+    "He puts his fear of sin before his wisdom in his thought: he thinks in his heart, 'I will learn so that I will be one who fears sin.' And this is in the way of the saying, 'the beginning of thought is the end of the action'",
+    "He studies the laws of fear of sin (mussar) before he begins to study the rest of the Torah, in order of learning",
+    "He must first become one who fears sin in deed, and only afterwards begin to acquire wisdom",
+    "He mentions his fear of sin before his wisdom whenever he speaks of them"
+   ],
+   "q": "What does it mean that one's fear of sin 'precedes' his wisdom, according to what Bartenura heard?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 2,
+   "distractors": "Mechanism variants: Bartenura's is internal - the man himself comes to hate and abandon the wisdom that restrains him.",
+   "mishnah": "3:9",
+   "n": 4,
+   "options": [
+    "Because wisdom acquired before fear of sin is quickly forgotten, like learning that was never reviewed",
+    "Because Heaven removes wisdom from one who does not fear sin, as a punishment",
+    "Because his wisdom prevents him from following the desires of his heart, he comes to hate it, be disgusted with it, and abandon it",
+    "Because he uses his wisdom to argue against the mitzvos, and loses it in the argument"
+   ],
+   "q": "Why does wisdom not endure for one whose wisdom precedes his fear of sin, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 3,
+   "distractors": "Pair-assignment variants: the exact swap of Bartenura's distinction, and the two merged readings.",
+   "mishnah": "3:9",
+   "n": 5,
+   "options": [
+    "The first pair speaks of one who is eager in the positive commandments (aseh). The second pair speaks of one who is careful with the negative commandments (lo saaseh)",
+    "Both pairs speak of one who is careful with the negative commandments (lo saaseh), from two different sides",
+    "Both pairs speak of one who is eager in the positive commandments (aseh), from two different sides",
+    "The first pair speaks of one who is careful with the negative commandments (lo saaseh). The second pair, 'whose deeds exceed his wisdom,' speaks of one who is eager in the positive commandments (aseh)"
+   ],
+   "q": "How does Bartenura distinguish the two pairs in this Mishnah - fear of sin and wisdom, and deeds and wisdom?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 1,
+   "distractors": "The Mishnah's own two clauses, against a conditioned version, an inverted version, and a no-consequence version.",
+   "mishnah": "3:10",
+   "n": 1,
+   "options": [
+    "One from whom the spirit of people is pleased - the spirit of the Omnipresent is pleased with him only if he is also learned in Torah",
+    "One from whom the spirit of people is pleased - the spirit of the Omnipresent is pleased with him. And one from whom the spirit of people is not pleased - the spirit of the Omnipresent is not pleased with him",
+    "One from whom the spirit of people is not pleased - the spirit of the Omnipresent is pleased with him, for people resent the righteous",
+    "One from whom the spirit of people is pleased - nothing follows from it about the spirit of the Omnipresent"
+   ],
+   "q": "What did Rabbi Chanina ben Dosa used to say about one with whom people are pleased?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 2,
+   "distractors": "Direction/scope variants of Bartenura's formulation: below-to-above, in life, and as a sign ('it is known').",
+   "mishnah": "3:10",
+   "n": 2,
+   "options": [
+    "Anyone who is beloved above - it is known that he is beloved below, but not the other way around",
+    "Anyone who is praised by people in his lifetime is praised in Heaven in the very same words",
+    "Anyone who is beloved below - it is known that he is beloved above",
+    "Anyone who is beloved below - he will be beloved above only after his death"
+   ],
+   "q": "How does Bartenura phrase the sign that Hashem is pleased with a person?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 0,
+   "distractors": "List variants: the fourth item is swapped for 3:13's pair, and the two time-of-day items are given minimal-pair shifts.",
+   "mishnah": "3:10",
+   "n": 3,
+   "options": [
+    "Morning sleep, midday wine, children's talk, and sitting in the assembly houses of amei haaretz (the unlearned)",
+    "Morning sleep, midday wine, children's talk, and laughter and light-headedness (sechok vekalus rosh)",
+    "Evening sleep, midday wine, children's talk, and sitting in the assembly houses of amei haaretz (the unlearned)",
+    "Morning sleep, morning wine, children's talk, and sitting in the assembly houses of amei haaretz (the unlearned)"
+   ],
+   "q": "Which four things did Rabbi Dosa ben Harkinas say remove a person from the world?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 0,
+   "distractors": "Missed-time variants: Bartenura names the passing of Shema's time specifically.",
+   "mishnah": "3:10",
+   "n": 4,
+   "options": [
+    "He goes on sleeping until the time for reciting Shema passes",
+    "He goes on sleeping until the time of the morning offerings in the Beis HaMikdash passes",
+    "He goes on sleeping until midday, and loses the whole first half of the day",
+    "He goes on sleeping until the time of Minchah arrives"
+   ],
+   "q": "Why does morning sleep remove a person from the world, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 2,
+   "distractors": "Two-part pairing variants: each wrong option keeps at most one of Bartenura's two explanations with its own item.",
+   "mishnah": "3:10",
+   "n": 5,
+   "options": [
+    "Midday wine keeps their fathers from engaging in Torah. Children's talk draws a person's heart and brings him to drunkenness",
+    "Midday wine draws a person's heart and brings him to drunkenness. Children's talk makes a man childish and light-headed in his own speech",
+    "Midday wine draws a person's heart - 'to draw my flesh with wine' (Koheles 2) - and brings him to drunkenness. Children's talk keeps their fathers from engaging in Torah",
+    "Midday wine ruins a person's afternoon meal. Children's talk keeps their fathers from their work and livelihood"
+   ],
+   "q": "How does Bartenura explain midday wine and children's talk?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 1,
+   "distractors": "Activity variants: Bartenura specifies idle talk as the harm of these gatherings.",
+   "mishnah": "3:10",
+   "n": 6,
+   "options": [
+    "They gather together to eat and drink without berachos",
+    "They gather together and speak idle things",
+    "They gather together and mock the Torah scholars",
+    "They gather together to play games and gamble"
+   ],
+   "q": "What happens in the assembly houses of amei haaretz, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 3,
+   "distractors": "Set-form list variants: each wrong set swaps one of the five for another 'liable for his life' offender from this perek (3:8, 3:7, 3:4).",
+   "mishnah": "3:11",
+   "n": 1,
+   "options": [
+    "One who profanes the sacred things (kodashim); one who despises the festivals (moados); one who makes his fellow's face whiten (shames him) in public; one who annuls the covenant of Avraham our father; and one who forgets one thing from his learning",
+    "One who profanes the sacred things (kodashim); one who despises the festivals (moados); one who interrupts his learning to remark on a tree or a field; one who annuls the covenant of Avraham our father; and one who reveals faces in the Torah not in accordance with halacha",
+    "One who stays awake at night, walks on the road alone, and turns his heart to idle matters; one who despises the festivals (moados); one who makes his fellow's face whiten (shames him) in public; one who annuls the covenant of Avraham our father; and one who reveals faces in the Torah not in accordance with halacha",
+    "One who profanes the sacred things (kodashim); one who despises the festivals (moados); one who makes his fellow's face whiten (shames him) in public; one who annuls the covenant of Avraham our father; and one who reveals faces in the Torah not in accordance with halacha (megaleh panim baTorah shelo kahalacha)"
+   ],
+   "q": "Which five people did Rabbi Elazar of Modiin say have no share in the World to Come, even if they have Torah and good deeds?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 2,
+   "distractors": "Scope variants of Bartenura's two halves - the three disqualifications, and altar kodashim together with bedek habayis.",
+   "mishnah": "3:11",
+   "n": 2,
+   "options": [
+    "One who brings the offerings of the altar to pigul only - not to nosar or tumah; or one who misappropriates kodashim of the altar",
+    "One who misappropriates and benefits from kodashim of the altar, but not from kodashim of the Temple treasury (bedek habayis)",
+    "One who brings the offerings of the altar to pigul, nosar or tumah; or one who misappropriates and benefits from kodashim, whether of the altar or of the Temple treasury (bedek habayis)",
+    "One who eats kodashim outside the walls of Jerusalem, and no one else"
+   ],
+   "q": "Who is 'one who profanes the kodashim' (hamechalel es hakodashim), according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 0,
+   "distractors": "Day/conduct variants: Bartenura limits the phrase to Chol HaMoed and to weekday-like conduct on it.",
+   "mishnah": "3:11",
+   "n": 3,
+   "options": [
+    "The days of Chol HaMoed: one who does work on them, or treats them like a weekday in eating and drinking",
+    "The festivals themselves (Yom Tov): one who does work on them, even work permitted for food preparation",
+    "The days of Chol HaMoed: one who fasts on them instead of rejoicing",
+    "The festivals themselves: one who does not rejoice on them with meat and wine"
+   ],
+   "q": "What does 'despising the festivals' (hamevazeh es hamoados) mean, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 3,
+   "distractors": "Sequence variants of Bartenura's two-stage explanation - outward/red first, then inward/white.",
+   "mishnah": "3:11",
+   "n": 4,
+   "options": [
+    "The face of one who is shamed first whitens and afterwards turns red: at first the spirit flees inward from the shock, and afterwards the blood rushes outward in anger - 'the white goes and the red comes'",
+    "The face of one who is shamed whitens at once, because the blood leaves the face immediately; it never reddens first",
+    "The face of one who is shamed turns red and stays red; 'whitening' is only a figure of speech for the shame itself",
+    "The face of one who is shamed first turns red and afterwards whitens: at first the spirit moves outward, like one filled with anger, and his face reddens; and when he finds no answer by which to remove the shame, he worries inwardly, the spirit enters inward because of the pain, and his face turns pale and whitens - 'the red goes and the white comes' (azil sumka ve'asi chivra)"
+   ],
+   "q": "Why is shaming a person in public called 'whitening his face' (hamalbin pnei chaveiro), according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 1,
+   "distractors": "Subject variants: Bartenura's two cases are both about the man's own milah - never done, or concealed by drawing the foreskin forward.",
+   "mishnah": "3:11",
+   "n": 5,
+   "options": [
+    "One who did not circumcise his son, though he himself is circumcised",
+    "One who did not circumcise himself, or who did circumcise but draws his foreskin forward to cover the milah, so that it should not be seen that he is circumcised",
+    "One who did circumcise, but regrets the milah in his heart afterwards",
+    "One who did not circumcise himself, or who persuades others not to circumcise their sons"
+   ],
+   "q": "Who is 'one who annuls the covenant' (hamefer bris), according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 1,
+   "distractors": "Bartenura's two explanations kept distinct by the stem ('first explanation'): his second explanation is a distractor here and the correct answer to the next question.",
+   "mishnah": "3:11",
+   "n": 6,
+   "options": [
+    "He makes his face brazen to transgress the words of the Torah in public, with a high hand, and he has no shamefacedness",
+    "One who presents faces and interpretations in the Torah that are not in accordance with halacha - for example, one who translates 'and from your seed you shall not give to pass to Molech' as 'and from your seed you shall not give to impregnate a non-Jewish woman,' which is not the plain meaning of the verse. Included in this are derashos of defect (derashos shel dofi)",
+    "One who reveals the hidden interpretations of the Torah to people who are not learned",
+    "One who interprets the Torah by its plain meaning alone and rejects all derash of the Sages"
+   ],
+   "q": "Who is 'one who reveals faces in the Torah not in accordance with halacha' (megaleh panim baTorah shelo kahalacha) - Bartenura's first explanation?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 3,
+   "distractors": "Mirror of the previous question: Bartenura's first explanation is the distractor; the brazen-face reading is his second.",
+   "mishnah": "3:11",
+   "n": 7,
+   "options": [
+    "One who presents faces and interpretations in the Torah that are not in accordance with halacha, such as translating the Molech verse as forbidding impregnating a non-Jewish woman",
+    "One who reveals the hidden faces of the Torah to the public in his lectures",
+    "One who shows a stern face (panim) to his students when he teaches Torah",
+    "He makes his face brazen to transgress the words of the Torah in public, with a high hand, and he has no shamefacedness"
+   ],
+   "q": "What is Bartenura's second explanation of 'one who reveals faces' (megaleh panim)?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 0,
+   "distractors": "Teshuvah-scope variants: Bartenura's limit is unrepented sin; afflictions without teshuvah do not help, and teshuvah is never blocked.",
+   "mishnah": "3:11",
+   "n": 8,
+   "options": [
+    "No. It is where he did not repent of any of these sins - even though afflictions came upon him and he died in afflictions, he has no share. But if he repented before his death, there is nothing that stands in the way of teshuvah",
+    "Yes. For these five, even repentance before death does not restore a share in the World to Come",
+    "Repentance restores a share for four of them, but not for one who shames his fellow in public",
+    "Afflictions alone, even without repentance, restore his share if he dies in them"
+   ],
+   "q": "Does 'he has no share in the World to Come' apply even if such a person repented, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 2,
+   "distractors": "Item swaps within the Mishnah's own three clauses - the two addressees exchanged, joy replaced by honor, ease replaced by firmness.",
+   "mishnah": "3:12",
+   "n": 1,
+   "options": [
+    "Be light (nimble) before a youth (kal letishchores); be easy toward a head (noach lerosh); and receive every person with joy",
+    "Be light (nimble) before a head (kal lerosh); be easy toward a youth (noach letishchores); and receive every person with honor (kavod)",
+    "Be light (nimble) before a head (kal lerosh); be easy toward a youth (noach letishchores); and receive every person with joy",
+    "Be light (nimble) before a head (kal lerosh); be firm and exacting toward a youth; and receive every person with joy"
+   ],
+   "q": "What three things did Rabbi Yishmael say?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 3,
+   "distractors": "Bartenura's two explanations kept distinct by the stem ('first explanation'): his second explanation (one's own youth) is a distractor here.",
+   "mishnah": "3:12",
+   "n": 2,
+   "options": [
+    "'Rosh' is your beginning: when you are a young man, be light (quick) to do the will of your Creator",
+    "Before the head of your household, be light (nimble) to open the door and prepare his seat",
+    "Before a great man, stand in silence and do not presume to serve him unless he calls you",
+    "Before a great man, an elder who sits at the head in the yeshiva, be light (nimble) to do his work and to serve before him"
+   ],
+   "q": "What does 'be light before a head' (hevei kal lerosh) mean, in Bartenura's first explanation?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 1,
+   "distractors": "Bartenura's two explanations kept distinct, plus a degree reversal: before a youth one is at ease, not more nimble than before an elder.",
+   "mishnah": "3:12",
+   "n": 3,
+   "options": [
+    "Toward a young man whose hair is black, be even lighter and quicker to serve him than before an elder",
+    "Toward a young man whose hair is black, you do not need to make yourself so light; rather, stand before him at ease and settled",
+    "In your old age, when your face has blackened because of old age, be easy (pleasant) toward your Creator",
+    "Toward a young man, be light and playful with him, matching his youth"
+   ],
+   "q": "What does 'be easy toward a youth' (venoach letishchores) mean, in Bartenura's first explanation?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 2,
+   "distractors": "Scope/etymology variants: each wrong option narrows the 'every person' or replaces the makbil/kevel derivation.",
+   "mishnah": "3:12",
+   "n": 4,
+   "options": [
+    "Against a head only, not a youth, stand with joy. 'Mekabel' means accepting his words without argument",
+    "Against every person - whether a head or a youth - stand with joy. 'Mekabel' means receiving gifts from him gladly",
+    "Against every person - whether a head or a youth - stand with joy. 'Mekabel' is like 'makbil' (facing); 'opposite' is translated in Aramaic as 'kevel'",
+    "Against a youth only, stand with joy; a head is received with awe. 'Mekabel' is like 'makbil' (facing)"
+   ],
+   "q": "Against whom does 'receive every person with joy' apply, and what does 'receive' (mekabel) mean here, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 0,
+   "distractors": "Bartenura's two explanations swapped between the questions, plus a direction reversal within the second explanation and a calendar reading of 'rosh.'",
+   "mishnah": "3:12",
+   "n": 5,
+   "options": [
+    "'Rosh' is your beginning: when you are a young man, be light (quick) to do the will of your Creator; and in your old age, when your face has blackened because of old age, be easy (pleasant) toward Him",
+    "Before a great man who sits at the head in the yeshiva, be light to serve him; and toward a young man whose hair is black, stand at ease and settled",
+    "'Rosh' is your beginning: when you are a young man, be easy toward your Creator; and in your old age, be light (quick) to do His will, making up for your youth",
+    "'Rosh' is the head of the year (Rosh Hashanah): be light to do the will of your Creator then; and 'tishchores' is the blackness of the fast, toward which one should be at ease"
+   ],
+   "q": "What is Bartenura's second explanation of 'kal lerosh' and 'noach letishchores'?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 0,
+   "distractors": "Outcome-formula swaps from neighboring mishnayos: 'remove a person from the world' is 3:10's formula and 'liable for his life' is 3:4/3:7's.",
+   "mishnah": "3:13",
+   "n": 1,
+   "options": [
+    "They accustom a person to ervah (immorality)",
+    "They remove a person from the world",
+    "They accustom a person to idleness and idle talk (batala)",
+    "They make a person liable for his life (mischayev benafsho)"
+   ],
+   "q": "What did Rabbi Akiva say about laughter and light-headedness (sechok vekalus rosh)?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 2,
+   "distractors": "Set-form pairing rotations of the Mishnah's own four fences and four protected things.",
+   "mishnah": "3:13",
+   "n": 2,
+   "options": [
+    "Tradition (masores) is a fence for wealth; tithes (maasros) are a fence for the Torah; vows (nedarim) are a fence for wisdom; and a fence for abstinence (perishus) is silence (shtika)",
+    "Tradition (masores) is a fence for the Torah; tithes (maasros) are a fence for abstinence (perishus); vows (nedarim) are a fence for wealth; and a fence for wisdom is silence (shtika)",
+    "Tradition (masores) is a fence for the Torah; tithes (maasros) are a fence for wealth; vows (nedarim) are a fence for abstinence (perishus); and a fence for wisdom is silence (shtika)",
+    "Tradition (masores) is a fence for the Torah; tithes (maasros) are a fence for wealth; vows (nedarim) are a fence for wisdom; and a fence for abstinence (perishus) is silence (shtika)"
+   ],
+   "q": "Which set correctly matches Rabbi Akiva's four 'fences' (seyag) with what they fence?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 1,
+   "distractors": "Spelling-count and wall-count variants of Bartenura's own example (the source's defective third spelling is quoted as-is in the locked set; worksheet flag 4).",
+   "mishnah": "3:13",
+   "n": 3,
+   "options": [
+    "The tradition that the Sages handed down about the defective and full spellings (chaseros viyeteros) in the Torah. For example, 'basukkos' is written twice fully and once defectively, and from this we learn to make a sukkah fit with three walls",
+    "The tradition that the Sages handed down about the defective and full spellings (chaseros viyeteros) in the Torah - they are a fence and a strengthening for the Written Torah. For example, 'basukkos' is written twice defectively and once fully, and from this we learn to make a sukkah fit with three walls",
+    "The tradition that the Sages handed down about the defective and full spellings (chaseros viyeteros) in the Torah. For example, 'basukkos' is written three times fully, and from this we learn to make a sukkah fit with four walls",
+    "The tradition of the crowns (tagin) written on the letters of the Torah. For example, from the crowns on the letters of 'basukkos' we learn to make a sukkah fit with three walls"
+   ],
+   "q": "What is the 'tradition' (masores) that is a fence for the Torah, and what example does Bartenura give?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 3,
+   "distractors": "Mechanism variants: Bartenura's is the verse's own wordplay (te'aser/tis'asher); the others substitute blessing, definition, or protection.",
+   "mishnah": "3:13",
+   "n": 4,
+   "options": [
+    "Because the poor whom a man supports with his tithes bless him, and their blessing guards his wealth",
+    "Because tithes may be given only from wealth, so giving them proves and preserves a man's wealth",
+    "As it is written, 'aser te'aser' - tithe (te'aser), so that your barns will not be stricken by blight",
+    "As it is written, 'aser te'aser' - tithe (te'aser), so that you will become wealthy (tis'asher) (Ta'anis 9a)"
+   ],
+   "q": "Why are tithes a fence for wealth, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 2,
+   "distractors": "Timing/mechanism variants: Bartenura's vow is taken at the start of perishus, as a guard before any transgression.",
+   "mishnah": "3:13",
+   "n": 5,
+   "options": [
+    "When a person has already transgressed, he takes a vow as an atonement, and the shame of it keeps him abstinent afterwards",
+    "A vow is itself an act of abstinence from speech, and that abstinence spreads to all his conduct",
+    "When a person begins abstinence and fears that he may transgress, he takes upon himself in the language of a vow not to do such-and-such, and through this he conquers his yetzer (inclination)",
+    "He vows to give away the thing he desires, and having nothing left, he remains abstinent"
+   ],
+   "q": "How are vows a fence for abstinence (perishus), according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 0,
+   "distractors": "Category variants built from Bartenura's own excluded categories: the two things he says it does NOT mean are offered as the distractors.",
+   "mishnah": "3:13",
+   "n": 6,
+   "options": [
+    "Only to silence from optional speech (divrei reshus) between a person and his fellow, in which a person should minimize his speech as much as possible - not to silence from words of Torah, and not to silence from talebearing, lashon hara and cursing, for those are Torah prohibitions",
+    "Chiefly to silence from talebearing, lashon hara and cursing, which destroy wisdom",
+    "To silence from words of Torah outside the fixed times of learning, so that one's speech in Torah stays measured",
+    "To silence from all speech whatsoever between a person and his fellow, even words of Torah"
+   ],
+   "q": "To what does the 'silence' that is a fence for wisdom refer, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 3,
+   "distractors": "Subject/verse swaps within the Mishnah: the Devarim verse belongs to Yisrael's being called children, in the next clause.",
+   "mishnah": "3:14",
+   "n": 1,
+   "options": [
+    "Beloved is man, for he was created in the image. An extra love (chibah yeseirah) is made known to him that he was created in the image, as it is said (Devarim 14): 'You are children to Hashem your God'",
+    "Beloved is man, for he was given dominion over the creatures. An extra love is made known to him that he was given dominion, as it is said (Bereishis 9): 'For in the image of God He made man'",
+    "Beloved is man, for he was called a child of the Omnipresent. An extra love is made known to him that he was called a child, as it is said (Bereishis 9): 'For in the image of God He made man'",
+    "Beloved is man, for he was created in the image. An extra love (chibah yeseirah) is made known to him that he was created in the image, as it is said (Bereishis 9): 'For in the image of God He made man'"
+   ],
+   "q": "What did Rabbi Akiva used to say about man being created in the image (tzelem)?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 1,
+   "distractors": "Set-form pairing swaps within the Mishnah: the two verses are exchanged, the image (said of man) replaces children, and the Land replaces the kli chemdah.",
+   "mishnah": "3:14",
+   "n": 2,
+   "options": [
+    "Beloved are Yisrael, for they were called children of the Omnipresent - 'For I have given you a good teaching (lekach tov); do not forsake My Torah' (Mishlei 4); and beloved are Yisrael, for a precious vessel (kli chemdah) was given to them - 'You are children to Hashem your God' (Devarim 14)",
+    "Beloved are Yisrael, for they were called children of the Omnipresent - 'You are children to Hashem your God' (Devarim 14); and beloved are Yisrael, for a precious vessel (kli chemdah), with which the world was created, was given to them - 'For I have given you a good teaching (lekach tov); do not forsake My Torah' (Mishlei 4)",
+    "Beloved are Yisrael, for they were created in the image - 'For in the image of God He made man' (Bereishis 9); and beloved are Yisrael, for a precious vessel (kli chemdah) was given to them - 'For I have given you a good teaching (lekach tov); do not forsake My Torah' (Mishlei 4)",
+    "Beloved are Yisrael, for they were called children of the Omnipresent - 'You are children to Hashem your God' (Devarim 14); and beloved are Yisrael, for the Land of Israel was given to them - 'For I have given you a good teaching (lekach tov); do not forsake My Torah' (Mishlei 4)"
+   ],
+   "q": "Which set correctly matches the two beloved things Rabbi Akiva said about Yisrael with their verses?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 1,
+   "distractors": "Mechanism variants of the Rambam's explanation (quoted by Bartenura): the informing itself is the extra love; the distractors deny, reverse, or redirect it.",
+   "mishnah": "3:14",
+   "n": 3,
+   "options": [
+    "The extra love is in the benefit itself - that man was created in the image at all; being informed of it adds nothing",
+    "One who benefits his friend and informs him of the good he did for him shows a greater love than if he had benefited him but did not consider it important in his eyes to inform him of the good - so the Holy One, blessed be He, showed man an extra love in that He informed him and said to him, 'See, I created you in the image'",
+    "One who benefits his friend and informs him shows less love, since he seeks gratitude; the extra love is that Hashem's love for man is hidden",
+    "The extra love is that He informed the angels of man's creation in the image, though He did not inform man himself"
+   ],
+   "q": "How does the Rambam explain the 'extra love' (chibah yeseirah) shown by telling a person of the good done for him?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 3,
+   "distractors": "Revealed/hidden variants: the Sinai option imports the kli chemdah layer of this Mishnah into the explanation of man's extra love.",
+   "mishnah": "3:14",
+   "n": 4,
+   "options": [
+    "A love greater than the love He showed to the angels when He created them",
+    "A love that is known only to the man himself, hidden in his heart from all others",
+    "A love shown by giving Yisrael the Torah publicly at Sinai, before all the nations",
+    "A love that is revealed and publicized: the Omnipresent, blessed be He, did not have only a hidden love for man, but also a love that is revealed and known to all"
+   ],
+   "q": "What is Bartenura's other explanation of 'an extra love is made known to him' (chibah yeseirah nodaas lo)?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 0,
+   "distractors": "Sake-of variants on Bartenura's derashah: the 'good' of creation aims at the Torah called lekach - not at man, the taking, or the Land.",
+   "mishnah": "3:14",
+   "n": 5,
+   "options": [
+    "Everything in the act of creation about which it is said 'and God saw that it was good (ki tov)' was created only for the sake of the Torah, which is called 'lekach,' as it is said (Devarim 32): 'My teaching (likchi) shall drop like the rain'",
+    "Everything in creation about which it is said 'and God saw that it was good (ki tov)' was created for the sake of man, who is called 'lekach tov'",
+    "The Torah is called 'lekach' because it was taken (lukach) down from Heaven by Moshe, and the world was created by it as a tool",
+    "Everything in creation about which it is said 'ki tov' was created for the sake of the Land of Israel, which is called 'a good teaching (lekach tov)'"
+   ],
+   "q": "How does Bartenura connect 'a good teaching' (lekach tov) with the creation of the world?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 2,
+   "distractors": "Clause variants of the Mishnah's own four clauses - each wrong option negates or replaces exactly one clause.",
+   "mishnah": "3:15",
+   "n": 1,
+   "options": [
+    "Everything is foreseen, and free choice is not given; and the world is judged with goodness; and everything is according to the majority of the deed (rov hamaaseh)",
+    "Everything is foreseen, and free choice is given; and the world is judged with strict justice; and everything is according to the majority of the deed (rov hamaaseh)",
+    "Everything is foreseen, and free choice is given; and the world is judged with goodness; and everything is according to the majority of the deed (rov hamaaseh)",
+    "Nothing is foreseen, and free choice is given; and the world is judged with goodness; and everything is according to a person's final deed"
+   ],
+   "q": "What did Rabbi Akiva say about how everything is foreseen and judged?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 3,
+   "distractors": "Scope variants: Bartenura's point is deeds - even hidden ones - are seen; not decree, not public-only, not mere thoughts.",
+   "mishnah": "3:15",
+   "n": 2,
+   "options": [
+    "Everything that will happen in the future is decreed before Him in advance",
+    "Everything that a person does in public is revealed before Him, but not what he does in the innermost rooms",
+    "Everything that a person thinks, even if he never does it, is revealed before Him",
+    "Everything that a person does, even in the innermost rooms, is revealed before Him"
+   ],
+   "q": "What does 'everything is foreseen' (hakol tzafui) mean, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 1,
+   "distractors": "Meaning variants on 'reshus': moral choice in the person's own hand, against angelic permission, life-circumstance choice, or a Torah-only scope.",
+   "mishnah": "3:15",
+   "n": 3,
+   "options": [
+    "Permission (reshus) is given to the destroying angel to harm those who sin",
+    "It is in a person's hand to do good or evil, as it is written (Devarim 30): 'See, I have placed before you today life...' and so on",
+    "It is in a person's hand to choose his livelihood and the length of his life",
+    "Free choice is given in matters of Torah, but in worldly matters a person's path is fixed"
+   ],
+   "q": "What does 'free choice is given' (vehareshus nesunah) mean, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 2,
+   "distractors": "Mercy-proportion variants: Bartenura ties the measure of mercy to the amount of good deeds, not to equality, justice, or the world's majority.",
+   "mishnah": "3:15",
+   "n": 4,
+   "options": [
+    "With the attribute of mercy, and it is equal for every person, whether he increases good deeds or decreases them",
+    "With the attribute of justice, which is called 'goodness' because it clears the world of evil",
+    "With the attribute of mercy. And even so, not all are equal in this measure, because everything is according to the majority of the deed: one who increases good deeds is given abundant mercy, and one who decreases good deeds is given less mercy",
+    "With the attribute of mercy, because most people in the world have a majority of good deeds"
+   ],
+   "q": "How is the world 'judged with goodness,' and why is it not equal for everyone, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 0,
+   "distractors": "Majority-of-what variants, kept distinct from his first explanation (mercy proportioned to deeds) and his third (repetition), by the stem.",
+   "mishnah": "3:15",
+   "n": 5,
+   "options": [
+    "A person is judged according to the majority of his deeds: if the majority are merits, he is righteous (zakai); if the majority are sins, he is liable (chayav)",
+    "A person is judged according to his final deed: if his last act was a merit, he is righteous (zakai); if a sin, he is liable (chayav)",
+    "A person is judged according to the majority of his intentions, even if the deeds themselves were few",
+    "The world is judged according to the majority of its people: if most are righteous, the world is judged with goodness"
+   ],
+   "q": "What is Bartenura's second explanation of 'everything is according to the majority of the deed'?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 0,
+   "distractors": "Repetition variants plus Bartenura's second explanation as a distractor; the stem ('third explanation') and the hundred-coins example keep the layers distinct.",
+   "mishnah": "3:15",
+   "n": 6,
+   "options": [
+    "According to how much a person repeats and persists in doing good, so is his reward multiplied - one who distributes a hundred gold coins to tzedakah in a hundred installments is not like one who gives them all at one time",
+    "One who gives a hundred gold coins to tzedakah all at one time is greater than one who distributes them in a hundred installments, for his deed is complete at once",
+    "A person is judged according to the majority of his deeds: if the majority are merits, he is righteous (zakai); if the majority are sins, he is liable (chayav)",
+    "The reward is according to the total amount given to tzedakah, in whatever way it is given"
+   ],
+   "q": "What is Bartenura's third explanation of 'everything is according to the majority of the deed' (rov hamaaseh)?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 2,
+   "distractors": "Element swaps within the parable itself - credit, the open ledger, the collectors' frequency and knowledge, the true judgment, and the pledge are each altered in one option.",
+   "mishnah": "3:16",
+   "n": 1,
+   "options": [
+    "Everything is given on pledge (eravon), and a net is spread over all the living. The shop is open but the shopkeeper gives no credit; the ledger is open and the hand writes; and whoever wishes to borrow must first repay. The collectors circulate once a year and collect; and the judgment is a true judgment; and everything is prepared for the banquet",
+    "Everything is given on pledge (eravon), and a net is spread over all the living. The shop is open and the shopkeeper gives credit; the ledger is closed and the hand writes; and whoever wishes to borrow may come and borrow. The collectors circulate constantly, every day; and the judgment is a judgment of mercy; and everything is prepared for the banquet",
+    "Everything is given on pledge (eravon), and a net is spread over all the living. The shop is open and the shopkeeper gives credit; the ledger is open and the hand writes; and whoever wishes to borrow may come and borrow. The collectors circulate constantly, every day, and collect from a person with his knowledge or without his knowledge; and they have what to rely on; and the judgment is a true judgment; and everything is prepared for the banquet",
+    "Everything is given freely, with no pledge, and a net is spread over all the living. The shop is open and the shopkeeper gives credit; the ledger is open and the hand writes; and whoever wishes to borrow may come and borrow. The collectors collect only with a person's knowledge; and they have what to rely on; and everything is prepared for the banquet"
+   ],
+   "q": "What parable did Rabbi Akiva use for how Hashem deals with people?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 1,
+   "distractors": "Pledge-identity variants: Bartenura's is the Sukkah saying about a man's own feet, not deeds, soul, or children.",
+   "mishnah": "3:16",
+   "n": 2,
+   "options": [
+    "A person's deeds are his pledge, deposited in the shopkeeper's hand until the day of judgment",
+    "'A person's feet are his guarantors for him' (Sukkah 53a) - to the place where he is summoned, there they take him",
+    "The pledge is the neshamah (soul), which a person deposits with Hashem each night and receives back each morning",
+    "A person's children are his guarantors, and they answer for his debts after him"
+   ],
+   "q": "What does 'everything is given on pledge' (be'eravon) mean, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 3,
+   "distractors": "Parable-element swaps within Bartenura's own glosses on this Mishnah: 'afflictions and bad occurrences' is his explanation of the collectors, not the net.",
+   "mishnah": "3:16",
+   "n": 3,
+   "options": [
+    "Afflictions (yissurin) and bad occurrences",
+    "The yetzer hara (evil inclination) and its agents",
+    "Old age and illness",
+    "Afflictions (yissurin) and death"
+   ],
+   "q": "What is the 'net' spread over all the living, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 2,
+   "distractors": "Mirror of the previous question: 'afflictions and death' is Bartenura's explanation of the net; the collectors are afflictions and bad occurrences.",
+   "mishnah": "3:16",
+   "n": 4,
+   "options": [
+    "Afflictions (yissurin) and death",
+    "The angels who write down a person's deeds in the ledger",
+    "Afflictions (yissurin) and bad occurrences",
+    "Illness and poverty that come upon a person"
+   ],
+   "q": "Who are the 'collectors' (hagabaim) in the parable, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 0,
+   "distractors": "Patience variants: Bartenura's shopkeeper trusts everyone who comes, and Hashem waits until a person's time comes.",
+   "mishnah": "3:16",
+   "n": 5,
+   "options": [
+    "He trusts everyone who comes to take. So too, people sin every day, and the Holy One, blessed be He, waits for them until their time comes",
+    "He trusts only customers he knows. So too, the Holy One, blessed be He, waits only for those who have done good in the past",
+    "He gives credit only because the ledger protects him. So too, the Holy One collects from a person as soon as his ledger is full",
+    "He waits for his debtors only until they repent of their own accord, and not a day longer"
+   ],
+   "q": "What does 'the shopkeeper gives credit' (mekif) teach about Hashem's patience, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 3,
+   "distractors": "Concern variants: Bartenura's concern is the busy shopkeeper who might miss an entry, not small debts, other writers, or speed.",
+   "mishnah": "3:16",
+   "n": 6,
+   "options": [
+    "Lest you say that the shopkeeper writes only the large debts and skips the small ones - therefore it says 'and the hand writes'",
+    "Lest you say that the collectors write the ledger when they return - therefore it says 'and the hand writes'",
+    "Because the shopkeeper's hand writes the debt before the borrower has even left the shop",
+    "Lest you say that although the ledger is open, there are times when the shopkeeper is busy and does not write everything - therefore it says 'and the hand writes'"
+   ],
+   "q": "Why does the Mishnah add 'and the hand writes' after 'the ledger is open', according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 1,
+   "distractors": "Response-pair variants: remembering pairs with accepting the judgment and forgetting with protesting; the first distractor swaps the pairings.",
+   "mishnah": "3:16",
+   "n": 7,
+   "options": [
+    "Sometimes he remembers his debt and protests against the judgment; and sometimes he has forgotten and says, 'You have judged me fairly'",
+    "Sometimes he remembers his debt and says, 'You have judged me fairly'; and sometimes he has forgotten and protests against the judgment of the Omnipresent, blessed be He",
+    "With his knowledge - he is told of the collection before it comes; without his knowledge - it comes upon him with no warning at all",
+    "With his knowledge - he agrees to pay; without his knowledge - the payment is taken from his property by force"
+   ],
+   "q": "What does it mean that the collectors collect 'with his knowledge or without his knowledge', according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 1,
+   "distractors": "Reliance-object variants drawn from the parable's own elements - pledge, oath, and a second set of records.",
+   "mishnah": "3:16",
+   "n": 8,
+   "options": [
+    "On the pledge (eravon) that the borrower deposited when he took from the shop",
+    "On the ledger, and on the shopkeeper, who is trustworthy about his ledger. So too, these afflictions rest on a person's deeds, which are remembered before the Omnipresent, blessed be He, even though they are forgotten by the person",
+    "On the borrower's oath, sworn when he borrowed, that he would repay",
+    "On the collectors' own records, which they keep apart from the shopkeeper's ledger"
+   ],
+   "q": "On what do the collectors 'have what to rely', according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 3,
+   "distractors": "Order/scope variants: Bartenura includes the wicked - but only after collection - and places the banquet in the World to Come.",
+   "mishnah": "3:16",
+   "n": 9,
+   "options": [
+    "Only the righteous have a share in the World to Come, and the banquet is prepared for them alone",
+    "Both the righteous and the wicked have a share in the World to Come, and they are seated at the banquet before their debts are collected",
+    "The banquet is the reward prepared for the righteous in this world, after their suffering",
+    "Both the righteous and the wicked have a share in the World to Come, after their debt has been collected from them"
+   ],
+   "q": "What does 'everything is prepared for the banquet' (laseudah) mean, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 0,
+   "distractors": "Set-form pairing swaps among the Mishnah's own eight terms - the inner pairs are exchanged, and Torah/derech eretz are re-paired.",
+   "mishnah": "3:17",
+   "n": 1,
+   "options": [
+    "Torah and derech eretz; wisdom (chochmah) and fear (yirah); understanding (binah) and knowledge (daas); and flour (kemach - sustenance) and Torah: if there is no one of them, there is no other, in both directions",
+    "Torah and derech eretz; wisdom (chochmah) and knowledge (daas); understanding (binah) and fear (yirah); and flour (kemach) and Torah: if there is no one of them, there is no other, in both directions",
+    "Torah and derech eretz; wisdom (chochmah) and fear (yirah); understanding (binah) and knowledge (daas); and flour (kemach) and derech eretz: if there is no one of them, there is no other, in both directions",
+    "Torah and wisdom (chochmah); derech eretz and fear (yirah); understanding (binah) and knowledge (daas); and flour (kemach) and Torah: if there is no one of them, there is no other, in both directions"
+   ],
+   "q": "Which four pairs did Rabbi Elazar ben Azarya say depend on each other in both directions?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 2,
+   "distractors": "Branch/root combinations of the Mishnah's two trees: the second option is the opposite case (deeds exceeding wisdom) in full.",
+   "mishnah": "3:17",
+   "n": 2,
+   "options": [
+    "To a tree whose branches are few and whose roots are many: even if all the winds in the world come and blow at it, they cannot move it from its place",
+    "To a tree whose branches are many and whose roots are many: the wind comes and uproots it and overturns it on its face",
+    "To a tree whose branches are many and whose roots are few: the wind comes and uproots it and overturns it on its face",
+    "To a tree whose branches are few and whose roots are few: the wind comes and uproots it and overturns it on its face"
+   ],
+   "q": "To what is one whose wisdom exceeds his deeds compared, and what happens to him?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 3,
+   "distractors": "Mirror of the previous question: branch/root combinations of the Mishnah's two trees.",
+   "mishnah": "3:17",
+   "n": 3,
+   "options": [
+    "To a tree whose branches are many and whose roots are few: the wind comes and uproots it and overturns it on its face",
+    "To a tree whose branches are few and whose roots are few: even if all the winds in the world blow at it, they cannot move it",
+    "To a tree whose branches are many and whose roots are many: even if all the winds in the world blow at it, they cannot move it",
+    "To a tree whose branches are few and whose roots are many: even if all the winds in the world come and blow at it, they cannot move it from its place"
+   ],
+   "q": "To what is one whose deeds exceed his wisdom compared?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 1,
+   "distractors": "Direction variants of Bartenura's two halves - improper dealings on the Torah side, forgotten Torah on the derech eretz side.",
+   "mishnah": "3:17",
+   "n": 4,
+   "options": [
+    "Without Torah, in the end his Torah is forgotten from him. And without derech eretz, a person's dealings with people are not proper",
+    "Without Torah, a person's dealings (his give-and-take) with people are not proper. And the reverse: without derech eretz, in the end his Torah is forgotten from him",
+    "Without Torah, a person cannot earn a livelihood. And without derech eretz, a person has no time to engage in Torah",
+    "Without derech eretz, a person's dealings with people are not proper. And without Torah, he has no manners at all"
+   ],
+   "q": "What does 'if there is no Torah, there is no derech eretz' mean, and what does the reverse mean, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 2,
+   "distractors": "Definition swaps: Bartenura assigns reason-finding to daas and inference to binah, and puts binah first in order.",
+   "mishnah": "3:17",
+   "n": 5,
+   "options": [
+    "Binah is finding the reason for a thing; daas is understanding one thing from another, but without seeing its reason. And daas comes first; therefore, 'if there is no daas, there is no binah'",
+    "Daas is finding the reason for a thing; binah is seeing the reason of a thing directly, more clearly than daas",
+    "Daas is finding the reason for a thing; binah is understanding one thing from another, but without seeing its reason. And if there is no daas to give a reason for a thing, there is no binah - nevertheless, binah comes first; therefore, 'if there is no binah, there is no daas'",
+    "Daas and binah are the same faculty under two names, and the Mishnah repeats the pair only for emphasis"
+   ],
+   "q": "What is the difference between daas and binah, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 0,
+   "distractors": "Bartenura's two directions, with his harsh wording on the reverse kept unsoftened in the correct option (worksheet flag 5, on this Mishnah); the distractors soften or reroute it.",
+   "mishnah": "3:17",
+   "n": 6,
+   "options": [
+    "One who has nothing to eat - how will he engage in Torah? And the reverse: what use is the flour in his hand, seeing that he has no Torah in him? It would have been better for him that he had no flour and had died of hunger",
+    "One who has nothing to eat is exempt from Torah until he is fed. And the reverse: flour without Torah is a pleasure that a man may enjoy without guilt",
+    "One who has nothing to eat - how will he engage in Torah? And the reverse: without Torah, a man's flour will be taken from him by Heaven",
+    "If there is no flour, the beis midrash cannot be heated and lit, so there is no Torah. And the reverse: without Torah, no one will give him flour"
+   ],
+   "q": "How does Bartenura explain 'if there is no flour, there is no Torah' and its reverse?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 0,
+   "distractors": "Category swaps within the Mishnah - the two pairs are exchanged whole, mixed, or merged.",
+   "mishnah": "3:18",
+   "n": 1,
+   "options": [
+    "Kinin (the laws of bird offerings) and pischei niddah (the openings of niddah) are the body of the halachos; tekufos (astronomical calculations) and gematriyos are the desserts of wisdom",
+    "Tekufos (astronomical calculations) and gematriyos are the body of the halachos; kinin and pischei niddah are the desserts of wisdom",
+    "Kinin and tekufos are the body of the halachos; pischei niddah and gematriyos are the desserts of wisdom",
+    "Kinin and pischei niddah are the desserts of wisdom; tekufos and gematriyos are also the desserts of wisdom"
+   ],
+   "q": "What did Rabbi Eliezer ben Chisma say are the 'body of the halachos' (gufei halachos), and what are the 'desserts of wisdom' (parperaos lachochmah)?",
+   "tag": "Mishnah"
+  },
+  {
+   "correct": 2,
+   "distractors": "Name/above-below variants: the olah-above/chatas-below direction is swapped in one option, and the sending-away-the-mother law replaces the offerings in another.",
+   "mishnah": "3:18",
+   "n": 2,
+   "options": [
+    "Bird offerings are called kinin, from the expression 'a bird's nest' (kan tzipor). And they have severe laws - for example, an olah, whose acts are done below, becoming mixed with a chatas, whose acts are done above",
+    "Kinin are the nests (kan tzipor) that a person must send the mother bird away from, and their laws are severe because they involve compassion to creatures",
+    "Bird offerings are called kinin, from the expression 'a bird's nest' (kan tzipor). And they have severe laws - for example, if obligatory offerings became mixed with voluntary ones, or an olah, whose acts are done above, with a chatas, whose acts are done below",
+    "Bird offerings are called kinin, from the expression 'a bird's nest' (kan tzipor). And their laws are light, since bird offerings are inexpensive and simple"
+   ],
+   "q": "What are kinin, and what makes their laws so severe, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 1,
+   "distractors": "Definition/number variants: Bartenura's lost-cycle case and his ninety-five immersions, against clean-day counting and childbirth.",
+   "mishnah": "3:18",
+   "n": 3,
+   "options": [
+    "The laws of a niddah who has lost her cycle and must keep guarding until she returns to her 'opening'. And sometimes she is required to immerse seven immersions, one for each clean day",
+    "The laws of a niddah who has lost her cycle and must keep guarding until she returns to her 'opening' (the start of her cycle). And sometimes she is required to immerse ninety-five immersions, according to the opinion that immersion at its proper time is a mitzvah",
+    "The laws of the openings of the womb in childbirth, which determine the days of purity and impurity after birth",
+    "The laws of a niddah's first cycle, when her 'openings' are first established"
+   ],
+   "q": "What are pischei niddah, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 3,
+   "distractors": "Phrase-meaning variants: essence of the Oral Torah with reward, against text, action, and frequency readings.",
+   "mishnah": "3:18",
+   "n": 4,
+   "options": [
+    "The body (text) of the Mishnah itself, as opposed to the Tosefta and the beraisos",
+    "The physical actions of the halachos, as opposed to their reasons and intentions",
+    "The halachos that are practiced most often in daily life",
+    "The essence of the Oral Torah, upon which one receives reward"
+   ],
+   "q": "What does 'the body of the halachos' (gufei halachos) mean, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 2,
+   "distractors": "Definition swaps between Bartenura's two glosses, plus narrower substitutions for each.",
+   "mishnah": "3:18",
+   "n": 5,
+   "options": [
+    "Tekufos are the calculation of the letters; gematriyos are the matter of the movement of the constellations (mazalos)",
+    "Tekufos are the seasons of the year for planting and harvest; gematriyos are the counting of the days of the omer",
+    "Tekufos are the matter of the movement of the constellations (mazalos); gematriyos are the calculation of the letters",
+    "Tekufos are the movement of the sun alone through the year; gematriyos are the numerical value of the Name of Hashem"
+   ],
+   "q": "What are tekufos and gematriyos, according to Bartenura?",
+   "tag": "Bartenura"
+  },
+  {
+   "correct": 0,
+   "distractors": "Mashal-point variants: end-of-meal pleasure that honors the owner, against main-course, prerequisite, and old-age readings.",
+   "mishnah": "3:18",
+   "n": 6,
+   "options": [
+    "Just as the desserts that people are accustomed to eat at the end of the meal, for wiping (dessert), by way of pleasure - so too these wisdoms honor their owners in the eyes of people",
+    "Just as the desserts are the main course of the meal - so too these wisdoms are the essence (body) of wisdom itself",
+    "Because they are sweet like dessert, but a person may taste them only after he has finished the whole Torah",
+    "Because desserts are eaten at the end of the meal - so too these wisdoms are learned only at the end of a person's life"
+   ],
+   "q": "Why are tekufos and gematriyos called 'desserts (parperaos) of wisdom', according to Bartenura?",
+   "tag": "Bartenura"
+  }
+ ],
+ "title": "Mishnah Avos - Perek 3 - Multiple Choice"
+}

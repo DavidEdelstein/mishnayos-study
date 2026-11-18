@@ -1,0 +1,219 @@
+{
+ "perek": 7,
+ "mishnayos": {
+  "1": [
+   {
+    "tag": "Mishnah",
+    "q": "Three who ate together (כְּאֶחָד) — what are they obligated in?",
+    "a": "They are obligated to make a זִמּוּן (חַיָּבִין לְזַמֵּן).",
+    "evidence": "שלשה שאכלו כאחד חיבין לזמן"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Which foods still count toward זִמּוּן?",
+    "a": "דְּמַאי, מַעֲשֵׂר רִאשׁוֹן whose תְּרוּמָה was taken, and מַעֲשֵׂר שֵׁנִי or הֶקְדֵּשׁ that were redeemed.",
+    "evidence": "אכל דמאי ומעשר ראשון שנטלה תרומתו ומעשר שני והקדש שנפדו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is דְּמַאי, according to Bartenura?",
+    "a": "Produce of עַמֵּי הָאָרֶץ is called דְּמַאי — as if to say דָּא מַאי (this — what is it?): have they been tithed or not? For they are suspected regarding the maasros, and the Chachamim forbade eating their produce until it is tithed.",
+    "evidence": "פרות עמי הארץ קרוים דמאי כלומר דא מאי מעשרין הן או לא"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is the case of מַעֲשֵׂר שֵׁנִי and הֶקְדֵּשׁ “that were redeemed,” according to Bartenura?",
+    "a": "He paid the principal (קֶרֶן) but did not pay the added fifth (חֹמֶשׁ) that the owners add — the Mishnah teaches that the fifth is not essential to the redemption.",
+    "evidence": "כגון שנתן את הקרן ולא נתן את החמש"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Which people count toward זִמּוּן?",
+    "a": "The waiter (שַּׁמָּשׁ) who ate a כַּזַּיִת, and the כּוּתִי.",
+    "evidence": "והשמש שאכל כזית והכותי מזמנין עליהם"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does Bartenura say about counting a כּוּתִי toward a זִמּוּן nowadays?",
+    "a": "Nowadays a Kuti is not counted. The Kusim at first kept the written Torah and were careful with every mitzvah they had taken hold of, but after they were found worshipping the image of a dove on Har Gerizim, they were treated as complete idol-worshippers in all matters — therefore nowadays we do not make zimmun over a Kuti.",
+    "evidence": "הלכך האידנא אין מזמנין על הכותי"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Which foods do NOT count toward זִמּוּן?",
+    "a": "טֶבֶל, מַעֲשֵׂר רִאשׁוֹן whose תְּרוּמָה was not taken, and מַעֲשֵׂר שֵׁנִי or הֶקְדֵּשׁ that were not redeemed.",
+    "evidence": "אבל אכל טבל ומעשר ראשון שלא נטלה תרומתו ומעשר שני והקדש שלא נפדו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, does one who ate טֶבֶל דְּרַבָּנָן count toward a זִמּוּן?",
+    "a": "No — and certainly not טֶבֶל דְּאוֹרָיְתָא. Even tevel that is only derabbanan, such as grain that grew in an unperforated pot, does not count toward a zimmun.",
+    "evidence": "אלא אפלו טבל דרבנן כגון דגן שצמח בעציץ שאינו נקוב שאינו טבל אלא מדרבנן אין מזמנין עליו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Which people do NOT count toward זִמּוּן?",
+    "a": "A waiter who ate less than a כַּזַּיִת, and a נָכְרִי.",
+    "evidence": "והשמש שאכל פחות מכזית והנכרי אין מזמנין עליהם"
+   }
+  ],
+  "2": [
+   {
+    "tag": "Mishnah",
+    "q": "Do women, slaves and minors count toward a זִמּוּן?",
+    "a": "No — אֵין מְזַמְּנִין עֲלֵיהֶם.",
+    "evidence": "נשים ועבדים וקטנים אין מזמנין עליהם"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Which minors does the Mishnah mean, according to Bartenura?",
+    "a": "Minors who do not know to Whom they are blessing. A minor who does know to Whom he is blessing can be counted — though some of the Rishonim limit this to a boy of thirteen years and a day who has not yet brought two hairs (a “blossoming minor”), and Bartenura notes that the Yerushalmi brings the practical ruling that a minor is not counted at all until he grows up and brings two hairs.",
+    "evidence": "אבל קטן היודע למי מברכין מזמנין עליו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, can women make a זִמּוּן among themselves?",
+    "a": "Yes — women make zimmun for themselves, and slaves make zimmun for themselves; but women and slaves do not combine together, because of pritzus (licentiousness).",
+    "evidence": "ונשים מזמנות לעצמן ועבדים מזמנין לעצמן אבל נשים עם עבדים לא משום פריצותא"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "How much must one eat to be counted for זִמּוּן (Tanna Kamma)?",
+    "a": "A כַּזַּיִת (olive's bulk).",
+    "evidence": "עד כמה מזמנין עד כזית"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבִּי יְהוּדָה say?",
+    "a": "A כַּבֵּיצָה (egg's bulk).",
+    "evidence": "רבי יהודה אומר עד כביצה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, which opinion is followed for the amount one must eat — כַּזַּיִת or כַּבֵּיצָה?",
+    "a": "כַּזַּיִת — and so is the halacha, not like Rabbi Yehuda, who said כַּבֵּיצָה.",
+    "evidence": "וכן הלכה ולא כרבי יהודה דאמר עד כביצה"
+   }
+  ],
+  "3": [
+   {
+    "tag": "Mishnah",
+    "q": "How does the leader begin the זִמּוּן with three, and with three plus himself?",
+    "a": "With three: נְבָרֵךְ (let us bless). With three and himself (four): בָּרְכוּ (bless).",
+    "evidence": "בשלשה אומר נברך בשלשה והוא אומר ברכו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What is added with ten?",
+    "a": "נְבָרֵךְ לֵאלֹהֵינוּ ('let us bless our God'); with ten and himself: בָּרְכוּ.",
+    "evidence": "בעשרה אומר נברך לאלהינו בעשרה והוא אומר ברכו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does he say with one hundred, and with one thousand?",
+    "a": "100: נְבָרֵךְ לַה' אֱלֹהֵינוּ. 1,000: נְבָרֵךְ לַה' אֱלֹהֵינוּ אֱלֹהֵי יִשְׂרָאֵל.",
+    "evidence": "במאה אומר נברך ליי אלהינו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does he say with ten thousand (רִבּוֹא), and how do they answer?",
+    "a": "נְבָרֵךְ לַה' אֱלֹהֵינוּ אֱלֹהֵי יִשְׂרָאֵל אֱלֹהֵי הַצְּבָאוֹת יוֹשֵׁב הַכְּרוּבִים עַל הַמָּזוֹן שֶׁאָכָלְנוּ. They answer in the same form: בָּרוּךְ ה' אֱלֹהֵינוּ... עַל הַמָּזוֹן שֶׁאָכָלְנוּ.",
+    "evidence": "ברבוא אומר נברך ליי אלהינו אלהי ישראל אלהי הצבאות יושב הכרובים על המזון שאכלנו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What do רַבִּי יוֹסֵי הַגְּלִילִי and רַבִּי עֲקִיבָא say?",
+    "a": "רַבִּי יוֹסֵי הַגְּלִילִי: the wording follows the size of the crowd (בְּמַקְהֵלוֹת בָּרְכוּ אֱלֹהִים). רַבִּי עֲקִיבָא: like in shul, few or many, one says בָּרְכוּ אֶת ה'. (רַבִּי יִשְׁמָעֵאל: בָּרְכוּ אֶת ה' הַמְבֹרָךְ.)",
+    "evidence": "רבי יוסי הגלילי אומר לפי רב הקהל הן מברכין"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what is the decided halacha for how the זִמּוּן is said, from three up to ten and from ten upward?",
+    "a": "From three until ten — ten not included — the leader says נְבָרֵךְ שֶׁאָכַלְנוּ מִשֶּׁלּוֹ, and all answer בָּרוּךְ שֶׁאָכַלְנוּ מִשֶּׁלּוֹ וּבְטוּבוֹ חָיִינוּ. From ten upward, the leader says נְבָרֵךְ לֵאלֹהֵינוּ שֶׁאָכַלְנוּ מִשֶּׁלּוֹ, and all answer בָּרוּךְ אֱלֹהֵינוּ שֶׁאָכַלְנוּ מִשֶּׁלּוֹ וּבְטוּבוֹ חָיִינוּ.",
+    "evidence": "ופסק הלכה משלשה ועד עשרה ואין עשרה בכלל המברך אומר נברך שאכלנו משלו וכלן עונים ברוך שאכלנו משלו ובטובו חיינו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, which opinion is followed in shul — Rabbi Akiva's בָּרְכוּ אֶת ה' or Rabbi Yishmael's wording?",
+    "a": "Rabbi Yishmael — בָּרְכוּ אֶת ה' הַמְבֹרָךְ; the halacha is like Rabbi Yishmael.",
+    "evidence": "והלכה כרבי ישמעאל"
+   }
+  ],
+  "4": [
+   {
+    "tag": "Mishnah",
+    "q": "May three who ate together split up to bless separately?",
+    "a": "No — and the same is true of four and of five.",
+    "evidence": "שלשה שאכלו כאחד אינן רשאין לחלק וכן ארבעה וכן חמשה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why may three who ate together not divide, according to Bartenura?",
+    "a": "Because the obligation of zimmun (חוֹבַת זִמּוּן) has already fallen upon them.",
+    "evidence": "מכיון שחלה עליהם חובת זמון"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "From how many may a group split into two זִמּוּנִים?",
+    "a": "Six may split (each group of three) — up to ten.",
+    "evidence": "ששה נחלקין עד עשרה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "May ten split up?",
+    "a": "No — ten may not split until there are twenty.",
+    "evidence": "ועשרה אינן נחלקין עד שיהיו עשרים"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why may ten not divide until there are twenty, according to Bartenura?",
+    "a": "Because they have become obligated in a zimmun that includes mention of the Name (הַזְכָּרַת הַשֵּׁם); only when there are twenty may they divide into two groups, if they wish.",
+    "evidence": "דאתחיבו להו בזמון שיש בו הזכרת השם עד שיהיו עשרים"
+   }
+  ],
+  "5": [
+   {
+    "tag": "Mishnah",
+    "q": "Two groups eating in one house — when do they join for זִמּוּן?",
+    "a": "When some of each group can see each other, they join together.",
+    "evidence": "בזמן שמקצתן רואין אלו את אלו הרי אלו מצטרפים לזמון"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "And if they cannot see each other?",
+    "a": "Each group makes its own זִמּוּן.",
+    "evidence": "ואם לאו אלו מזמנין לעצמן ואלו מזמנין לעצמן"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "When can two groups that cannot see each other still join for one זִמּוּן, according to Bartenura?",
+    "a": "When one שַׁמָּשׁ (waiter) serves both groups — even though they do not see each other, the waiter joins them together.",
+    "evidence": "ובזמן ששמש אחד משמש לשתי החבורות אף על פי שאין רואים אלו את אלו השמש מצרפן"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבִּי אֱלִיעֶזֶר say about blessing on wine?",
+    "a": "One does not bless on wine until water is added to it.",
+    "evidence": "אין מברכין על היין עד שיתן לתוכו מים דברי רבי אליעזר"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What do the חֲכָמִים say?",
+    "a": "מְבָרְכִין — one does bless on it (even undiluted).",
+    "evidence": "וחכמים אומרים מברכין"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why does Rabbi Eliezer say one does not bless on wine until water is added, according to Bartenura?",
+    "a": "Their wine was very strong and was not fit to drink without water; so it had not yet changed for the better and stayed with its first beracha — בּוֹרֵא פְּרִי הָעֵץ, like grapes.",
+    "evidence": "לפי שהיה יינם חזק מאד ולא היה ראוי לשתיה בלא מים"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Is the halacha like Rabbi Eliezer regarding blessing on wine?",
+    "a": "No — the halacha is not like Rabbi Eliezer.",
+    "evidence": "ואין הלכה כרבי אליעזר"
+   }
+  ]
+ }
+}

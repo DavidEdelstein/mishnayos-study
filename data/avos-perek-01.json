@@ -1,0 +1,539 @@
+{
+ "perek": 1,
+ "mishnayos": {
+  "1": [
+   {
+    "a": "Moshe received the Torah from Sinai and handed it over to Yehoshua.",
+    "evidence": "משֶׁה קִבֵּל תּוֹרָה מִסִּינַי, וּמְסָרָהּ לִיהוֹשֻׁעַ",
+    "q": "From where did Moshe receive the Torah, and to whom did he hand it over?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "Yehoshua handed it to the Zekenim (elders), the Zekenim to the Nevi'im (prophets), and the Nevi'im handed it to the Anshei Knesses HaGedolah (Men of the Great Assembly).",
+    "evidence": "וִיהוֹשֻׁעַ לִזְקֵנִים, וּזְקֵנִים לִנְבִיאִים, וּנְבִיאִים מְסָרוּהָ לְאַנְשֵׁי כְנֶסֶת הַגְּדוֹלָה",
+    "q": "What is the chain of transmission of the Torah after Yehoshua?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "Be deliberate in judgment; raise up many students; and make a fence for the Torah.",
+    "evidence": "הֵם אָמְרוּ שְׁלשָׁה דְבָרִים, הֱווּ מְתוּנִים בַּדִּין, וְהַעֲמִידוּ תַלְמִידִים הַרְבֵּה, וַעֲשׂוּ סְיָג לַתּוֹרָה",
+    "q": "What three things did the Anshei Knesses HaGedolah say?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "Because this masechta is not based on explaining a mitzvah of the Torah like the other masechtos — it is entirely mussar and middos. The Tanna teaches that the middos and mussar in this masechta were not invented by the Sages of the Mishnah from their own hearts; they too were said at Sinai.",
+    "evidence": "לְפִיכָךְ הִתְחִיל הַתַּנָּא בְּמַסֶּכֶת זוֹ מֹשֶׁה קִבֵּל תּוֹרָה מִסִּינַי, לוֹמַר לְךָ שֶׁהַמִּדּוֹת וְהַמּוּסָרִים שֶׁבְּזוֹ הַמַּסֶּכְתָּא לֹא בָּדוּ אוֹתָם חַכְמֵי הַמִּשְׁנָה מִלִּבָּם, אֶלָּא אַף אֵלּוּ נֶאֶמְרוּ בְּסִינַי",
+    "q": "Why does this masechta open with \"Moshe received the Torah from Sinai\"?",
+    "tag": "Bartenura"
+   },
+   {
+    "a": "They were one hundred and twenty elders — among them Zerubavel, Serayah, Re'elayah, Mordechai and Bilshan, who were in the days of Ezra when they came up from the exile in the Second Beis HaMikdash; Chaggai, Zechariah, Malachi and Nechemiah ben Chachalyah were also among them.",
+    "evidence": "מֵאָה וְעֶשְׂרִים זְקֵנִים הָיוּ. זְרֻבָּבֶל שְׂרָיָה רְעֵלָיָה מָרְדְּכַי בִּלְשָׁן, שֶׁהָיוּ בִּימֵי עֶזְרָא כְשֶׁעָלוּ מִן הַגּוֹלָה בְּבַיִת שֵׁנִי. וּמִכְּלָלָם, חַגַּי זְכַרְיָה וּמַלְאָכִי וּנְחֶמְיָה בֶּן חֲכַלְיָה וְחַבְרֵיהֶם",
+    "q": "How many were the Anshei Knesses HaGedolah, and who was among them?",
+    "tag": "Bartenura"
+   },
+   {
+    "a": "Because they restored the crown to its former state: Moshe had said \"the great, the mighty and the awesome God,\" but Yirmeyah and Daniel came and did not say \"mighty\" and \"awesome\"; they restored them as at first, saying: these are His mighty deeds, these are His awesome deeds — for if not for that, how could such a nation endure among so many nations?",
+    "evidence": "וְנִקְרְאוּ כְּנֶסֶת הַגְּדוֹלָה לְפִי שֶׁהֶחֱזִירוּ הָעֲטָרָה לְיָשְׁנָהּ (יומא סט:) שֶׁמֹּשֶׁה אָמַר (דברים י) הָאֵל הַגָּדוֹל הַגִּבּוֹר וְהַנּוֹרָא, בָּאוּ יִרְמְיָה וְדָנִיֵּאל וְלֹא אָמְרוּ גִּבּוֹר וְנוֹרָא, וְהֵם הֶחֱזִירוּם כְּבַתְּחִלָּה, לְפִי שֶׁאָמְרוּ הֵן הֵן גְּבוּרוֹתָיו הֵן הֵן נוֹרְאוֹתָיו, שֶׁאִלְמָלֵא כֵן הֵיאַךְ אֻמָּה כָּזוֹ יְכוֹלָה לְהִתְקַיֵּם בִּפְנֵי כַּמָּה אֻמּוֹת",
+    "q": "Why were they called the Knesses HaGedolah (the Great Assembly)?",
+    "tag": "Bartenura"
+   },
+   {
+    "a": "If a case comes before you once, twice and three times, do not say, \"This case has already come before me and I have gone over it again and again\" — rather, be deliberate, that is, wait and consider before you decide the case.",
+    "evidence": "שֶׁאִם בָּא דִּין לְפָנֶיךָ פַּעַם וּשְׁתַּיִם וְשָׁלֹשׁ, לֹא תֹאמַר דִּין זֶה כְּבָר בָּא לְפָנַי וְשָׁנִיתִי וְשִׁלַּשְׁתִּי בּוֹ, אֶלָּא הֱווּ מְתוּנִים, כְּלוֹמַר מַמְתִּינִים קֹדֶם שֶׁתִּפְסְקוּ הַדִּין",
+    "q": "What does \"be deliberate in judgment\" (הֱווּ מְתוּנִים בַּדִּין) mean in practice?",
+    "tag": "Bartenura"
+   }
+  ],
+  "2": [
+   {
+    "a": "He was one of the remnants of the Knesses HaGedolah (the Great Assembly).",
+    "evidence": "שִׁמְעוֹן הַצַּדִּיק הָיָה מִשְּׁיָרֵי כְנֶסֶת הַגְּדוֹלָה",
+    "q": "Who was Shimon HaTzaddik?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "On the Torah, on the avodah (the Temple service), and on gemilus chasadim (acts of kindness).",
+    "evidence": "עַל שְׁלשָׁה דְבָרִים הָעוֹלָם עוֹמֵד, עַל הַתּוֹרָה וְעַל הָעֲבוֹדָה וְעַל גְּמִילוּת חֲסָדִים",
+    "q": "On what three things did Shimon HaTzaddik say the world stands?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "The service of the korbanos (the sacrificial offerings).",
+    "evidence": "עֲבוֹדַת הַקָּרְבָּנוֹת",
+    "q": "What is the avodah on which the world stands?",
+    "tag": "Bartenura"
+   },
+   {
+    "a": "Gladdening grooms, comforting mourners, visiting the sick, burying the dead, and the like.",
+    "evidence": "וּגְמִילוּת חֲסָדִים, הוּא לְשַׂמֵּחַ חֲתָנִים, וּלְנַחֵם אֲבֵלִים, וּלְבַקֵּר חוֹלִים, וְלִקְבֹּר מֵתִים, וְכַיּוֹצֵא בָזֶה",
+    "q": "What does gemilus chasadim consist of?",
+    "tag": "Bartenura"
+   },
+   {
+    "a": "After all the other men of the Great Assembly had died, the tradition (the kabbalah) remained in his hand; and he was Kohen Gadol after Ezra.",
+    "evidence": "שֶׁלְּאַחַר שֶׁמֵּתוּ כֻּלָּן נִשְׁתַּיְּרָה הַקַּבָּלָה בְּיָדוֹ. וְהוּא הָיָה כֹּהֵן גָּדוֹל אַחַר עֶזְרָא",
+    "q": "What else does Bartenura tell us about Shimon HaTzaddik?",
+    "tag": "Bartenura"
+   }
+  ],
+  "3": [
+   {
+    "a": "From Shimon HaTzaddik.",
+    "evidence": "אַנְטִיגְנוֹס אִישׁ סוֹכוֹ קִבֵּל מִשִּׁמְעוֹן הַצַּדִּיק",
+    "q": "From whom did Antigonus, the man of Socho, receive the tradition?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "Do not be like servants who serve the Master in order to receive a reward (peras); rather, be like servants who serve the Master not in order to receive a reward — and let the fear of Heaven be upon you.",
+    "evidence": "אַל תִּהְיוּ כַעֲבָדִים הַמְשַׁמְּשִׁין אֶת הָרַב עַל מְנָת לְקַבֵּל פְּרָס, אֶלָּא הֱווּ כַעֲבָדִים הַמְשַׁמְּשִׁין אֶת הָרַב שֶׁלֹּא עַל מְנָת לְקַבֵּל פְּרָס, וִיהִי מוֹרָא שָׁמַיִם עֲלֵיכֶם",
+    "q": "What did Antigonus say about serving the Master?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "It is what a person gives to someone who served him even though he is not obligated by law to give him anything — such as what a man gives his young son, his wife or his servant because of the pleasure they gave him.",
+    "evidence": "וְהוּא מַה שֶּׁאָדָם נוֹתֵן לְמִי שֶׁעָבַד אוֹתוֹ וְהוּא אֵינוֹ חַיָּב בַּדִּין לִתֵּן לוֹ כְּלוּם, כְּמוֹ מַה שֶּׁיִּתֵּן אָדָם לִבְנוֹ קָטָן אוֹ לְאִשְׁתּוֹ אוֹ לְעַבְדּוֹ מִפְּנֵי קוֹרַת רוּחַ שֶׁעָשׂוּ לוֹ",
+    "q": "What is a peras (פְּרָס)?",
+    "tag": "Bartenura"
+   },
+   {
+    "a": "No — a person should not serve his Creator even in the hope of such a peras, but only out of love.",
+    "evidence": "וַאֲפִלּוּ לְתִקְוַת פְּרָס כָּזֶה לֹא יַעֲבֹד אָדָם אֶת בּוֹרְאוֹ, אֶלָּא מֵאַהֲבָה בִּלְבַד",
+    "q": "Should a person serve his Creator even in the hope of a peras?",
+    "tag": "Bartenura"
+   },
+   {
+    "a": "Because one who serves out of love is zealous in the positive mitzvos, and one who serves out of fear is careful about the prohibitions — and so his service is complete.",
+    "evidence": "שֶׁהָעוֹבֵד מֵאַהֲבָה זָרִיז בְּמִצְוֹת עֲשֵׂה, וְהָעוֹבֵד מִיִּרְאָה נִזְהָר מִמִּצְוֹת לֹא תַעֲשֶׂה, וְנִמְצֵאת דַּעֲבוֹדָתוֹ שְׁלֵמָה",
+    "q": "If one serves out of love, why must the fear of Heaven also be upon him?",
+    "tag": "Bartenura"
+   }
+  ],
+  "4": [
+   {
+    "a": "Yose ben Yoezer, the man of Tzeredah, and Yose ben Yochanan, the man of Yerushalayim.",
+    "evidence": "יוֹסֵי בֶן יוֹעֶזֶר אִישׁ צְרֵדָה וְיוֹסֵי בֶן יוֹחָנָן אִישׁ יְרוּשָׁלַיִם קִבְּלוּ מֵהֶם",
+    "q": "Who received the tradition from Antigonus and his generation?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "Let your house be a meeting house for the sages; be covered in the dust of their feet; and drink their words with thirst.",
+    "evidence": "יְהִי בֵיתְךָ בֵית וַעַד לַחֲכָמִים, וֶהֱוֵי מִתְאַבֵּק בַּעֲפַר רַגְלֵיהֶם, וֶהֱוֵי שׁוֹתֶה בְצָמָא אֶת דִּבְרֵיהֶם",
+    "q": "What three things did Yose ben Yoezer say?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "The first of them is the Nasi, and the second is the Av Beis Din (head of the court).",
+    "evidence": "הָרִאשׁוֹן מֵהֶם נָשִׂיא וְהַשֵּׁנִי אַב בֵּית דִּין",
+    "q": "In each pair (zug) of Tannaim in this perek, what are the roles of the first and the second?",
+    "tag": "Bartenura"
+   },
+   {
+    "a": "It is impossible that you will not learn some piece of wisdom from them. It is like a man who enters a perfumer's shop: even though he takes nothing, he still absorbs a good scent and carries it out with him.",
+    "evidence": "מָשְׁלוּ מָשָׁל לְמַה הַדָּבָר דּוֹמֶה, לְנִכְנָס לַחֲנוּתוֹ שֶׁל בַּשָּׂם, אַף עַל פִּי שֶׁלֹּא לָקַח כְּלוּם, מִכָּל מָקוֹם רֵיחַ טוֹב קָלַט וְהוֹצִיא עִמּוֹ",
+    "q": "What parable does Bartenura bring for making one's house a meeting place for the sages?",
+    "tag": "Bartenura"
+   },
+   {
+    "a": "One: walk behind them — one who walks raises dust with his feet, and the one who walks behind him is filled with the dust he raises. Another explanation: sit at their feet on the ground, as was the custom — the rav sits on the bench and the students sit at his feet on the ground.",
+    "evidence": "כְּלוֹמַר שֶׁתֵּלֵךְ אַחֲרֵיהֶם. שֶׁהַמְהַלֵּךְ מַעֲלֶה אָבָק בְּרַגְלָיו, וְהַהוֹלֵךְ אַחֲרָיו מִתְמַלֵּא מֵאָבָק שֶׁהוּא מַעֲלֶה בְּרַגְלָיו. פֵּרוּשׁ אַחֵר, שֶׁתֵּשֵׁב לְרַגְלֵיהֶם עַל הָאָרֶץ. שֶׁכָּךְ הָיוּ נוֹהֲגִים, שֶׁהָרַב יוֹשֵׁב עַל הַסַּפְסָל וְהַתַּלְמִידִים יוֹשְׁבִים לְרַגְלָיו עַל גַּבֵּי קַרְקַע",
+    "q": "What are Bartenura's two explanations of \"be covered in the dust of their feet\"?",
+    "tag": "Bartenura"
+   }
+  ],
+  "5": [
+   {
+    "a": "Let your house be open wide, and let the poor be members of your household.",
+    "evidence": "יְהִי בֵיתְךָ פָתוּחַ לִרְוָחָה, וְיִהְיוּ עֲנִיִּים בְּנֵי בֵיתֶךָ",
+    "q": "What did Yose ben Yochanan say about one's house and the poor?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "Do not engage in much conversation with the woman. They said this about one's own wife — how much more so (kal vachomer) about another man's wife.",
+    "evidence": "וְאַל תַּרְבֶּה שִׂיחָה עִם הָאִשָּׁה. בְּאִשְׁתּוֹ אָמְרוּ, קַל וָחֹמֶר בְּאֵשֶׁת חֲבֵרוֹ",
+    "q": "What did Yose ben Yochanan say about conversation with a woman?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "Whenever a man engages in much conversation with a woman, he causes evil to himself, he neglects the words of Torah, and in the end he inherits Gehinom.",
+    "evidence": "כָּל זְמַן שֶׁאָדָם מַרְבֶּה שִׂיחָה עִם הָאִשָּׁה, גּוֹרֵם רָעָה לְעַצְמוֹ, וּבוֹטֵל מִדִּבְרֵי תוֹרָה, וְסוֹפוֹ יוֹרֵשׁ גֵּיהִנֹּם",
+    "q": "What did the Chachamim say follows from much conversation with a woman?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "Like the house of Avraham Avinu, which was open to the four directions of the world, so that guests would not need to go around to find the entrance.",
+    "evidence": "כְּבֵיתוֹ שֶׁל אַבְרָהָם אָבִינוּ עָלָיו הַשָּׁלוֹם שֶׁהָיָה פָּתוּחַ לְאַרְבַּע רוּחוֹת הָעוֹלָם, כְּדֵי שֶׁלֹּא יִצְטָרְכוּ הָאוֹרְחִים לְהַקִּיף לִמְצֹא הַפֶּתַח",
+    "q": "Like whose house should one's house be \"open wide\"?",
+    "tag": "Bartenura"
+   },
+   {
+    "a": "He should not buy slaves to serve him: it is better that Jews benefit from his possessions than the seed of the cursed Canaan.",
+    "evidence": "וְלֹא יִקְנֶה עֲבָדִים לְשַׁמְּשׁוֹ. מוּטָב שֶׁיֵּהָנוּ יִשְׂרָאֵל מִנְּכָסָיו וְלֹא זֶרַע כְּנַעַן הָאָרוּר",
+    "q": "What does \"let the poor be members of your household\" teach about having servants?",
+    "tag": "Bartenura"
+   }
+  ],
+  "6": [
+   {
+    "a": "Yehoshua ben Perachyah and Nitai the Arbelite.",
+    "evidence": "יְהוֹשֻׁעַ בֶּן פְּרַחְיָה וְנִתַּאי הָאַרְבֵּלִי קִבְּלוּ מֵהֶם",
+    "q": "Who received the tradition from Yose ben Yoezer and Yose ben Yochanan?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "Make for yourself a rav (teacher); acquire for yourself a friend; and judge every person to the side of merit.",
+    "evidence": "עֲשֵׂה לְךָ רַב, וּקְנֵה לְךָ חָבֵר, וֶהֱוֵי דָן אֶת כָּל הָאָדָם לְכַף זְכוּת",
+    "q": "What three things did Yehoshua ben Perachyah say?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "The Rambam explained: even if he is not fit to be your rav, make him your rav over you and do not learn by yourself. And Bartenura heard: take for yourself one rav and learn from him always — do not learn today from one and tomorrow from another.",
+    "evidence": "רַמְבַּ\"ם פֵּרֵשׁ, אַף עַל פִּי שֶׁאֵינוֹ רָאוּי לִהְיוֹת לְךָ רַב, עֲשֵׂה אוֹתוֹ רַב עָלֶיךָ וְלֹא תִּלְמֹד בֵּינְךָ לְבֵין עַצְמְךָ. וַאֲנִי שָׁמַעְתִּי, עֲשֵׂה לְךָ רַב, שֶׁיְּקַבֵּל לוֹ רַב אֶחָד שֶׁיִּלְמֹד מִמֶּנּוּ תָּמִיד, וְלֹא יִלְמֹד הַיּוֹם מֵאֶחָד וּלְמָחָר מִן הָאַחֵר",
+    "q": "What does \"make for yourself a rav\" mean, according to the Rambam and according to what Bartenura heard?",
+    "tag": "Bartenura"
+   },
+   {
+    "a": "A friend may have to be acquired even at a high price, spending money to gain his love. But for a rav the word \"acquire\" does not apply, because a rav must teach for free.",
+    "evidence": "וַאֲפִלּוּ אַתָּה צָרִיךְ לִקְנוֹתוֹ בְּדָמִים יְקָרִים וּלְפַזֵּר עָלָיו מָמוֹן כְּדֵי שֶׁתִּקְנֶה אַהֲבָתוֹ. אֲבָל בְּרַב לֹא שַׁיָּךְ לוֹמַר קְנֵה לְךָ רַב, שֶׁהָרַב צָרִיךְ לְלַמֵּד בְּחִנָּם",
+    "q": "Why does the Mishnah say \"acquire\" (קְנֵה) a friend, but not \"acquire\" a rav?",
+    "tag": "Bartenura"
+   },
+   {
+    "a": "When the matter hangs in the balance: a person whose deeds we do not know — whether he is a tzaddik or a rasha — who did an act that can be judged either way, it is middas chasidus (the way of the pious) to judge him favorably. But a person who is established as a rasha may be judged unfavorably.",
+    "evidence": "כְּגוֹן אָדָם שֶׁאֵין אָנוּ יוֹדְעִים מִמַּעֲשָׂיו אִם צַדִּיק אִם רָשָׁע וְעָשָׂה מַעֲשֶׂה שֶׁאֶפְשָׁר לְדוּנוֹ לִזְכוּת וְאֶפְשָׁר לְדוּנוֹ לְחוֹבָה, מִדַּת חֲסִידוּת הִיא לְדוּנוֹ לְכַף זְכוּת. אֲבָל אָדָם שֶׁהֻחְזַק בְּרָשָׁע, מֻתָּר לְדוּנוֹ לְחוֹבָה",
+    "q": "When does \"judge every person to the side of merit\" apply, and when may a person be judged unfavorably?",
+    "tag": "Bartenura"
+   }
+  ],
+  "7": [
+   {
+    "a": "Distance yourself from a bad neighbor; do not befriend a rasha (a wicked person); and do not despair of retribution (pur'anus).",
+    "evidence": "הַרְחֵק מִשָּׁכֵן רָע, וְאַל תִּתְחַבֵּר לָרָשָׁע, וְאַל תִּתְיָאֵשׁ מִן הַפֻּרְעָנוּת",
+    "q": "What three things did Nitai the Arbelite say?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "So that he does not learn from his deeds; and also so that he is not struck together with him in his downfall — for \"woe to the rasha and woe to his neighbor.\"",
+    "evidence": "שֶׁלֹּא תִּלְמֹד מִמַּעֲשָׂיו. וְעוֹד, שֶׁלֹּא תִּלְקֶה עִמּוֹ בְּמַפַּלְתּוֹ, דְּאוֹי לָרָשָׁע וְאוֹי לִשְׁכֵנוֹ",
+    "q": "Why must one distance himself from a bad neighbor?",
+    "tag": "Bartenura"
+   },
+   {
+    "a": "It is like a man who enters the house of a tanner (בּוּרְסִי): even though he takes nothing from him, he still absorbs a bad smell and carries it out with him.",
+    "evidence": "לְמַה הַדָּבָר דּוֹמֶה, לְנִכְנָס לְבֵיתוֹ שֶׁל בּוּרְסִי, אַף עַל פִּי שֶׁלֹּא לָקַח מִמֶּנּוּ כְּלוּם, מִכָּל מָקוֹם רֵיחַ רַע קָלַט וְהוֹצִיא עִמּוֹ",
+    "q": "What parable does Bartenura bring for \"do not befriend a rasha\"?",
+    "tag": "Bartenura"
+   },
+   {
+    "a": "Do not say: \"This rasha's deeds are succeeding — I will go and attach myself to him, since fortune is smiling on him.\" Rather, know that retribution will come upon him quickly, for his calamity will come suddenly.",
+    "evidence": "שֶׁלֹּא תֹּאמַר רָשָׁע זֶה מַעֲשָׂיו מַצְלִיחִין אֵלֵךְ וְאֶדָּבֵק עִמּוֹ הוֹאִיל וְהַשָּׁעָה מְשַׂחֶקֶת לוֹ, לְכָךְ אָמַר וְאַל תִּתְיָאֵשׁ מִן הַפֻּרְעָנוּת, כְּלוֹמַר דַּע שֶׁמְּהֵרָה תָּבֹא עָלָיו פֻּרְעָנוּת כִּי פִּתְאֹם יָבֹא אֵידוֹ",
+    "q": "What does \"do not despair of retribution\" warn against?",
+    "tag": "Bartenura"
+   }
+  ],
+  "8": [
+   {
+    "a": "Yehudah ben Tabbai and Shimon ben Shetach.",
+    "evidence": "יְהוּדָה בֶן טַבַּאי וְשִׁמְעוֹן בֶּן שָׁטָח קִבְּלוּ מֵהֶם",
+    "q": "Who received the tradition from Yehoshua ben Perachyah and Nitai the Arbelite?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "Do not make yourself like the orchei hadayanim — those who arrange the litigants' cases before the judges.",
+    "evidence": "אַל תַּעַשׂ עַצְמְךָ כְעוֹרְכֵי הַדַּיָּנִין",
+    "q": "What was Yehudah ben Tabbai's first instruction to a judge?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "While the litigants stand before him, they should be in his eyes like resha'im (guilty); and when they leave his presence, they should be in his eyes like zakka'in (innocent), once they have accepted the judgment upon themselves.",
+    "evidence": "וּכְשֶׁיִּהְיוּ בַעֲלֵי דִינִין עוֹמְדִים לְפָנֶיךָ, יִהְיוּ בְעֵינֶיךָ כִרְשָׁעִים. וּכְשֶׁנִּפְטָרִים מִלְּפָנֶיךָ, יִהְיוּ בְעֵינֶיךָ כְזַכָּאִין, כְּשֶׁקִּבְּלוּ עֲלֵיהֶם אֶת הַדִּין",
+    "q": "How should a judge view the litigants while they stand before him, and after they leave?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "One: like the people who arrange and set out the litigants' claims before the judges — a person may not reveal the judgment to one of the litigants and tell him, \"Do such-and-such so that you will win your case,\" even if he knows the law is with him. Two: like the great judges — a student sitting before his rav should not make himself like the great judges, speaking before his rav as if he were deciding the case. Three (heard from others): do not make yourself like the great judges, to compel litigants to come to judgment before you.",
+    "evidence": "כְּאוֹתָן אֲנָשִׁים שֶׁעוֹרְכִים וּמְסַדְּרִים טַעֲנוֹת בַּעֲלֵי הַדִּין לִפְנֵי הַדַּיָּנִים. שֶׁאָסוּר לָאָדָם לְגַלּוֹת דִּינוֹ לְאֶחָד מִבַּעֲלֵי הַדִּין וְלוֹמַר לוֹ עֲשֵׂה כָּךְ בִּשְׁבִיל שֶׁתִּזְכֶּה בְּדִינְךָ, וְאַף עַל פִּי שֶׁיּוֹדֵעַ שֶׁהַדִּין עִמּוֹ. פֵּרוּשׁ אַחֵר, כְּעוֹרְכֵי הַדַּיָּנִין, כִּגְדוֹלֵי הַדַּיָּנִין. וּבְתַלְמִיד הַיּוֹשֵׁב לִפְנֵי רַבּוֹ מְדַבֵּר, שֶׁלֹּא יַעֲשֶׂה עַצְמוֹ כִּגְדוֹלֵי הַדַּיָּנִים לְדַבֵּר לִפְנֵי רַבּוֹ כְּפוֹסֵק אֶת הַדִּין. עוֹרְכֵי, לְשׁוֹן עַרְכָּאוֹת שֶׁל נָכְרִים (גיטין ט:), עַרְכָּאוֹת שֶׁל בֵּית דָּוִד. וּמִפִּי אֲחֵרִים שָׁמַעְתִּי, אַל תַּעַשׂ עַצְמְךָ כִּגְדוֹלֵי הַדַּיָּנִים לָכוֹף בַּעֲלֵי דִּינִים שֶׁיָּבֹאוּ לַדּ",
+    "q": "What are Bartenura's three explanations of \"do not make yourself like the orchei hadayanim\"?",
+    "tag": "Bartenura"
+   },
+   {
+    "a": "So that his heart does not incline toward one of them, saying, \"This man is important — he would not make a false claim\"; for if he says that, he will not be able to see that man's guilt.",
+    "evidence": "שֶׁלֹּא יַטֶּה לִבְּךָ לְאֶחָד מֵהֶם לוֹמַר אִישׁ פְּלוֹנִי חָשׁוּב הוּא וְלֹא יִטְעֹן טַעֲנַת שֶׁקֶר. שֶׁאִם אַתָּה אוֹמֵר כֵּן, אֵין אַתָּה רוֹאֶה לוֹ חוֹבָה",
+    "q": "Why should litigants be \"like resha'im\" in the judge's eyes while they stand before him?",
+    "tag": "Bartenura"
+   }
+  ],
+  "9": [
+   {
+    "a": "Be extensive in interrogating the witnesses — examine them thoroughly.",
+    "evidence": "הֱוֵי מַרְבֶּה לַחְקֹר אֶת הָעֵדִים",
+    "q": "What did Shimon ben Shetach say about examining witnesses?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "Be careful with your words, lest from them they learn to lie.",
+    "evidence": "וֶהֱוֵי זָהִיר בִּדְבָרֶיךָ, שֶׁמָּא מִתּוֹכָם יִלְמְדוּ לְשַׁקֵּר",
+    "q": "What did Shimon ben Shetach warn the judge about his own words, and why?",
+    "tag": "Mishnah"
+   },
+   {
+    "a": "He should not say, \"Perhaps the incident happened in such-and-such a way,\" or, \"If the matter had been so, so-and-so would be innocent\" — for from such words the litigant or the witnesses learn to say something that never happened.",
+    "evidence": "שֶׁלֹּא יֹאמַר הַדַּיָּן שֶׁמָּא כָּךְ וְכָךְ הָיָה מַעֲשֶׂה, אוֹ אִם הָיָה הַדָּבָר כָּךְ הָיָה פְּלוֹנִי זַכַּאי, וּמִתּוֹךְ דְּבָרִים הַלָּלוּ לוֹמֵד בַּעַל הַדִּין אוֹ הָעֵדִים לוֹמַר דָּבָר שֶׁלֹּא הָיָה",
+    "q": "What must a judge be careful not to say, so that witnesses do not learn to lie from his words?",
+    "tag": "Bartenura"
+   }
+  ],
+  "10": [
+   {
+    "tag": "Mishnah",
+    "q": "What three things did Shemaya teach?",
+    "a": "Love work, hate הרבנות (lordship), and do not become known to (draw near to) the ruling authority.",
+    "evidence": "אֱהֹב אֶת הַמְּלָאכָה, וּשְׂנָא אֶת הָרַבָּנוּת, וְאַל תִּתְוַדַּע לָרָשׁוּת"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Who were Shemaya and Avtalyon, according to Bartenura?",
+    "a": "They were righteous converts (גרי צדק), and they were among the descendants of Sancheriv.",
+    "evidence": "גֵּרֵי צֶדֶק הָיוּ, וּמִבְּנֵי בָּנָיו שֶׁל סַנְחֵרִיב הֵם"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, why must a person engage in work even if he has enough to live on?",
+    "a": "Even if he has the means to support himself, he is obligated to engage in work, because idleness leads to שעמום (boredom).",
+    "evidence": "אֲפִלּוּ יֵשׁ לוֹ בְּמַה לְּהִתְפַּרְנֵס, חַיָּב לַעֲסֹק בִּמְלָאכָה. שֶׁהַבַּטָּלָה מְבִיאָה לִידֵי שִׁעֲמוּם"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is Bartenura's second explanation of 'hate the הרבנות'?",
+    "a": "Distance yourself from exercising authority over the public, for הרבנות buries those who hold it.",
+    "evidence": "הִתְרַחֵק מִלִּנְהֹג שְׂרָרָה עַל צִבּוּר, שֶׁהָרַבָּנוּת מְקַבֶּרֶת אֶת בְּעָלֶיהָ"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura's first explanation, why should one 'hate authority' (וּשְׂנָא אֶת הָרַבָּנוּת)?",
+    "a": "So that a person not say: 'I am an important man, and it is beneath me to work.' As Rav said to Rav Kahana: flay a carcass in the market and take your wages, and do not say, 'I am a kohen, a great man, and this disgusts me.'",
+    "evidence": "וְלֹא תֹּאמַר אָדָם גָּדוֹל אֲנִי וּגְנַאי לִי לַעֲסֹק בִּמְלָאכָה, דְּאָמַר לֵיהּ רַב לְרַב כַּהֲנָא (פסחים קיג.), פְּשֹׁט נְבֵלְתָא בַּשּׁוּק וְטֹל אַגְרָא, וְלֹא תֵימָא כַּהֲנָא אֲנָא גַּבְרָא רַבָּא אֲנָא וְסַנְיָא בִּי מִלּ"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why, according to Bartenura, is authority (שררה) called רשות?",
+    "a": "Because the authority has the רשות (permission) in its hand to do as it wishes.",
+    "evidence": "הַשְּׂרָרָה קְרוּיָה רָשׁוּת, מִפְּנֵי שֶׁהָרְשׁוּת בְּיָדָהּ לַעֲשׂוֹת כִּרְצוֹנָהּ"
+   }
+  ],
+  "11": [
+   {
+    "tag": "Mishnah",
+    "q": "What did Avtalyon warn the sages, and what chain of harm did he describe?",
+    "a": "Be careful with your words, lest you incur the penalty of exile and be exiled to a place of 'evil waters,' and the disciples who come after you drink and die, and the Name of Heaven become profaned.",
+    "evidence": "חֲכָמִים, הִזָּהֲרוּ בְדִבְרֵיכֶם, שֶׁמָּא תָחוּבוּ חוֹבַת גָּלוּת וְתִגְלוּ לִמְקוֹם מַיִם הָרָעִים, וְיִשְׁתּוּ הַתַּלְמִידִים הַבָּאִים אַחֲרֵיכֶם וְיָמוּתוּ, וְנִמְצָא שֵׁם שָׁמַיִם מִתְחַלֵּל"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does Bartenura say 'be careful with your words' means?",
+    "a": "Do not leave room for the heretics (מינים) to err because of your words.",
+    "evidence": "שֶׁלֹּא תַּנִּיחוּ מָקוֹם לַמִּינִים לִטְעוֹת בְּדִבְרֵיכֶם"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what are the 'evil waters' of the place of exile?",
+    "a": "They are a figure for people who present aspects of the Torah not in accordance with halacha; the disciples who come after would understand improper things from your words, drink words of heresy, and die in their sin.",
+    "evidence": "אֲנָשִׁים שֶׁמַּרְאִים פָּנִים בַּתּוֹרָה שֶׁלֹּא כַּהֲלָכָה, וְהֵם כִּנּוּי לַמַּיִם הָרָעִים"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Which example does Bartenura give of students misunderstanding their teacher's words?",
+    "a": "Antigonus of Socho told Tzadok and Baitos not to be like servants who serve the master for the sake of receiving a reward; they said it cannot be that a laborer works all day and toils and in the evening receives no reward, and they and their students went out to heresy — they are called Tzedokim and Baitosim to this day.",
+    "evidence": "שֶׁאָמַר לָהֶם אַל תִּהְיוּ כַּעֲבָדִים הַמְשַׁמְּשִׁים אֶת הָרַב עַל מְנָת לְקַבֵּל פְּרָס, וְאָמְרוּ הֵם, אֶפְשָׁר פּוֹעֵל עוֹשֶׂה מְלָאכָה כָּל הַיּוֹם וְטוֹרֵחַ וְלָעֶרֶב אֵינוֹ מְקַבֵּל פְּרָס. וְיָצְאוּ לְמִינוּת הֵם וְתַלְמִידֵיהֶם, וְנִקְרָאִים צְדוֹקִים וּבַיְתּוֹסִים עַד הַיּוֹם"
+   }
+  ],
+  "12": [
+   {
+    "tag": "Mishnah",
+    "q": "Who received the tradition together in this Mishnah, and from whom?",
+    "a": "Hillel and Shammai received it from them — from Shemaya and Avtalyon.",
+    "evidence": "הִלֵּל וְשַׁמַּאי קִבְּלוּ מֵהֶם"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What did Hillel teach about being a disciple of Aharon?",
+    "a": "Be of the disciples of Aharon: love peace and pursue peace, love people (הבריות), and draw them close to the Torah.",
+    "evidence": "הֱוֵי מִתַּלְמִידָיו שֶׁל אַהֲרֹן, אוֹהֵב שָׁלוֹם וְרוֹדֵף שָׁלוֹם, אוֹהֵב אֶת הַבְּרִיּוֹת וּמְקָרְבָן לַתּוֹרָה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "How, according to Bartenura (from Avos deRabbi Nosson), did Aharon make peace between two people who were quarreling?",
+    "a": "He would go to each one without the other's knowledge and say to him: 'See how your fellow regrets and beats himself over having sinned against you, and he told me to come to you so that you will forgive him.' As a result, when they met each other, they would kiss each other.",
+    "evidence": "כְּשֶׁהָיָה רוֹאֶה שְׁנֵי בְּנֵי אָדָם מִתְקוֹטְטִים הָיָה הוֹלֵךְ לְכָל אֶחָד מֵהֶם שֶׁלֹּא מִדַּעַת חֲבֵרוֹ, וְאוֹמֵר לוֹ רְאֵה חֲבֵרְךָ אֵיךְ הוּא מִתְחָרֵט וּמַכֶּה אֶת עַצְמוֹ עַל שֶׁחָטָא לְךָ, וְהוּא אָמַר לִי שֶׁאָבֹא אֵלֶיךָ שֶׁתִּמְחַל לוֹ, וּמִתּוֹךְ כָּךְ כְּשֶׁהָיוּ פּוֹגְעִים זֶה בָּזֶה הָיוּ מְנַשְּׁקִים זֶה אֶת זֶה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "How did Aharon draw people close to the Torah, according to Bartenura?",
+    "a": "When he knew of a man who had committed a sin, he would befriend him and show him a cheerful face; that man would be ashamed and say, 'If this righteous man knew my evil deeds, how much he would distance himself from me' — and through this he would return to the good.",
+    "evidence": "כְּשֶׁהָיָה יוֹדֵעַ בְּאָדָם שֶׁעָבַר עֲבֵרָה הָיָה מִתְחַבֵּר עִמּוֹ וּמַרְאֶה לוֹ פָּנִים צְהֻבּוֹת, וְהָיָה אוֹתוֹ אָדָם מִתְבַּיֵּשׁ וְאוֹמֵר אִלּוּ הָיָה יוֹדֵעַ צַדִּיק זֶה מַעֲשַׂי הָרָעִים כַּמָּה הָיָה מִתְרַחֵק מִמֶּנִּי, וּמִתּוֹךְ כָּךְ הָיָה חוֹזֵר לַמּוּטָב"
+   }
+  ],
+  "13": [
+   {
+    "tag": "Bartenura",
+    "q": "What does נָגֵד שְׁמָא, אָבֵד שְׁמֵהּ mean, according to Bartenura?",
+    "a": "One whose name is spread far through שררה and רבנות will quickly lose his name, for רבנות buries those who hold it. נגד is a term of pulling/extending (משיכה).",
+    "evidence": "מִי שֶׁנִּמְשַׁךְ שְׁמוֹ לְמֵרָחוֹק מִתּוֹךְ שְׂרָרָה וְרַבָּנוּת, מְהֵרָה יֵאָבֵד שְׁמוֹ, שֶׁהָרַבָּנוּת מְקַבֶּרֶת אֶת בְּעָלֶיהָ. נָגֵד לְשׁוֹן מְשִׁיכָה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what happens to one who does not add to his learning (וּדְלֹא מוֹסִיף)?",
+    "a": "What he already learned will cease (יָסֵף) from his mouth and he will forget his learning. And some read it יֵאָסֵף — he will be gathered to his people and die before his time.",
+    "evidence": "יָסוּף מִפִּיו מַה שֶּׁכְּבָר לָמַד וְיִשְׁכַּח תַּלְמוּדוֹ. וְיֵשׁ שֶׁגּוֹרְסִין יֵאָסֵף, כְּלוֹמַר יֵאָסֵף אֶל עַמָּיו וְיָמוּת בְּלֹא עִתּוֹ"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why, according to Bartenura, is one who does not learn at all (וּדְלֹא יָלֵיף) called קְטָלָא חַיָּב?",
+    "a": "Because not learning is worse than not adding; therefore he is 'liable to death' — meaning, it would be fitting that they kill him.",
+    "evidence": "קָשֶׁה מִדְּלֹא מוֹסִיף, הִלְכָּךְ קְטָלָא חַיָּב, כְּלוֹמַר רָאוּי הוּא שֶׁיַּהַרְגוּהוּ"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is the תָּגָא in 'one who makes use of the crown passes away', according to Bartenura's main explanation?",
+    "a": "The crown of Torah: one who makes use of the crown of Torah the way a man uses his utensils passes and departs from the world. תגא in the language of Yishmael means a crown.",
+    "evidence": "הַמִּשְׁתַּמֵּשׁ בְּכִתְרָהּ שֶׁל תּוֹרָה כְּאָדָם הַמִּשְׁתַּמֵּשׁ בְּכֵלָיו, חָלַף וְעָבַר מִן הָעוֹלָם. תָּגָא בִּלְשׁוֹן יִשְׁמָעֵאל כֶּתֶר"
+   }
+  ],
+  "14": [
+   {
+    "tag": "Mishnah",
+    "q": "What three statements did Hillel make in this Mishnah?",
+    "a": "'If I am not for me, who will be for me? And when I am for myself alone, what am I? And if not now, when?'",
+    "evidence": "אִם אֵין אֲנִי לִי, מִי לִי. וּכְשֶׁאֲנִי לְעַצְמִי, מָה אֲנִי. וְאִם לֹא עַכְשָׁיו, אֵימָתָי"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what does 'If I am not for me, who will be for me' mean?",
+    "a": "If I do not earn merit for myself, who will earn merit on my behalf?",
+    "evidence": "אִם אֵין אֲנִי זוֹכֶה לְעַצְמִי, מִי יִזְכֶּה בִּשְׁבִילִי"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what does 'and when I am for myself alone, what am I' add?",
+    "a": "Even if I have earned merit for myself, what is that merit, and what is it counted, against what I am obligated to do?",
+    "evidence": "וַאֲפִלּוּ זָכִיתִי לְעַצְמִי, מַה הוּא הַזְּכוּת הַזֶּה וּבַמֶּה נֶחְשַׁב הוּא כְּנֶגֶד מַה שֶּׁאֲנִי חַיָּב לַעֲשׂוֹת"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Bartenura gives two explanations of 'If not now, when?' — what are they?",
+    "a": "(1) After death it is impossible to earn any more merit — so 'now' means in this world. (2) Another explanation: 'now' means in the days of youth, for perhaps in the days of old age it will not come to hand.",
+    "evidence": "כִּי אַחַר הַמָּוֶת אִי אֶפְשָׁר לִזְכּוֹת עוֹד. פֵּרוּשׁ אַחֵר, אִם לֹא עַכְשָׁיו בִּימֵי הַבַּחֲרוּת, אֵימָתַי, שֶׁמָּא בִּימֵי הַזִּקְנָה לֹא יַעֲלֶה לְיָדִי"
+   }
+  ],
+  "15": [
+   {
+    "tag": "Mishnah",
+    "q": "What three things did Shammai teach?",
+    "a": "Make your Torah fixed (קבע); say little and do much; and receive every person with a pleasant countenance.",
+    "evidence": "עֲשֵׂה תוֹרָתְךָ קֶבַע. אֱמֹר מְעַט וַעֲשֵׂה הַרְבֵּה, וֶהֱוֵי מְקַבֵּל אֶת כָּל הָאָדָם בְּסֵבֶר פָּנִים יָפוֹת"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what does 'make your Torah fixed (קבע)' require in practice?",
+    "a": "Your main occupation by day and by night should be Torah, and when you are weary from learning, do work — not that your main occupation be work and you engage in Torah only when you are free from work.",
+    "evidence": "שֶׁיִּהְיֶה עִקַּר עִסְקְךָ בַּיּוֹם וּבַלַּיְלָה בַּתּוֹרָה, וּכְשֶׁתִּהְיֶה יָגֵעַ מִן הַלִּמּוּד תַּעֲשֶׂה מְלָאכָה. וְלֹא שֶׁיִּהְיֶה עִקַּר עִסְקְךָ בַּמְּלָאכָה וּכְשֶׁתִּפְנֶה מִן הַמְּלָאכָה תַּעֲסֹק בַּתּוֹרָה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Whose example does Bartenura cite for 'say little and do much'?",
+    "a": "Avraham our father: he first said, 'and I will take a morsel of bread,' and in the end he took a tender and good calf.",
+    "evidence": "כְּמוֹ שֶׁמָּצִינוּ בְּאַבְרָהָם אָבִינוּ עָלָיו הַשָּׁלוֹם, שֶׁאָמַר תְּחִלָּה (בראשית יד) וְאֶקְּחָה פַת לֶחֶם, וּבַסּוֹף וַיִקַּח בֶּן בָּקָר רַךְ וָטוֹב"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what is counted for a person who gives to his guests with his face 'buried in the ground'?",
+    "a": "Even if he gave all the gifts in the world, it is counted for him as if he had given nothing.",
+    "evidence": "שֶׁכָּל הַנּוֹתֵן וּפָנָיו כְּבוּשׁוֹת בַּקַּרְקַע אֲפִלּוּ נָתַן כָּל מַתָּנוֹת שֶׁבָּעוֹלָם מַעֲלִין עָלָיו כְּאִלּוּ לֹא נָתַן כְּלוּם"
+   }
+  ],
+  "16": [
+   {
+    "tag": "Mishnah",
+    "q": "What three things did Rabban Gamliel teach?",
+    "a": "Make for yourself a rav (teacher); remove yourself from doubt; and do not frequently tithe by estimation.",
+    "evidence": "עֲשֵׂה לְךָ רַב, וְהִסְתַּלֵּק מִן הַסָּפֵק, וְאַל תַּרְבֶּה לְעַשֵּׂר אֹמָדוֹת"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, in what context does Rabban Gamliel say 'make for yourself a rav and remove yourself from doubt'?",
+    "a": "It speaks of הוראה (giving rulings): if a case comes before you and you are in doubt about it, make for yourself a rav and remove yourself from the doubt — do not decide it by yourself alone.",
+    "evidence": "לְעִנְיַן הוֹרָאָה מְדַבֵּר עַכְשָׁיו, אִם בָּא דִּין לְפָנֶיךָ וְנִסְתַּפַּקְתָּ בּוֹ, עֲשֵׂה לְךָ רַב, וְהִסְתַּלֵּק מִן הַסָּפֵק. וְלֹא תִּפְסֹק עָלָיו אַתָּה לְבַדְּךָ"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What did Rava do when a doubtful treifa (possibly unfit animal) was brought before him, according to Bartenura?",
+    "a": "He would gather all the slaughterers of Mata Machsia, saying: 'So that a splinter of the beam will reach us all' — sharing the responsibility for the ruling.",
+    "evidence": "כִּי הָא דְרָבָא כִּי הֲוֵי אָתֵי טְרֵפְתָא לְגַבֵּיהּ הֲוֵי מְכַנֵּיף לְכֻלְּהוּ טַבָּחֵי דְּמָתָא מַחְסַיָּא, אָמַר, כִּי הֵיכִי דְלִמְטְיַן שִׁיבָא מִכְּשׁוּרָא"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why, according to Bartenura, is one who tithes by estimation not spared from קלקלה (disorder)?",
+    "a": "If he gives less than he should, his tithes are in order but his produce is disordered; and if he gives more than he should, his produce is in order but his tithes are disordered.",
+    "evidence": "שֶׁהַמַּפְרִישׁ מַעַשְׂרוֹת מֵאֹמֶד אֵינוֹ נִצּוֹל מִן הַקַּלְקָלָה. אִם פּוֹחֵת מִמַּה שֶּׁרָאוּי לִתֵּן מַעַשְׂרוֹתָיו מְתֻקָּנִים וּפֵרוֹתָיו מְקֻלְקָלִים. וְאִם הֶעֱדִיף עַל שֶׁהָיָה רָאוּי לִתֵּן, פֵּרוֹתָיו מְתֻקָּנִים וּמַעַשְׂרוֹתָיו מְקֻלְקָלִים"
+   }
+  ],
+  "17": [
+   {
+    "tag": "Mishnah",
+    "q": "What did Shimon, the son of Rabban Gamliel, say he had learned from growing up among the sages?",
+    "a": "All my days I grew up among the sages, and I found nothing better for the body than silence; and the main thing is not study but action; and whoever increases words brings sin.",
+    "evidence": "כָּל יָמַי גָּדַלְתִּי בֵין הַחֲכָמִים, וְלֹא מָצָאתִי לַגּוּף טוֹב אֶלָּא שְׁתִיקָה. וְלֹא הַמִּדְרָשׁ הוּא הָעִקָּר, אֶלָּא הַמַּעֲשֶׂה. וְכָל הַמַּרְבֶּה דְבָרִים, מֵבִיא חֵטְא"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "To whom does Bartenura apply 'I found nothing better for the body than silence'?",
+    "a": "To one who hears his disgrace (is insulted) and remains silent.",
+    "evidence": "מִי שֶׁשּׁוֹמֵעַ חֶרְפָּתוֹ וְשׁוֹתֵק"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, why is action — not study — the main thing, even regarding Torah teaching?",
+    "a": "Even for midrash, exposition and discussion of Torah — than which there is no greater measure — the main receiving of reward is for the action; and one who teaches but does not practice would have been better off had he been silent and not taught.",
+    "evidence": "אֵין עִקַּר קִבּוּל הַשָּׂכָר אֶלָּא בִּשְׁבִיל הַמַּעֲשֶׂה, וְהַדּוֹרֵשׁ וְאֵינוֹ מְקַיֵּם, נוֹחַ לוֹ אִם הָיָה שׁוֹתֵק וְלֹא הָיָה דּוֹרֵשׁ"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Which example does Bartenura give of increasing words bringing sin?",
+    "a": "Chava increased words: she said, 'God said: Do not eat from it and do not touch it,' adding touching, which she had not been forbidden. The snake pushed her until she touched it and said to her, 'Just as there is no death for touching, so there is no death for eating' — and through this she came to sin, and ate from the fruit.",
+    "evidence": "שֶׁכֵּן מָצִינוּ בְּחַוָּה שֶׁהִרְבְּתָה דְּבָרִים, וְאָמְרָה, אָמַר אֱלֹהִים לֹא תֹאכְלוּ מִמֶּנּוּ וְלֹא תִגְעוּ בּוֹ, וְהוֹסִיפָה נְגִיעָה שֶׁלֹּא נֶאֶסְרָה בָּהּ, וּדְחָפָהּ נָחָשׁ עַד שֶׁנָּגְעָה בּוֹ, וְאָמַר לָהּ, כְּשֵׁם שֶׁאֵין מִיתָה בִּנְגִיעָה כָּךְ אֵין מִיתָה בָּאֲכִילָה, וּמִתּוֹךְ כָּךְ בָּאָת לִידֵי חֵטְא, שֶׁאָכְלָה מִן הַפְּרִי"
+   }
+  ],
+  "18": [
+   {
+    "tag": "Mishnah",
+    "q": "On which three things does the world stand, according to Rabban Shimon ben Gamliel, and which verse does he cite?",
+    "a": "On judgment (הדין), on truth (האמת), and on peace (השלום) — as it is said (Zechariah 8): 'Truth and judgment of peace shall you judge in your gates.'",
+    "evidence": "עַל שְׁלשָׁה דְבָרִים הָעוֹלָם עוֹמֵד, עַל הַדִּין וְעַל הָאֱמֶת וְעַל הַשָּׁלוֹם, שֶׁנֶּאֱמַר (זכריה ח) אֱמֶת וּמִשְׁפַּט שָׁלוֹם שִׁפְטוּ בְּשַׁעֲרֵיכֶם"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "How does Bartenura explain 'the world stands' in this Mishnah, and how does it differ from the earlier Mishnah (1:2)?",
+    "a": "It means that the settlement of people is sustained — this is not like 'the world stands' stated above (by Shimon HaTzaddik).",
+    "evidence": "יִשּׁוּבָן שֶׁל בְּנֵי אָדָם מִתְקַיֵּם. אֵין זֶה כְּמוֹ הָעוֹלָם עוֹמֵד דִּלְעֵיל"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does 'on judgment' mean, according to Bartenura?",
+    "a": "To acquit the innocent and to convict the guilty.",
+    "evidence": "לְזַכּוֹת אֶת הַזַּכַּאי וּלְחַיֵּב אֶת הַחַיָּב"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does 'on truth' mean, according to Bartenura?",
+    "a": "That a man should not lie to his fellow.",
+    "evidence": "שֶׁלֹּא יְשַׁקְּרוּ אִישׁ בַּעֲמִיתוֹ"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does 'on peace' mean, according to Bartenura?",
+    "a": "Peace between kingdoms, and between a man and his fellow.",
+    "evidence": "בֵּין הַמַּלְכֻיּוֹת, וּבֵין אָדָם לַחֲבֵרוֹ"
+   }
+  ]
+ }
+}

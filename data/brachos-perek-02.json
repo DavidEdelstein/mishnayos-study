@@ -1,0 +1,251 @@
+{
+ "perek": 2,
+ "mishnayos": {
+  "1": [
+   {
+    "tag": "Mishnah",
+    "q": "One was reading the שְׁמַע section in the Torah and the time for שְׁמַע arrived — did he fulfil the מִצְוָה?",
+    "a": "If he directed his heart (כִּוֵּן לִבּוֹ) — יָצָא, he fulfilled it. If not — he did not fulfil it.",
+    "evidence": "אם כון לבו יצא"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does “if he directed his heart” mean?",
+    "a": "He intended to fulfil the obligation — we hold that mitzvos need kavana (מצות צריכות כוונה). The other reading Bartenura records is reading as properly pronounced and according to halacha, excluding one reading to correct the text.",
+    "evidence": "לדברי האומר מצות צריכות כונה צריך לפרש אם כון לבו שיהא מתכון לצאת ידי חובתו והאומר מצות אין צריכות כונה מפרש אם כון לבו לקרות כנקודתן וכהלכתן לאפוקי קורא להגיה שאינו קורא התבות כנקודתן אלא קורא ככתיבתן כדי להבין בחסרות ויתרות דבקריאה כזו לא יצא ואנן קימא לן כמאן דאמר מצות צריכות כונה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "According to רַבִּי מֵאִיר, what may one do between the paragraphs (בַּפְּרָקִים)?",
+    "a": "One may greet (שׁוֹאֵל) out of respect (מִפְּנֵי הַכָּבוֹד — for example, his father or his teacher, or one greater than him in wisdom) and respond (מֵשִׁיב).",
+    "evidence": "בפרקים שואל מפני הכבוד ומשיב"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "According to רַבִּי מֵאִיר, what may one do in the middle of a paragraph (בָּאֶמְצַע)?",
+    "a": "One may greet out of fear (מִפְּנֵי הַיִּרְאָה — of a person he fears, lest he kill him) and respond.",
+    "evidence": "ובאמצע שואל מפני היראה ומשיב"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "According to רַבִּי יְהוּדָה, what may one do in the middle of a paragraph?",
+    "a": "Greet out of fear (מִפְּנֵי הַיִּרְאָה — of a person he fears, lest he kill him) and respond out of respect (מִפְּנֵי הַכָּבוֹד — for example, his father or his teacher, or one greater than him in wisdom).",
+    "evidence": "באמצע שואל מפני היראה ומשיב מפני הכבוד"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "According to רַבִּי יְהוּדָה, what may one do between the paragraphs?",
+    "a": "Greet out of respect (for example, his father or his teacher, or one greater than him in wisdom), and return a greeting (מֵשִׁיב שָׁלוֹם) to anyone (לְכָל אָדָם — that is, if he greeted you first.",
+    "evidence": "בפרקים שואל מפני הכבוד ומשיב שלום לכל אדם"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, which opinion is followed about interrupting Shema to greet?",
+    "a": "רַבִּי יְהוּדָה — והלכה כרבי יהודה.",
+    "evidence": "והלכה כרבי יהודה"
+   }
+  ],
+  "2": [
+   {
+    "tag": "Mishnah",
+    "q": "What are the breaks “between the paragraphs” (בֵּין הַפְּרָקִים)?",
+    "a": "Between the 1st and 2nd בְּרָכָה; between the 2nd בְּרָכָה and שְׁמַע; between שְׁמַע and וְהָיָה אִם שָׁמֹעַ; between וְהָיָה אִם שָׁמֹעַ and וַיֹּאמֶר; between וַיֹּאמֶר and אֱמֶת וְיַצִּיב.",
+    "evidence": "אלו הן בין הפרקים בין ברכה ראשונה לשניה בין שניה לשמע ובין שמע לוהיה אם שמע בין והיה אם שמע לויאמר בין ויאמר לאמת ויציב"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבִּי יְהוּדָה say about the break between וַיֹּאמֶר and אֱמֶת וְיַצִּיב?",
+    "a": "לֹא יַפְסִיק — one may not interrupt there at all.",
+    "evidence": "בין ויאמר לאמת ויציב לא יפסיק"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, is it the halacha that one may not interrupt between וַיֹּאמֶר and אֱמֶת וְיַצִּיב, and why?",
+    "a": "Yes — “and so is the halacha” (וכן הלכה), because “וַה׳ אֱלֹהִים אֱמֶת” (Jeremiah 10:10), so one does not interrupt between “אֲנִי ה׳ אֱלֹהֵיכֶם” and “אֱמֶת”.",
+    "evidence": "דכתיב וה אלהים אמת ירמיה י הלכך אין מפסיקין בין אני ה אלהיכם לאמת וכן הלכה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Why does שְׁמַע come before וְהָיָה אִם שָׁמֹעַ, according to רַבִּי יְהוֹשֻׁעַ בֶּן קָרְחָה?",
+    "a": "So that one first accepts עֹל מַלְכוּת שָׁמַיִם (the yoke of Heaven's kingship) and afterward accepts עֹל מִצְוֹת (the yoke of the מִצְוֹת).",
+    "evidence": "כדי שיקבל עליו על מלכות שמים תחלה ואחר כך יקבל עליו על מצות"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Why does וְהָיָה אִם שָׁמֹעַ come before וַיֹּאמֶר?",
+    "a": "Because וְהָיָה אִם שָׁמֹעַ applies by day and by night, while וַיֹּאמֶר (צִיצִית) applies only by day.",
+    "evidence": "שוהיה אם שמע נוהג ביום ובלילה ויאמר אינו נוהג אלא ביום"
+   }
+  ],
+  "3": [
+   {
+    "tag": "Mishnah",
+    "q": "One recited שְׁמַע but not loud enough for his own ears (לֹא הִשְׁמִיעַ לְאָזְנוֹ) — did he fulfil it?",
+    "a": "Tanna Kamma: יָצָא, he fulfilled it. רַבִּי יוֹסֵי: לֹא יָצָא, he did not.",
+    "evidence": "הקורא את שמע ולא השמיע לאזנו יצא רבי יוסי אומר לא יצא"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, which opinion is followed for one who recited Shema without hearing his own ears?",
+    "a": "The Tanna Kamma — יָצָא (והלכה כתנא קמא). The Tanna Kamma holds “שְׁמַע” is recited in any language one hears.",
+    "evidence": "ותנא קמא סבר שמע בכל לשון שאתה שומע והלכה כתנא קמא"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "One recited שְׁמַע without being careful with its letters (לֹא דִקְדֵּק בְּאוֹתִיּוֹתֶיהָ) — what is the ruling?",
+    "a": "רַבִּי יוֹסֵי says: יָצָא. רַבִּי יְהוּדָה says: לֹא יָצָא.",
+    "evidence": "קרא ולא דקדק באותיותיה רבי יוסי אומר יצא רבי יהודה אומר לא יצא"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, which opinion is followed for one who was not careful with the letters?",
+    "a": "רַבִּי יוֹסֵי — יָצָא (והלכה כרבי יוסי).",
+    "evidence": "והלכה כרבי יוסי"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "One recited שְׁמַע out of order (לְמַפְרֵעַ) — did he fulfil it?",
+    "a": "No — הַקּוֹרֵא לְמַפְרֵעַ לֹא יָצָא.",
+    "evidence": "הקורא למפרע לא יצא"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "If one swapped whole parshiyos of Shema — וַיֹּאמֶר before וְהָיָה אִם שָׁמֹעַ, or וְהָיָה אִם שָׁמֹעַ before שְׁמַע — did he fulfil it?",
+    "a": "Yes — יָצָא. That is not counted as למפרע, since the parshiyos are not arranged one after the other in the Torah. למפרע means putting a later verse before an earlier one within a parsha.",
+    "evidence": "ומיהו אם הקדים פרשת ויאמר לפרשת והיה אם שמע ופרשת והיה אם שמע לשמע נראה דאין זה חשוב למפרע ויצא שהרי אינן סדורות זו לאחר זו בתורה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "One recited שְׁמַע and made a mistake — what does he do?",
+    "a": "יַחֲזֹר לְמָקוֹם שֶׁטָּעָה — he goes back to the place where he erred.",
+    "evidence": "קרא וטעה יחזר למקום שטעה"
+   }
+  ],
+  "4": [
+   {
+    "tag": "Mishnah",
+    "q": "Where may craftsmen (אֻמָּנִין) recite קְרִיאַת שְׁמַע while at work?",
+    "a": "On top of the tree (בְּרֹאשׁ הָאִילָן) or on top of the course of stones (בְּרֹאשׁ הַנִּדְבָּךְ) they are building.",
+    "evidence": "האמנין קורין בראש האילן או בראש הנדבך"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "May they also say תְּפִלָּה up there?",
+    "a": "No — this is something they may not do for תְּפִלָּה.",
+    "evidence": "מה שאינן רשאין לעשות כן בתפלה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What is a נִדְבָּךְ?",
+    "a": "A row/course of stones in a wall that is being built.",
+    "evidence": "שורה של בנין אבנים",
+    "gloss": true
+   }
+  ],
+  "5": [
+   {
+    "tag": "Mishnah",
+    "q": "Who is exempt from קְרִיאַת שְׁמַע on the first night of his marriage, and for how long?",
+    "a": "A חָתָן — from the first night until מוֹצָאֵי שַׁבָּת.",
+    "evidence": "חתן פטור מקריאת שמע בלילה הראשון עד מוצאי שבת"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why is a חָתָן exempt on the first night?",
+    "a": "Because he is preoccupied (טָרִיד) — he married a virgin (בתולה) and is preoccupied, fearing he may not find her a virgin; a preoccupation with a mitzvah exempts, as “וּבְלֶכְתְּךָ בַּדֶּרֶךְ” obligates only one's own going.",
+    "evidence": "משום דטריד שמא לא ימצאנה בתולה ואני שמעתי שמתירא שמא יעשה כרות שפכה בבעילתו וטרדא דמצוה היא ורחמנא אמר ובלכתך בדרך בלכת דידך הוא דמחיבת הא דמצוה פטירת"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What is the condition for the חָתָן’s exemption?",
+    "a": "אִם לֹא עָשָׂה מַעֲשֶׂה — as long as he has not yet consummated the marriage. Bartenura limits it: the exemption ends at מוצאי שבת — four nights — even if he has not done the act, because by then he is no longer preoccupied.",
+    "evidence": "אם לא בעל עד מוצאי שבת שהם ארבעה לילות טריד ומשם ואילך לבו גס בה ותו לא טריד ואף על פי שלא עשה מעשה חיב בקריאת שמע",
+    "gloss": true
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What did רַבָּן גַּמְלִיאֵל do on his wedding night, and what did his students ask?",
+    "a": "He recited שְׁמַע on the first night. They asked: didn't you teach us that a חָתָן is exempt on the first night?",
+    "evidence": "שקרא בלילה הראשון שנשא אמרו לו תלמידיו לא למדתנו רבנו שחתן פטור מקריאת שמע בלילה הראשון"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What did רַבָּן גַּמְלִיאֵל answer?",
+    "a": "אֵינִי שׁוֹמֵעַ לָכֶם לְבַטֵּל מִמֶּנִּי מַלְכוּת שָׁמַיִם אֲפִלּוּ שָׁעָה אַחַת — I will not listen to you to remove מַלְכוּת שָׁמַיִם from myself even for one moment.",
+    "evidence": "איני שומע לכם לבטל ממני מלכות שמים אפלו שעה אחת"
+   }
+  ],
+  "6": [
+   {
+    "tag": "Mishnah",
+    "q": "What did רַבָּן גַּמְלִיאֵל do on the first night after his wife died?",
+    "a": "He bathed (רָחַץ).",
+    "evidence": "רחץ לילה הראשון שמתה אשתו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What did his students object?",
+    "a": "Didn't you teach us that an אָבֵל (mourner) is forbidden to bathe?",
+    "evidence": "אמרו לו תלמידיו לא למדתנו רבנו שאבל אסור לרחץ"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What did רַבָּן גַּמְלִיאֵל answer?",
+    "a": "אֵינִי כִשְׁאָר כָּל אָדָם, אִסְטְנִיס אָנִי — I am not like other people; I am delicate (אִסְטְנִיס).",
+    "evidence": "איני כשאר כל אדם אסטניס אני"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does אִסְטְנִיס mean, and why did his bath not break his own teaching?",
+    "a": "Cold and chilly (לשון צנה) — there was pain for him if he did not wash; and the only bathing forbidden to a mourner is bathing for pleasure (רחיצה של תענוג).",
+    "evidence": "קר ומצנן לשון צנה ואיכא צערא אם לא היה רוחץ ואין אסור בימי אבלו אלא רחיצה של תענוג"
+   }
+  ],
+  "7": [
+   {
+    "tag": "Mishnah",
+    "q": "What did רַבָּן גַּמְלִיאֵל do when his slave טָבִי died?",
+    "a": "He accepted condolences (קִבֵּל עָלָיו תַּנְחוּמִין) for him.",
+    "evidence": "וכשמת טבי עבדו קבל עליו תנחומין"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What did his students say?",
+    "a": "Didn't you teach us that one does not accept condolences for slaves (אֵין מְקַבְּלִין תַּנְחוּמִין עַל הָעֲבָדִים)?",
+    "evidence": "אמרו לו תלמידיו לא למדתנו רבנו שאין מקבלין תנחומין על העבדים"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What did רַבָּן גַּמְלִיאֵל answer?",
+    "a": "אֵין טָבִי עַבְדִּי כִּשְׁאָר כָּל הָעֲבָדִים, כָּשֵׁר הָיָה — Tavi was not like other slaves; he was upright (כָּשֵׁר).",
+    "evidence": "אין טבי עבדי כשאר כל העבדים כשר היה"
+   }
+  ],
+  "8": [
+   {
+    "tag": "Mishnah",
+    "q": "If a חָתָן wants to recite שְׁמַע on the first night, may he?",
+    "a": "Yes — אִם רָצָה לִקְרוֹת... קוֹרֵא (first opinion).",
+    "evidence": "חתן אם רצה לקרות קריאת שמע לילה הראשון קורא"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל say?",
+    "a": "לֹא כָל הָרוֹצֶה לִטֹּל אֶת הַשֵּׁם יִטֹּל — not everyone who wants to take the ‘name’ may take it.",
+    "evidence": "רבן שמעון בן גמליאל אומר לא כל הרוצה לטל את השם יטל"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל’s statement mean for the חָתָן?",
+    "a": "Unless he has been established as a sage and abstinent in other matters, it is nothing but pride (גַּאֲוָה) — he shows himself as one who can direct his heart. So (in his view) a regular חָתָן should not choose to recite שְׁמַע on the first night.",
+    "evidence": "אם לא החזק חכם ופרוש בשאר דברים אין זה אלא גאוה שמראה בעצמו שיכול לכון לבו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, is the halacha like רַבָּן שִׁמְעוֹן בֶּן גַּמְלִיאֵל, and what do some rabbis say nowadays?",
+    "a": "No — “the halacha is not like Rabban Shimon ben Gamliel”, so the first opinion stands. And some rabbis say nowadays anyone may recite on the first night, since in these generations people do not direct their hearts so much on other days either, and not reciting would look like greater haughtiness.",
+    "evidence": "ואין הלכה כרבן שמעון בן גמליאל וחזינן לקצת מרבותינו דאמרי דהאידנא כל אדם יקרא קריאת שמע בלילה הראשון"
+   }
+  ]
+ }
+}

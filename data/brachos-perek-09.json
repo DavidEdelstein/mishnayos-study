@@ -1,0 +1,285 @@
+{
+ "perek": 9,
+ "mishnayos": {
+  "1": [
+   {
+    "tag": "Mishnah",
+    "q": "One who sees a place where miracles were done for Yisrael — what does he say?",
+    "a": "בָּרוּךְ שֶׁעָשָׂה נִסִּים לַאֲבוֹתֵינוּ בַּמָּקוֹם הַזֶּה.",
+    "evidence": "הרואה מקום שנעשו בו נסים לישראל אומר ברוך שעשה נסים לאבותינו במקום הזה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "One who sees a place from which עֲבוֹדָה זָרָה was uprooted — what does he say?",
+    "a": "בָּרוּךְ שֶׁעָקַר עֲבוֹדָה זָרָה מֵאַרְצֵנוּ.",
+    "evidence": "מקום שנעקרה ממנו עבודה זרה אומר ברוך שעקר עבודה זרה מארצנו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "The beracha שֶׁעָשָׂה נִסִּים is said over a place where miracles were done for whom?",
+    "a": "For יִשְׂרָאֵל (the Jewish people).",
+    "evidence": "שנעשו בו נסים לישראל"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what are examples of a place where miracles were done for Yisrael?",
+    "a": "The crossings of the יַם סוּף, the streams of אַרְנוֹן, the crossings of the יַרְדֵּן, and the stone on which Moshe sat when he made war with עֲמָלֵק, and the like.",
+    "evidence": "כגון מעברות ים סוף ונחלי ארנון ומעברות הירדן ואבן שישב עליה משה עליו השלום כשעשה מלחמה בעמלק"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what does one say at a place where a miracle was done for him personally, and what do his son and grandson say?",
+    "a": "He himself says בָּרוּךְ שֶׁעָשָׂה לִי נֵס בַּמָּקוֹם הַזֶּה; his son and grandson say בָּרוּךְ שֶׁעָשָׂה נֵס לַאֲבוֹתַי בַּמָּקוֹם הַזֶּה.",
+    "evidence": "הרואה מקום שנעשה לו בו נס איהו חיב לברוכי ברוך שעשה לי נס במקום הזה ובנו ובן בנו חיבים לברך ברוך שעשה נס לאבותי במקום הזה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what must all the berachos of this Mishnah include?",
+    "a": "הַזְכָּרַת שֵׁם וּמַלְכוּת — mention of Hashem's Name and His kingship; a beracha without mention of the Name and kingship is not a beracha.",
+    "evidence": "וכל הני ברכות דמתניתין בעו הזכרת שם ומלכות דכל ברכה שאין בה הזכרת השם ומלכות אינה ברכה"
+   }
+  ],
+  "2": [
+   {
+    "tag": "Mishnah",
+    "q": "What does one say on זִיקִין, זְוָעוֹת (earthquakes), lightning, thunder, and storm winds?",
+    "a": "בָּרוּךְ שֶׁכֹּחוֹ וּגְבוּרָתוֹ מָלֵא עוֹלָם.",
+    "evidence": "על הזיקין ועל הזועות ועל הברקים ועל הרעמים ועל הרוחות אומר ברוך שכחו וגבורתו מלא עולם"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does one say on mountains, hills, seas, rivers and deserts?",
+    "a": "בָּרוּךְ עוֹשֵׂה מַעֲשֵׂה בְרֵאשִׁית.",
+    "evidence": "על ההרים ועל הגבעות ועל הימים ועל הנהרות ועל המדברות אומר ברוך עושה מעשה בראשית"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבִּי יְהוּדָה say about seeing the יָם הַגָּדוֹל?",
+    "a": "One says בָּרוּךְ שֶׁעָשָׂה אֶת הַיָּם הַגָּדוֹל — when he sees it only at intervals (לִפְרָקִים).",
+    "evidence": "רבי יהודה אומר הרואה את הים הגדול אומר ברוך שעשה את הים הגדול בזמן שרואה אותו לפרקים"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does one say on rain and on good news?",
+    "a": "בָּרוּךְ הַטּוֹב וְהַמֵּטִיב.",
+    "evidence": "על הגשמים ועל הבשורות הטובות אומר ברוך הטוב והמטיב"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does one say on bad news (שְׁמוּעוֹת רָעוֹת)?",
+    "a": "בָּרוּךְ דַּיַּן הָאֱמֶת.",
+    "evidence": "ועל שמועות רעות אומר ברוך דין האמת"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what are זִיקִין?",
+    "a": "A star that appears as if it opens the firmament and shoots like an arrow from place to place; or, another explanation, a star that appears to have a long tail.",
+    "evidence": "כוכב הנראה כמו שפותח הרקיע ויורה כחץ ממקום למקום אי נמי כוכב שנראה כמו שיש לו זנב ארך"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what is הַיָּם הַגָּדוֹל?",
+    "a": "The יַם אוֹקְיָנוּס (the ocean) that surrounds the world.",
+    "evidence": "ים אוקינוס שמקיף העולם"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what does לִפְרָקִים (at intervals) mean here?",
+    "a": "Once every thirty days.",
+    "evidence": "משלשים יום לשלשים יום"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, may one say שֶׁכֹּחוֹ מָלֵא עוֹלָם over mountains, and what may one say over lightning and thunder?",
+    "a": "Over lightning and thunder one may say either beracha — if he wishes, בָּרוּךְ עוֹשֵׂה מַעֲשֵׂה בְרֵאשִׁית, for all of these are acts of creation. But over mountains and hills one says עוֹשֵׂה מַעֲשֵׂה בְרֵאשִׁית specifically — not שֶׁכֹּחוֹ מָלֵא עוֹלָם — because they are not seen throughout most of the world; each is seen only in its own place.",
+    "evidence": "אבל על ההרים ועל הגבעות וכו אומר עושה מעשה בראשית דוקא דלא מצי לברוכי עליהו שכחו מלא עולם שאינן נראים ברב העולם אלא כל אחד ואחד במקומו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, when is הַטּוֹב וְהַמֵּטִיב said over rain, and what does one with no land say?",
+    "a": "הַטּוֹב וְהַמֵּטִיב is said when he has land in partnership with others — הטוב, good for himself, והמטיב, and doing good to others. If he has no land at all, he says מוֹדִים אֲנַחְנוּ לָךְ ה' אֱלֹהֵינוּ עַל כָּל טִפָּה וְטִפָּה שֶׁהוֹרַדְתָּ לָנוּ.",
+    "evidence": "והוא דאית ליה ארעא בשתפות עם אחריני דהכי משמע הטוב והמטיב הטוב לדידיה והמטיב לאחריני אבל כי לית ליה ארעא כלל אומר מודים אנחנו לך ה אלהינו על כל טפה וטפה שהורדת לנו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what does one say over rain if the land is his alone?",
+    "a": "He says שֶׁהֶחֱיָנוּ.",
+    "evidence": "ואם יש לו קרקע לבדו מברך שהחינו"
+   }
+  ],
+  "3": [
+   {
+    "tag": "Mishnah",
+    "q": "One built a new house or bought new vessels — what does he say?",
+    "a": "בָּרוּךְ שֶׁהֶחֱיָנוּ.",
+    "evidence": "בנה בית חדש וקנה כלים חדשים אומר ברוך שהחינו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "How does one bless on bad and on good?",
+    "a": "מְבָרֵךְ עַל הָרָעָה מֵעֵין הַטּוֹבָה, וְעַל הַטּוֹבָה מֵעֵין הָרָעָה — one blesses on the bad similar to the good, and on the good similar to the bad.",
+    "evidence": "מברך על הרעה מעין הטובה ועל הטובה מעין הרעה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What is צוֹעֵק לְשֶׁעָבַר (crying out about the past)?",
+    "a": "הֲרֵי זוֹ תְּפִלַּת שָׁוְא — it is a prayer in vain.",
+    "evidence": "הצועק לשעבר הרי זו תפלת שוא"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What is the Mishnah's example with a pregnant wife?",
+    "a": "Praying 'may it be Your will that my wife give birth to a boy' — it is תְּפִלַּת שָׁוְא.",
+    "evidence": "היתה אשתו מעברת ואמר יהי רצון שתלד אשתי זכר הרי זו תפלת שוא"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What is the Mishnah's example of one coming home on the road?",
+    "a": "He heard screaming in the city and prayed 'may it be Your will that it isn't my household' — it is תְּפִלַּת שָׁוְא.",
+    "evidence": "היה בא בדרך ושמע קול צוחה בעיר ואמר יהי רצון שלא יהיו אלו בני ביתי הרי זו תפלת שוא"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, one who bought new vessels and already has similar ones — does he say שֶׁהֶחֱיָנוּ?",
+    "a": "Yes — whether he has similar ones or does not have similar ones, he says שֶׁהֶחֱיָנוּ.",
+    "evidence": "בין יש לו כיוצא בהן בין אין לו כיוצא בהן מברך שהחינו"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what is an example of blessing on the bad מֵעֵין הַטּוֹבָה?",
+    "a": "Waters rose over his land and flooded his crop of that year — even though the waters soaked the face of the earth and his field will be improved for the coming years, right now it is bad, and he says דַּיַּן הָאֱמֶת.",
+    "evidence": "כגון שצפו מים על ארצו ושטפו תבואתו של שנה זו אף על פי שרוו המים פני האדמה ונעשית שדהו משבחת לשנים הבאות השתא מיהא רעה היא ומברך דין האמת"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what is an example of blessing on the good מֵעֵין הָרָעָה?",
+    "a": "One who found a found object — even though it carries bad, for if the king hears of it he will beat him with blows and suffering and take it from him, right now it is good, and he says הַטּוֹב וְהַמֵּטִיב.",
+    "evidence": "כגון דאשכח מציאה אף על גב דרעה היא דאי שמע בה מלכא חובטו במכות ויסורין ושקיל לה מניה השתא מיהא טובה היא ומברך הטוב והמטיב"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, why is crying out over the past a תְּפִלַּת שָׁוְא?",
+    "a": "Because he is praying about what has already happened — what was, was (מַאי דַּהֲוָה הֲוָה).",
+    "evidence": "המתפלל על מה שכבר היה הרי זו תפלת שוא דמאי דהוה הוה"
+   }
+  ],
+  "4": [
+   {
+    "tag": "Mishnah",
+    "q": "How many prayers does one say when entering a כְּרַךְ (large city), according to the first opinion?",
+    "a": "Two — one when entering and one when leaving.",
+    "evidence": "הנכנס לכרך מתפלל שתים אחת בכניסתו ואחת ביציאתו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does בֶּן עַזַּאי say?",
+    "a": "Four — two when entering and two when leaving.",
+    "evidence": "בן עזאי אומר ארבע שתים בכניסתו ושתים ביציאתו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "According to בֶּן עַזַּאי, what are the extra prayers?",
+    "a": "He gives thanks for the past (נוֹתֵן הוֹדָאָה לְשֶׁעָבַר) and cries out for the future (צוֹעֵק לֶעָתִיד לָבֹא).",
+    "evidence": "ונותן הודאה לשעבר וצועק לעתיד לבא"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what are בֶּן עַזַּאי's four prayers for one entering a city?",
+    "a": "On entering: 'that You bring me into this city in peace'; once he has entered, he gives thanks: 'I give thanks before You that You brought me into this city in peace' — these are the two at his entrance. When he wishes to leave: 'that You take me out of this city in peace'; after he has left, he gives thanks: 'I give thanks before You that You took me out of this city in peace.'",
+    "evidence": "בכניסתו אומר שתכניסני לכרך זה לשלום נכנס אומר מודה אני לפניך שהכנסתני לכרך זה לשלום הרי זה שתים בכניסתו בקש לצאת אומר שתוציאני מכרך זה לשלום לאחר שיצא אומר מודה אני לפניך שהוצאתני מכרך זה לשלום"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, why does he both give thanks and pray?",
+    "a": "Because a person must give thanks to his Creator for the good that has passed over him, and pray about the future, that good should come to him.",
+    "evidence": "מפני שצריך שיתן אדם הודאה לבוראו על מה שעבר עליו מן הטוב ויתפלל על העתיד שתבא לו טובה"
+   }
+  ],
+  "5": [
+   {
+    "tag": "Mishnah",
+    "q": "What is one obligated to do for the bad, and what is the source?",
+    "a": "חַיָּב אָדָם לְבָרֵךְ עַל הָרָעָה כְּשֵׁם שֶׁהוּא מְבָרֵךְ עַל הַטּוֹבָה — from וְאָהַבְתָּ אֵת ה' אֱלֹהֶיךָ.",
+    "evidence": "חיב אדם לברך על הרעה כשם שהוא מברך על הטובה שנאמר דברים ו ואהבת את יי אלהיך בכל לבבך ובכל נפשך ובכל מאדך"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does בְּכָל לְבָבְךָ mean?",
+    "a": "With both your inclinations — the יֵצֶר טוֹב and the יֵצֶר רָע.",
+    "evidence": "בכל לבבך בשני יצריך ביצר טוב וביצר רע"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What do בְּכָל נַפְשְׁךָ and בְּכָל מְאֹדֶךָ mean?",
+    "a": "נַפְשְׁךָ: even if He takes your soul. מְאֹדֶךָ: with all your money; alternatively, for every measure (מִדָּה) He metes out to you, thank Him very much (בִּמְאֹד מְאֹד).",
+    "evidence": "ובכל נפשך אפלו הוא נוטל את נפשך ובכל מאדך בכל ממונך דבר אחר בכל מאדך בכל מדה ומדה שהוא מודד לך הוי מודה לו במאד מאד"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What may one not do opposite שַׁעַר הַמִּזְרָח (the eastern gate)?",
+    "a": "One may not act lightly (לֹא יָקֵל אָדָם אֶת רֹאשׁוֹ) opposite it, because it is aligned opposite בֵּית קָדְשֵׁי הַקָּדָשִׁים.",
+    "evidence": "לא יקל אדם את ראשו כנגד שער המזרח שהוא מכון כנגד בית קדשי הקדשים"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "With what may one not enter הַר הַבַּיִת, and what may one not do there?",
+    "a": "He may not enter with his staff, his shoes, his money belt (פֻּנְדָּתוֹ), or the dust on his feet; he may not make it a shortcut (קַפַּנְדַּרְיָא); and spitting is forbidden all the more so (מִקַּל וָחֹמֶר).",
+    "evidence": "לא יכנס להר הבית במקלו ובמנעלו ובפנדתו ובאבק שעל רגליו ולא יעשנו קפנדריא ורקיקה מקל וחמר"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What did they institute about the closing of berachos in the מִקְדָּשׁ after the מִינִין corrupted?",
+    "a": "Originally the closings in the מִקְדָּשׁ were said with מִן הָעוֹלָם; after the מִינִין corrupted and said there is only one world, they instituted saying מִן הָעוֹלָם וְעַד הָעוֹלָם.",
+    "evidence": "כל חותמי ברכות שהיו במקדש היו אומרים מן העולם משקלקלו המינין ואמרו אין עולם אלא אחד התקינו שיהו אומרים מן העולם ועד העולם"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What did they institute about greeting one's fellow, and what is בֹּעַז's proof?",
+    "a": "They instituted that a person greet his fellow with Hashem's Name — as בֹּעַז came from בֵּית לֶחֶם and said to the harvesters יְיָ עִמָּכֶם, and they said to him יְבָרֶכְךָ יְיָ.",
+    "evidence": "והתקינו שיהא אדם שואל את שלום חברו בשם"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, how must one say דַּיַּן הָאֱמֶת over the bad?",
+    "a": "With joy and a good heart (בְּשִׂמְחָה וּבְלֵב טוֹב), just as one says הַטּוֹב וְהַמֵּטִיב over the good with joy.",
+    "evidence": "כשמברך דין האמת על הרעה חיב לברך בשמחה ובלב טוב כשם שמברך בשמחה הטוב והמטיב על הטובה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what is the פּוּנְדָּה (money belt)?",
+    "a": "A hollow belt in which money is placed. (Another explanation: a garment worn on the skin to absorb sweat.)",
+    "evidence": "אזור חלול שנותנים בו מעות"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what is making הַר הַבַּיִת a קַפַּנְדַּרְיָא?",
+    "a": "Entering through one entrance and leaving through the entrance opposite it, in order to shorten his walk through there.",
+    "evidence": "לכנס בפתח זה ולצאת בפתח שכנגדו כדי לקצר הלוכו דרך שם"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, from what is the קַל וָחֹמֶר for spitting learned?",
+    "a": "From the shoe: a shoe, which is not a way of disgrace, is nevertheless forbidden; spitting, which is a way of disgrace — all the more so.",
+    "evidence": "ממנעל ומה מנעל שאינו דרך בזיון אסור רקיקה שהיא דרך בזיון לא כל שכן"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, who instituted saying מִן הָעוֹלָם וְעַד הָעוֹלָם, and why?",
+    "a": "Ezra and his beis din instituted it — to say that there are two worlds, this world and the world to come, to remove from the hearts of the מִינִין who deny the resurrection of the dead.",
+    "evidence": "התקינו עזרא ובית דינו שיהו אומרים מן העולם ועד העולם לומר ששני עולמות יש העולם הזה והעולם הבא להוציא מלב המינים שכופרים בתחית המתים"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, what did those present answer after a beracha in the מִקְדָּשׁ?",
+    "a": "בָּרוּךְ שֵׁם כְּבוֹד מַלְכוּתוֹ לְעוֹלָם וָעֶד — they did not answer אָמֵן after each beracha in the מִקְדָּשׁ.",
+    "evidence": "והעונין אומרים ברוך שם כבוד מלכותו לעולם ועד שאין עונין אמן אחר כל ברכה שבמקדש"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, how does רַבִּי נָתָן read the words הֵפֵרוּ תוֹרָתֶךָ?",
+    "a": "Sometimes words of Torah are set aside in order to act for Hashem — even one who intends to greet his fellow, and that is Hashem's will, may set aside a thing that appears forbidden.",
+    "evidence": "פעמים שמבטלים דברי תורה כדי לעשות לה"
+   }
+  ]
+ }
+}

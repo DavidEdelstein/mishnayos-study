@@ -1,0 +1,235 @@
+{
+ "perek": 4,
+ "mishnayos": {
+  "1": [
+   {
+    "tag": "Mishnah",
+    "q": "Until when may one daven תְּפִלַּת הַשַּׁחַר?",
+    "a": "Until חֲצוֹת (midday). רַבִּי יְהוּדָה says: until four hours (אַרְבַּע שָׁעוֹת).",
+    "evidence": "תפלת השחר עד חצות רבי יהודה אומר עד ארבע שעות"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, which opinions are followed for shacharis and for mussaf?",
+    "a": "Shacharis — Rabbi Yehuda, until four hours (the end of the fourth hour, a third of the day). Mussaf — the Chachamim, all day; one who delays past seven hours has fulfilled it but is called a poshea.",
+    "evidence": "והלכה כרבי יהודה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is פְּלַג הַמִּנְחָה?",
+    "a": "Mincha ketana runs from nine-and-a-half hours until night (two and a half hours); plag hamincha is half of that — the last one-and-a-quarter hours before nightfall.",
+    "evidence": "זמן מנחה קטנה הוא מתשע שעות ומחצה עד הלילה שהם שתי שעות ומחצה נמצא פלג המנחה שהוא חצי שעור זה שעה ורביע"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Until when may one daven תְּפִלַּת הַמִּנְחָה?",
+    "a": "Until evening (הָעֶרֶב). רַבִּי יְהוּדָה says: until פְּלַג הַמִּנְחָה.",
+    "evidence": "תפלת המנחה עד הערב רבי יהודה אומר עד פלג המנחה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is the halacha for mincha — until evening or until plag hamincha?",
+    "a": "Either practice stands — one who acts like this one has acted, and one who acts like that one has acted. But one who davens mincha until evening may not daven maariv in that time; one who follows Rabbi Yehuda may daven maariv from plag hamincha on.",
+    "evidence": "ופסק ההלכה בזה דעבד כמר עבד ודעבד כמר עבד"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What is the time for תְּפִלַּת הָעֶרֶב?",
+    "a": "אֵין לָהּ קֶבַע — it has no fixed time (it may be said all night).",
+    "evidence": "תפלת הערב אין לה קבע"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Why does the Mishnah say the evening tefillah “has no fixed time,” and what is its status nowadays?",
+    "a": "It corresponds to the limbs and fats of the offerings, which were burned all night and are a reshus — once the blood was sprinkled the korban was accepted even if the limbs were lost or became tamei. So maariv was a reshus; nowadays it has been accepted as an obligation.",
+    "evidence": "לפי שהיא כנגד הקרבת אברים ופדרים שקרבים כל הלילה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Until when may one daven מוּסָף?",
+    "a": "All day. רַבִּי יְהוּדָה says: until seven hours (שֶׁבַע שָׁעוֹת).",
+    "evidence": "ושל מוספין כל היום רבי יהודה אומר עד שבע שעות"
+   }
+  ],
+  "2": [
+   {
+    "tag": "Mishnah",
+    "q": "What did רַבִּי נְחוּנְיָא בֶּן הַקָּנָה do at the בֵּית הַמִּדְרָשׁ?",
+    "a": "He said a short תְּפִלָּה when entering and when leaving.",
+    "evidence": "היה מתפלל בכניסתו לבית המדרש וביציאתו תפלה קצרה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What did people ask him?",
+    "a": "מַה מָּקוֹם לִתְפִלָּה זוֹ — what place is there for this prayer?",
+    "evidence": "אמרו לו מה מקום לתפלה זו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What did he pray upon entering?",
+    "a": "That no mishap (תַּקָּלָה) should happen through him.",
+    "evidence": "בכניסתי אני מתפלל שלא תארע תקלה על ידי"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What did he pray upon leaving?",
+    "a": "He gave thanks for his portion (נוֹתֵן הוֹדָיָה עַל חֶלְקִי).",
+    "evidence": "וביציאתי אני נותן הודיה על חלקי"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Are Rabbi Nechunya ben Hakana's two prayers optional?",
+    "a": "No — Bartenura (from the braita): they are an obligation on every person to say them, on entering and on leaving the beis midrash.",
+    "evidence": "ושתי תפלות הללו בכניסתו לבית המדרש וביציאתו חובה על כל איש ואיש לאמרן"
+   }
+  ],
+  "3": [
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבָּן גַּמְלִיאֵל say about the daily תְּפִלָּה?",
+    "a": "Every day a person davens שְׁמֹנֶה עֶשְׂרֵה (all eighteen).",
+    "evidence": "בכל יום מתפלל אדם שמנה עשרה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבִּי יְהוֹשֻׁעַ say?",
+    "a": "מֵעֵין שְׁמֹנֶה עֶשְׂרֵה — an abridged form of the eighteen.",
+    "evidence": "רבי יהושע אומר מעין שמנה עשרה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is מֵעֵין שְׁמֹנֶה עֶשְׂרֵה?",
+    "a": "Two explanations: (1) a shortened form of each middle beracha, closing each with its own closing; (2) הֲבִינֵנוּ — one beracha containing the essence of all the middle berachos, closing “בָּרוּךְ אַתָּה ה' שׁוֹמֵעַ תְּפִלָּה”.",
+    "evidence": "שאומר מכל ברכה וברכה מן האמצעיות בקצר וחותם על כל אחת ואחת"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבִּי עֲקִיבָא say?",
+    "a": "If his תְּפִלָּה is fluent in his mouth (שְׁגוּרָה בְּפִיו) — the full שְׁמֹנֶה עֶשְׂרֵה; if not — מֵעֵין שְׁמֹנֶה עֶשְׂרֵה.",
+    "evidence": "אם שגורה תפלתו בפיו יתפלל שמנה עשרה ואם לאו מעין שמנה עשרה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "When may one daven הֲבִינֵנוּ, and when not?",
+    "a": "The halacha is like Rabbi Akiva: one whose tefillah is not fluent in his mouth, or in a pressing time, davens the three first and three last berachos with הֲבִינֵנוּ in the middle. But not in the rainy season — because the request for rain must be said in בִּרְכַּת הַשָּׁנִים — and not on motzei Shabbos or motzei Yom Tov, because havdalah must be said in חוֹנֵן הַדָּעַת.",
+    "evidence": "והלכה כרבי עקיבא שמי שאין תפלתו שגורה בפיו או בשעת הדחק"
+   }
+  ],
+  "4": [
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבִּי אֱלִיעֶזֶר say about one who makes his תְּפִלָּה קֶבַע (fixed)?",
+    "a": "אֵין תְּפִלָּתוֹ תַּחֲנוּנִים — his prayer is not supplication.",
+    "evidence": "העושה תפלתו קבע אין תפלתו תחנונים"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What does it mean to make one's tefillah קֶבַע (fixed)?",
+    "a": "His tefillah seems to him like a burden — as if to say: it is a fixed decree upon me to pray, and I must get out of it.",
+    "evidence": "שתפלתו דומה עליו כמשאוי ולשון קבע שאומר חק קבוע עלי להתפלל וצריך אני לצאת ממנה"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבִּי יְהוֹשֻׁעַ say about one walking in a dangerous place?",
+    "a": "He davens a short prayer (תְּפִלָּה קְצָרָה).",
+    "evidence": "המהלך במקום סכנה מתפלל תפלה קצרה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Is the halacha like Rabbi Yehoshua's short prayer for a place of danger?",
+    "a": "No. The prayer actually said in a place of danger is “צָרְכֵי עַמְּךָ מְרֻבִּים…” — said while walking, without the three first and three last berachos. And when he passes the place of danger and his mind is settled, he must go back and daven the full tefillah properly, if its time has not passed.",
+    "evidence": "ואין הלכה כרבי יהושע אלא התפלה שמתפללים במקום סכנה היא צרכי עמך מרבים"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What are the words of that short prayer?",
+    "a": "הוֹשַׁע ה' אֶת עַמְּךָ אֶת שְׁאֵרִית יִשְׂרָאֵל, בְּכָל פָּרָשַׁת הָעִבּוּר יִהְיוּ צָרְכֵיהֶם לְפָנֶיךָ — at every time of turning aside [to sin], let their needs be before You [to have mercy on them].",
+    "evidence": "הושע השם את עמך את שארית ישראל בכל פרשת העבור יהיו צרכיהם לפניך"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "How does the short prayer end?",
+    "a": "בָּרוּךְ אַתָּה ה' שׁוֹמֵעַ תְּפִלָּה.",
+    "evidence": "ברוך אתה ה שומע תפלה"
+   }
+  ],
+  "5": [
+   {
+    "tag": "Mishnah",
+    "q": "One riding a donkey when it is time to daven — what should he do?",
+    "a": "יֵרֵד — he should get down.",
+    "evidence": "היה רוכב על החמור ירד"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "Is the halacha like this Mishnah — that a rider must get down from his donkey to daven?",
+    "a": "No — the halacha is not like this stam Mishnah. Whether or not he has someone to hold his donkey, he does not get down, because his mind is not settled when he dismounts.",
+    "evidence": "אין הלכה כסתם משנה זו אלא בין יש לו מי שיאחז חמורו בין אין לו מי שיאחז חמורו לא ירד"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "If he cannot get down, what should he do?",
+    "a": "He should turn his face (toward Yerushalayim).",
+    "evidence": "ואם אינו יכול לירד יחזיר את פניו"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "If he cannot even turn his face, what should he do?",
+    "a": "He should direct his heart toward בֵּית קֹדֶשׁ הַקָּדָשִׁים.",
+    "evidence": "יכון את לבו כנגד בית קדש הקדשים"
+   }
+  ],
+  "6": [
+   {
+    "tag": "Mishnah",
+    "q": "Which three conveyances does this Mishnah mention?",
+    "a": "A ship (סְפִינָה), a wagon (קָרוֹן), or a raft (אַסְדָּה).",
+    "evidence": "היה יושב בספינה או בקרון או באסדה"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "What is an אַסְדָּה?",
+    "a": "Many logs tied and fastened together, floated on a river, that people walk on; in Tanach they are called רַפְסֹדוֹת.",
+    "evidence": "עצים הרבה קשורים ומהדקים יחד ומשיטים אותם בנהר ובני אדם הולכים עליהם"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What should one sitting in one of them do for תְּפִלָּה?",
+    "a": "יְכַוֵּן אֶת לִבּוֹ — he directs his heart.",
+    "evidence": "יכון את לבו כנגד בית קדש הקדשים"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "Toward where does he direct his heart?",
+    "a": "כְּנֶגֶד בֵּית קֹדֶשׁ הַקָּדָשִׁים — toward the Holy of Holies.",
+    "evidence": "יכון את לבו כנגד בית קדש הקדשים"
+   }
+  ],
+  "7": [
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה say about תְּפִלַּת הַמּוּסָפִין?",
+    "a": "It is said only בְּחֶבֶר עִיר (with a town congregation).",
+    "evidence": "אין תפלת המוספין אלא בחבר עיר"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What do the חֲכָמִים say?",
+    "a": "Both with a חֶבֶר עִיר and without one.",
+    "evidence": "וחכמים אומרים בחבר עיר ושלא בחבר עיר"
+   },
+   {
+    "tag": "Mishnah",
+    "q": "What does רַבִּי יְהוּדָה say in רַבִּי אֶלְעָזָר בֶּן עֲזַרְיָה's name?",
+    "a": "Wherever there is a חֶבֶר עִיר, the individual is exempt from מוּסָף.",
+    "evidence": "כל מקום שיש חבר עיר היחיד פטור מתפלת המוספין"
+   },
+   {
+    "tag": "Bartenura",
+    "q": "According to Bartenura, which opinion is followed for mussaf?",
+    "a": "The Chachamim — mussaf is said both with a town congregation (בְּחֶבֶר עִיר = with the tzibbur) and without one.",
+    "evidence": "והלכה כחכמים"
+   }
+  ]
+ }
+}

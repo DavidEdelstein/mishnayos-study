@@ -1,0 +1,539 @@
+{
+ "perek": 2,
+ "title": "Mishnah Berachos - Perek 2 - Multiple Choice",
+ "note": "Built 2026-11-15 under David's rollout go-ahead (Perakim 2-4), following the calibrated Perek 1 pilot precedent. Every distractor is drawn from the perek's own taught material: the opposing opinion in the same Mishnah, a neighboring case, an attribution swap, or a minimal-pair variant of the correct statement. Provenance per question in 'distractors'. Correct answers are the locked Perek 2 deck answers, verbatim in substance (including the O1 resolution on 2:8 question 3: Bartenura's gaavah wording, tagged [Bartenura]).",
+ "questions": [
+  {
+   "mishnah": "2:1",
+   "n": 1,
+   "q": "One was reading the Shema section in the Torah and the time for Shema arrived — did he fulfil the mitzvah?",
+   "tag": "Mishnah",
+   "options": [
+    "He fulfilled it only if he read it loud enough for his own ears to hear; whether he directed his heart makes no difference",
+    "If he directed his heart (kiven libo) — yatza, he fulfilled it; if not — he did not fulfil it",
+    "Yes — he fulfilled it in any case, since he was reading the very words of Shema",
+    "No — he did not fulfil it in any case, since reading Shema in the Torah is study, not recitation"
+   ],
+   "correct": 1,
+   "distractors": "The loud-enough-for-his-own-ears condition is the neighboring rule of 2:3 applied to the wrong case; the other two options drop the Mishnah's condition ('if he directed his heart') altogether, in opposite directions."
+  },
+  {
+   "mishnah": "2:1",
+   "n": 2,
+   "q": "What does 'if he directed his heart' mean, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Bartenura records two readings — intending to fulfil the obligation, and reading as properly pronounced and according to halacha (excluding one reading to correct the text) — and we hold like the second: mitzvos do not need kavana",
+    "It means he directed his heart to accept the yoke of Heaven's kingship (ol malchus Shamayim) before the yoke of the mitzvos",
+    "He intended to fulfil the obligation — we hold that mitzvos need kavana (mitzvos tzrichos kavana). The other reading Bartenura records is reading as properly pronounced and according to halacha, excluding one reading to correct the text",
+    "It means reading as properly pronounced and according to halacha — and one reading to correct the text also fulfils it, since he pronounced all the words correctly"
+   ],
+   "correct": 2,
+   "distractors": "Option A keeps Bartenura's two recorded readings but swaps which one we hold; option B imports the yoke-of-kingship language of 2:2; option D keeps the second reading but drops its exclusion of one reading to correct the text."
+  },
+  {
+   "mishnah": "2:1",
+   "n": 3,
+   "q": "According to Rabbi Meir, what may one do between the paragraphs (baprakim)?",
+   "tag": "Mishnah",
+   "options": [
+    "One may greet out of fear and respond",
+    "One may greet out of respect and return a greeting to anyone",
+    "One may greet out of fear and respond out of respect",
+    "One may greet (sho'el) out of respect (mipnei hakavod — for example, his father or his teacher, or one greater than him in wisdom) and respond (meishiv)"
+   ],
+   "correct": 3,
+   "distractors": "All three wrong options are other cells of this same Mishnah's grid: Rabbi Meir in the middle of a paragraph, and Rabbi Yehuda's rulings between and in the middle of the paragraphs — attribution and place swaps only."
+  },
+  {
+   "mishnah": "2:1",
+   "n": 4,
+   "q": "According to Rabbi Meir, what may one do in the middle of a paragraph (ba'emtza)?",
+   "tag": "Mishnah",
+   "options": [
+    "One may greet out of fear (mipnei hayirah — of a person he fears, lest he kill him) and respond",
+    "One may greet out of respect and respond",
+    "One may greet out of fear and respond out of respect",
+    "One may greet out of respect and return a greeting to anyone"
+   ],
+   "correct": 0,
+   "distractors": "The other cells of this Mishnah's greeting grid: Rabbi Meir between the paragraphs, and Rabbi Yehuda in the middle and between the paragraphs."
+  },
+  {
+   "mishnah": "2:1",
+   "n": 5,
+   "q": "According to Rabbi Yehuda, what may one do in the middle of a paragraph?",
+   "tag": "Mishnah",
+   "options": [
+    "Greet out of respect and respond",
+    "Greet out of fear (mipnei hayirah — of a person he fears, lest he kill him) and respond out of respect (mipnei hakavod — for example, his father or his teacher, or one greater than him in wisdom)",
+    "Greet out of fear and respond",
+    "Greet out of respect and return a greeting to anyone"
+   ],
+   "correct": 1,
+   "distractors": "The other cells of this Mishnah's greeting grid: Rabbi Meir between and in the middle of the paragraphs, and Rabbi Yehuda between the paragraphs."
+  },
+  {
+   "mishnah": "2:1",
+   "n": 6,
+   "q": "According to Rabbi Yehuda, what may one do between the paragraphs?",
+   "tag": "Mishnah",
+   "options": [
+    "Greet out of fear and respond out of respect",
+    "Greet out of respect and respond",
+    "Greet out of respect (for example, his father or his teacher, or one greater than him in wisdom), and return a greeting (meishiv shalom) to anyone (l'chol adam — that is, if he greeted you first)",
+    "Greet out of respect, and one may also begin by greeting anyone, even one who has not greeted him first"
+   ],
+   "correct": 2,
+   "distractors": "Two other cells of this Mishnah's greeting grid (Rabbi Yehuda in the middle; Rabbi Meir between the paragraphs), and Rabbi Yehuda's own between-paragraphs ruling with Bartenura's condition — that returning a greeting to anyone applies when he greeted you first — dropped."
+  },
+  {
+   "mishnah": "2:1",
+   "n": 7,
+   "q": "According to Bartenura, which opinion is followed about interrupting Shema to greet?",
+   "tag": "Bartenura",
+   "options": [
+    "Rabbi Yehuda — v'halacha k'Rabbi Yehuda",
+    "Rabbi Meir",
+    "Neither — Bartenura records no decided opinion on this dispute",
+    "Rabbi Yosi"
+   ],
+   "correct": 0,
+   "distractors": "Rabbi Meir is the other opinion in this Mishnah; Rabbi Yosi is imported from the disputes of 2:3; and Bartenura does record a decided opinion here, so the 'no ruling' option fails."
+  },
+  {
+   "mishnah": "2:2",
+   "n": 1,
+   "q": "Which list gives the breaks 'between the paragraphs' (bein haprakim), in order?",
+   "tag": "Mishnah",
+   "options": [
+    "Between the 1st and 2nd beracha; between the 2nd beracha and Shema; between Shema and V'haya im shamoa; between V'haya im shamoa and Vayomer; between Vayomer and Emes v'Yatziv; and between Emes v'Yatziv and the Tefillah",
+    "Between the 1st and 2nd beracha; between the 2nd beracha and Shema; between Shema and V'haya im shamoa; between V'haya im shamoa and Vayomer; and between Vayomer and Emes v'Yatziv",
+    "Between the 2nd beracha and Shema; between Shema and V'haya im shamoa; between V'haya im shamoa and Vayomer; and between Vayomer and Emes v'Yatziv",
+    "Between the 1st and 2nd beracha; between the 2nd beracha and Shema; between Shema and Vayomer; between Vayomer and V'haya im shamoa; and between V'haya im shamoa and Emes v'Yatziv"
+   ],
+   "correct": 1,
+   "distractors": "Set variants of the Mishnah's own list: one adds a further break after Emes v'Yatziv, one drops the break between the two berachos, and one reverses the order of the V'haya im shamoa and Vayomer breaks."
+  },
+  {
+   "mishnah": "2:2",
+   "n": 2,
+   "q": "What does Rabbi Yehuda say about the break between Vayomer and Emes v'Yatziv?",
+   "tag": "Mishnah",
+   "options": [
+    "One may greet out of respect and respond there, as at the other breaks between paragraphs",
+    "One may greet out of fear and respond out of respect there, as in the middle of a paragraph",
+    "One may not begin a greeting there, but one may respond to anyone who greets him",
+    "Lo yafsik — one may not interrupt there at all"
+   ],
+   "correct": 3,
+   "distractors": "The interruption rules of 2:1 applied to the one break Rabbi Yehuda excepts — the general between-paragraphs rule and his own middle-of-a-paragraph rule — plus a respond-only half-variant."
+  },
+  {
+   "mishnah": "2:2",
+   "n": 3,
+   "q": "According to Bartenura, is it the halacha that one may not interrupt between Vayomer and Emes v'Yatziv, and why?",
+   "tag": "Bartenura",
+   "options": [
+    "Yes — 'and so is the halacha' (v'chen halacha), because it is written 'VaHashem Elokim emes' (Yirmiyahu 10:10), so one does not interrupt between 'Ani Hashem Elokeichem' and 'Emes'",
+    "Yes — v'chen halacha, because one must first accept the yoke of Heaven's kingship and afterward the yoke of the mitzvos",
+    "No — the halacha is not like Rabbi Yehuda here; one may greet out of respect at that break, as at the other breaks",
+    "Yes — v'chen halacha, because Vayomer speaks of tzitzis, which applies only by day"
+   ],
+   "correct": 0,
+   "distractors": "Two reason-swaps from this same Mishnah — the order of the parshiyos (questions 4 and 5) — and a reversal that applies the general greeting rule of 2:1 to this excepted break."
+  },
+  {
+   "mishnah": "2:2",
+   "n": 4,
+   "q": "Why does Shema come before V'haya im shamoa, according to Rabbi Yehoshua ben Korcha?",
+   "tag": "Mishnah",
+   "options": [
+    "So that one first accepts ol mitzvos (the yoke of the mitzvos) and afterward accepts ol malchus Shamayim (the yoke of Heaven's kingship)",
+    "Because Shema appears before V'haya im shamoa in the Torah, and the order of recitation follows the order of the Torah",
+    "So that one first accepts ol malchus Shamayim (the yoke of Heaven's kingship) and afterward accepts ol mitzvos (the yoke of the mitzvos)",
+    "Because Shema applies by day and by night, while V'haya im shamoa applies only by day"
+   ],
+   "correct": 2,
+   "distractors": "A reversal of the two yokes; the day-and-night applicability reason belonging to the next question, with its facts swapped; and a Torah-order reason — where this perek itself (2:3) notes the parshiyos are not arranged one after another in the Torah."
+  },
+  {
+   "mishnah": "2:2",
+   "n": 5,
+   "q": "Why does V'haya im shamoa come before Vayomer?",
+   "tag": "Mishnah",
+   "options": [
+    "Because Vayomer applies by day and by night, while V'haya im shamoa applies only by day",
+    "Because V'haya im shamoa applies by day and by night, while Vayomer (tzitzis) applies only by day",
+    "So that one first accepts ol malchus Shamayim and afterward accepts ol mitzvos",
+    "Because V'haya im shamoa appears before Vayomer in the Torah, and the order of recitation follows the order of the Torah"
+   ],
+   "correct": 1,
+   "distractors": "A day/night swap between the two parshiyos; the yoke-of-kingship reason, which belongs to Shema's place before V'haya im shamoa (previous question); and the Torah's order, which is not the reason the Mishnah gives."
+  },
+  {
+   "mishnah": "2:3",
+   "n": 1,
+   "q": "Which set correctly matches each sage with his ruling for one who recited Shema but not loud enough for his own ears (lo hishmia l'azno)?",
+   "tag": "Mishnah",
+   "options": [
+    "Tanna Kamma: lo yatza, he did not fulfil it; Rabbi Yosi: yatza, he fulfilled it",
+    "Rabbi Yosi: yatza, he fulfilled it; Rabbi Yehuda: lo yatza, he did not fulfil it",
+    "Tanna Kamma: yatza, he fulfilled it; Rabbi Yehuda: lo yatza, he did not fulfil it",
+    "Tanna Kamma: yatza, he fulfilled it; Rabbi Yosi: lo yatza, he did not fulfil it"
+   ],
+   "correct": 3,
+   "distractors": "Attribution swaps within this Mishnah: a full reversal of the two rulings, the Rabbi Yosi/Rabbi Yehuda pairing that belongs to the letters case (question 3), and a single-name swap of Rabbi Yehuda for Rabbi Yosi."
+  },
+  {
+   "mishnah": "2:3",
+   "n": 2,
+   "q": "According to Bartenura, which opinion is followed for one who recited Shema without hearing his own ears?",
+   "tag": "Bartenura",
+   "options": [
+    "The Tanna Kamma — yatza (v'halacha k'Tanna Kamma). The Tanna Kamma holds 'Shema' is recited in any language one hears",
+    "Rabbi Yosi — lo yatza",
+    "Rabbi Yosi — yatza",
+    "The Tanna Kamma — yatza, because 'Shema' may be recited only in Lashon Hakodesh, which he said"
+   ],
+   "correct": 0,
+   "distractors": "Rabbi Yosi's dissenting opinion in this case; Rabbi Yosi's name paired with the yatza ruling Bartenura gives for him in the letters case (question 4); and the correct ruling with its reason reversed — the Tanna Kamma's point is that 'Shema' is said in any language one hears."
+  },
+  {
+   "mishnah": "2:3",
+   "n": 3,
+   "q": "Which set correctly matches each sage with his ruling for one who recited Shema without being careful with its letters (lo dikdek b'osiyoseha)?",
+   "tag": "Mishnah",
+   "options": [
+    "Tanna Kamma: yatza; Rabbi Yosi: lo yatza",
+    "Rabbi Yosi: yatza; Rabbi Yehuda: lo yatza",
+    "Rabbi Yosi: lo yatza; Rabbi Yehuda: yatza",
+    "Rabbi Yehuda: yatza; Tanna Kamma: lo yatza"
+   ],
+   "correct": 1,
+   "distractors": "Attribution swaps within this Mishnah: the Tanna Kamma/Rabbi Yosi pairing of the ears case (question 1), a full reversal of the two rulings, and a scrambled pairing drawn from both cases."
+  },
+  {
+   "mishnah": "2:3",
+   "n": 4,
+   "q": "According to Bartenura, which opinion is followed for one who was not careful with the letters?",
+   "tag": "Bartenura",
+   "options": [
+    "Rabbi Yehuda — lo yatza",
+    "The Tanna Kamma — yatza",
+    "Rabbi Yosi — yatza (v'halacha k'Rabbi Yosi)",
+    "Rabbi Yehuda — yatza"
+   ],
+   "correct": 2,
+   "distractors": "Rabbi Yehuda's dissenting opinion in this case; the Tanna Kamma ruling Bartenura gives for the ears case (question 2); and Rabbi Yehuda's name paired with Rabbi Yosi's ruling."
+  },
+  {
+   "mishnah": "2:3",
+   "n": 5,
+   "q": "One recited Shema out of order (l'mafre'a) — did he fulfil it?",
+   "tag": "Mishnah",
+   "options": [
+    "No — hakorei l'mafre'a lo yatza, one who recites out of order did not fulfil it",
+    "Yes — yatza, just as one who swapped whole parshiyos of Shema fulfilled it",
+    "Yes — yatza, as long as he goes back to the place where he erred and repeats it in order",
+    "No — lo yatza, and one who swapped whole parshiyos likewise did not fulfil it"
+   ],
+   "correct": 0,
+   "distractors": "The parshiyos ruling of the next question misapplied in both directions — treating verse-order like parsha-order, and extending 'lo yatza' to the parshiyos case — plus the mistake remedy of question 7."
+  },
+  {
+   "mishnah": "2:3",
+   "n": 6,
+   "q": "If one swapped whole parshiyos of Shema — Vayomer before V'haya im shamoa, or V'haya im shamoa before Shema — did he fulfil it?",
+   "tag": "Bartenura",
+   "options": [
+    "No — lo yatza; any change from the proper order is l'mafre'a",
+    "Yes — yatza, because l'mafre'a applies only to the berachos around Shema, not to the parshiyos themselves",
+    "No — lo yatza, unless he goes back to the place where he erred",
+    "Yes — yatza. That is not counted as l'mafre'a, since the parshiyos are not arranged one after the other in the Torah; l'mafre'a means putting a later verse before an earlier one within a parsha"
+   ],
+   "correct": 3,
+   "distractors": "The flat 'lo yatza' of question 5 extended to whole parshiyos; a wrong scope for the definition of l'mafre'a (the berachos instead of verses within a parsha); and the mistake remedy of question 7."
+  },
+  {
+   "mishnah": "2:3",
+   "n": 7,
+   "q": "One recited Shema and made a mistake — what does he do?",
+   "tag": "Mishnah",
+   "options": [
+    "Yachzor l'makom sheta'ah — he goes back to the place where he erred",
+    "He goes back to the beginning of the parsha in which he erred",
+    "He goes back to the beginning of Shema and starts again",
+    "He continues from where he stopped, and the mistaken part need not be repeated"
+   ],
+   "correct": 0,
+   "distractors": "Return-point variants — the beginning of the parsha and the beginning of Shema — and a continue-without-repeating reversal; the Mishnah's own words fix the return point as the place of the error itself."
+  },
+  {
+   "mishnah": "2:4",
+   "n": 1,
+   "q": "Where may craftsmen (umanin) recite Shema while at work?",
+   "tag": "Mishnah",
+   "options": [
+    "Only on the ground — they must climb down from the tree or the wall first",
+    "On top of the tree, but not on top of the course of stones",
+    "On top of the tree (b'rosh ha'ilan) or on top of the course of stones (b'rosh hanidbach) they are building",
+    "On top of the course of stones, but not on top of the tree"
+   ],
+   "correct": 2,
+   "distractors": "The climb-down requirement that this Mishnah reserves for Tefillah (question 2), and two half-variants each dropping one of the Mishnah's two workplaces."
+  },
+  {
+   "mishnah": "2:4",
+   "n": 2,
+   "q": "May craftsmen also say Tefillah up there?",
+   "tag": "Mishnah",
+   "options": [
+    "No — this is something they may not do for Tefillah",
+    "Yes — the same permission that covers Shema up there covers Tefillah",
+    "No — and by the same reasoning they may not recite Shema up there either",
+    "They may say Tefillah on top of the tree, but not on top of the course of stones"
+   ],
+   "correct": 0,
+   "distractors": "The Mishnah's own contrast flattened in both directions — extending the permission to Tefillah, or extending the Tefillah restriction back onto Shema — plus a tree/stones split borrowed from question 1."
+  },
+  {
+   "mishnah": "2:4",
+   "n": 3,
+   "q": "What is a nidbach?",
+   "tag": "Mishnah",
+   "options": [
+    "The layer of mortar spread between two rows of stones in the wall",
+    "A row/course of stones in a wall that is being built",
+    "A wooden platform built on top of the wall for the craftsmen to stand on",
+    "The single large stone set at the corner to bind the wall"
+   ],
+   "correct": 1,
+   "distractors": "Near-definition variants from the same building scene — the mortar between the rows, a platform on the wall, and a corner stone; the Mishnah's word denotes the row of stones itself."
+  },
+  {
+   "mishnah": "2:5",
+   "n": 1,
+   "q": "Who is exempt from Shema on the first night of his marriage, and for how long?",
+   "tag": "Mishnah",
+   "options": [
+    "A chatan — from the first night until the end of the wedding feast that night",
+    "A chatan — for the first seven nights, the days of the wedding week",
+    "Anyone occupied with a mitzvah — for as long as the mitzvah occupies him",
+    "A chatan — from the first night until Motzei Shabbos"
+   ],
+   "correct": 3,
+   "distractors": "Two other time limits (the wedding night itself, and the seven days of the wedding week), and the general occupied-with-a-mitzvah principle — which Bartenura gives as the reason (question 2) — substituted for the Mishnah's specific case and limit."
+  },
+  {
+   "mishnah": "2:5",
+   "n": 2,
+   "q": "Why is a chatan exempt from Shema on the first night, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Because the wedding feast is a seudas mitzvah, and one who is eating a seudas mitzvah is exempt from Shema that night",
+    "Because he is preoccupied (tarid) — he married a virgin (besulah) and is preoccupied, fearing he may not find her a virgin; a preoccupation with a mitzvah exempts, as 'uv'lecht'cha vaderech' obligates only one's own going",
+    "Because his joy is itself a mitzvah, and the joy of the wedding exempts him from accepting the yoke of Heaven's kingship that night",
+    "Because he is preoccupied (tarid) — with the expenses of the wedding and the household he must now support"
+   ],
+   "correct": 1,
+   "distractors": "Two other mechanisms (the wedding feast as a seudas mitzvah; the joy of the wedding), and the same preoccupation idea with a mundane worry in place of the mitzvah-preoccupation Bartenura describes. Bartenura's second recorded reason for the exemption was left out of the locked card, and is deliberately not used as an option, so it cannot compete with the correct answer."
+  },
+  {
+   "mishnah": "2:5",
+   "n": 3,
+   "q": "What is the condition for the chatan's exemption?",
+   "tag": "Mishnah",
+   "options": [
+    "Im lo asah maaseh — as long as he has not yet consummated the marriage, with no fixed time limit, however long that takes",
+    "Only on the first night itself; from the second night he is obligated even if he has not consummated the marriage",
+    "Im lo asah maaseh — as long as he has not yet consummated the marriage; and Bartenura limits it: the exemption ends at Motzei Shabbos — four nights — even if he has not done the act, because by then he is no longer preoccupied",
+    "As long as he has not yet consummated the marriage; and the Motzei Shabbos limit applies only once he has done the act"
+   ],
+   "correct": 2,
+   "distractors": "The open-ended reading that Bartenura's limit comes to correct; a first-night-only limit; and the Motzei Shabbos limit with its condition inverted."
+  },
+  {
+   "mishnah": "2:5",
+   "n": 4,
+   "q": "What did Rabban Gamliel do on his wedding night, and what did his students ask?",
+   "tag": "Mishnah",
+   "options": [
+    "He recited Shema on the first night. They asked: didn't you teach us that a chatan is exempt on the first night?",
+    "He bathed on the first night. They asked: didn't you teach us that a mourner is forbidden to bathe?",
+    "He accepted condolences on the first night. They asked: didn't you teach us that one does not accept condolences for slaves?",
+    "He did not recite Shema on the first night. They asked: didn't you teach us that one who is able to direct his heart should recite?"
+   ],
+   "correct": 0,
+   "distractors": "The other two Rabban Gamliel stories of this perek (2:6, bathing; 2:7, condolences) with their own student questions, and a reversal of this story's action."
+  },
+  {
+   "mishnah": "2:5",
+   "n": 5,
+   "q": "What did Rabban Gamliel answer his students on his wedding night?",
+   "tag": "Mishnah",
+   "options": [
+    "'Eini kish'ar kol adam, istanis ani' — I am not like other people; I am delicate",
+    "'Ein Tavi avdi kish'ar kol ha'avadim, kasher hayah' — Tavi my slave was not like other slaves; he was upright",
+    "'Lo kol harotzeh litol es hashem yitol' — not everyone who wants to take the 'name' may take it",
+    "'Eini shome'a lachem l'vatel mimeni malchus Shamayim afilu sha'ah achas' — I will not listen to you to remove malchus Shamayim from myself even for one moment"
+   ],
+   "correct": 3,
+   "distractors": "Rabban Gamliel's answers in the other two stories of this perek (2:6 and 2:7), and Rabban Shimon ben Gamliel's line from 2:8."
+  },
+  {
+   "mishnah": "2:6",
+   "n": 1,
+   "q": "What did Rabban Gamliel do on the first night after his wife died?",
+   "tag": "Mishnah",
+   "options": [
+    "He recited Shema on the first night",
+    "He bathed (rachatz)",
+    "He accepted condolences for his slave Tavi",
+    "He refrained from bathing, in accordance with his own teaching"
+   ],
+   "correct": 1,
+   "distractors": "Rabban Gamliel's acts in the other two stories of the perek (2:5, reciting Shema; 2:7, accepting condolences), and the conduct his students expected from his own teaching."
+  },
+  {
+   "mishnah": "2:6",
+   "n": 2,
+   "q": "What did his students object when Rabban Gamliel bathed?",
+   "tag": "Mishnah",
+   "options": [
+    "Didn't you teach us that a chatan is exempt from Shema on the first night?",
+    "Didn't you teach us that one does not accept condolences for slaves?",
+    "Didn't you teach us that an avel (mourner) is forbidden to bathe?",
+    "Didn't you teach us that a mourner is forbidden to recite Shema?"
+   ],
+   "correct": 2,
+   "distractors": "The students' questions in the other two stories (2:5 and 2:7), and a cross-variant pairing the mourner of this story with the Shema of 2:5."
+  },
+  {
+   "mishnah": "2:6",
+   "n": 3,
+   "q": "What did Rabban Gamliel answer when his students objected to his bathing?",
+   "tag": "Mishnah",
+   "options": [
+    "'Eini kish'ar kol adam, istanis ani' — I am not like other people; I am delicate (istanis)",
+    "'Eini shome'a lachem l'vatel mimeni malchus Shamayim afilu sha'ah achas' — I will not listen to you to remove malchus Shamayim from myself even for one moment",
+    "'Ein Tavi avdi kish'ar kol ha'avadim, kasher hayah' — Tavi my slave was not like other slaves; he was upright",
+    "'Lo kol harotzeh litol es hashem yitol' — not everyone who wants to take the 'name' may take it"
+   ],
+   "correct": 0,
+   "distractors": "Rabban Gamliel's answers in 2:5 and 2:7, and Rabban Shimon ben Gamliel's line from 2:8."
+  },
+  {
+   "mishnah": "2:6",
+   "n": 4,
+   "q": "What does istanis mean, and why did Rabban Gamliel's bath not break his own teaching, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "Istanis means refined — a man accustomed to comfort; and a mourner may bathe to keep up the standard he is accustomed to",
+    "Istanis means cold and chilly (leshon tzinah) — there was pain for him if he did not wash; and a mourner in pain may bathe even for pleasure",
+    "Istanis means unwell — he was ill that night; and bathing for one's health is not counted as bathing at all",
+    "Istanis means cold and chilly (leshon tzinah) — there was pain for him if he did not wash; and the only bathing forbidden to a mourner is bathing for pleasure (rechitza shel ta'anug)"
+   ],
+   "correct": 3,
+   "distractors": "Two other senses for istanis (refined and accustomed to comfort; unwell), and the correct meaning paired with Bartenura's pleasure-bathing rule overextended to permit bathing for pleasure."
+  },
+  {
+   "mishnah": "2:7",
+   "n": 1,
+   "q": "What did Rabban Gamliel do when his slave Tavi died?",
+   "tag": "Mishnah",
+   "options": [
+    "He recited Shema on the first night",
+    "He bathed that night",
+    "He accepted condolences (kibel alav tanchumin) for him",
+    "He refused to accept condolences, in accordance with his own teaching"
+   ],
+   "correct": 2,
+   "distractors": "Rabban Gamliel's acts in the other two stories (2:5 and 2:6), and the conduct his own teaching — the subject of the next question — would have predicted."
+  },
+  {
+   "mishnah": "2:7",
+   "n": 2,
+   "q": "What did his students say when Rabban Gamliel accepted condolences for Tavi?",
+   "tag": "Mishnah",
+   "options": [
+    "Didn't you teach us that an avel (mourner) is forbidden to bathe?",
+    "Didn't you teach us that a chatan is exempt from Shema on the first night?",
+    "Didn't you teach us that no laws of mourning apply to slaves in any respect?",
+    "Didn't you teach us that one does not accept condolences for slaves (ein mekablim tanchumin al ha'avadim)?"
+   ],
+   "correct": 3,
+   "distractors": "The students' questions in the other two stories (2:6 and 2:5), and an overbroad version of this story's own teaching."
+  },
+  {
+   "mishnah": "2:7",
+   "n": 3,
+   "q": "What did Rabban Gamliel answer about Tavi?",
+   "tag": "Mishnah",
+   "options": [
+    "'Eini kish'ar kol adam, istanis ani' — I am not like other people; I am delicate",
+    "'Eini shome'a lachem l'vatel mimeni malchus Shamayim afilu sha'ah achas' — I will not listen to you to remove malchus Shamayim from myself even for one moment",
+    "'Ein Tavi avdi kish'ar kol ha'avadim, kasher hayah' — Tavi was not like other slaves; he was upright (kasher)",
+    "'Ein Tavi avdi kish'ar kol ha'avadim, gadol hayah' — Tavi was not like other slaves; he was a great man"
+   ],
+   "correct": 2,
+   "distractors": "Rabban Gamliel's answers in 2:6 and 2:5, and his own answer here with its key word swapped — 'great' in place of 'upright (kasher)'."
+  },
+  {
+   "mishnah": "2:8",
+   "n": 1,
+   "q": "If a chatan wants to recite Shema on the first night, may he?",
+   "tag": "Mishnah",
+   "options": [
+    "Yes — im ratzah likros... korei, if he wants to recite, he recites (first opinion)",
+    "No — not everyone who wants to take the 'name' may take it, so a chatan may never choose to recite on the first night",
+    "Yes, but only if he has already consummated the marriage",
+    "Yes, but only from the second night onward"
+   ],
+   "correct": 0,
+   "distractors": "Rabban Shimon ben Gamliel's view (next question) stated as a blanket prohibition; and two conditions imported from the exemption rules of 2:5 — its consummation condition and its night-by-night limit."
+  },
+  {
+   "mishnah": "2:8",
+   "n": 2,
+   "q": "What does Rabban Shimon ben Gamliel say about a chatan who wants to recite Shema on the first night?",
+   "tag": "Mishnah",
+   "options": [
+    "'Eini shome'a lachem l'vatel mimeni malchus Shamayim afilu sha'ah achas' — I will not listen to you to remove malchus Shamayim from myself even for one moment",
+    "'Lo kol harotzeh litol es hashem yitol' — not everyone who wants to take the 'name' may take it",
+    "'Hakorei l'mafre'a lo yatza' — one who recites out of order did not fulfil it",
+    "'Kol harotzeh litol es hashem yitol' — everyone who wants to take the 'name' may take it"
+   ],
+   "correct": 1,
+   "distractors": "Two other quoted lines of this perek (Rabban Gamliel in 2:5; the out-of-order rule of 2:3), and Rabban Shimon ben Gamliel's own line with its opening 'lo' (not) dropped — the negation is the substance of his statement."
+  },
+  {
+   "mishnah": "2:8",
+   "n": 3,
+   "q": "What does Rabban Shimon ben Gamliel's statement mean for the chatan, according to Bartenura?",
+   "tag": "Bartenura",
+   "options": [
+    "It means a chatan may recite only if he is a sage; being established as abstinent in other matters does not count",
+    "It means reciting is pride only when it is done to be seen; a chatan who recites quietly at home shows nothing and may recite",
+    "It means the chatan's recitation does not count at all, since on the first night he cannot direct his heart",
+    "Unless he has been established as a sage and abstinent in other matters, it is nothing but pride (gaavah) — he shows himself as one who can direct his heart; so (in his view) a regular chatan should not choose to recite Shema on the first night"
+   ],
+   "correct": 3,
+   "distractors": "One of Bartenura's two conditions dropped (a sage, without being established as abstinent in other matters); a seen/unseen distinction he does not make; and his point about pride overstated into a ruling that the recitation does not count. The deck's pre-O1 softer paraphrase of this card was deliberately NOT used as an option: it is substantively near-identical to the locked answer and would have made two options defensible."
+  },
+  {
+   "mishnah": "2:8",
+   "n": 4,
+   "q": "According to Bartenura, is the halacha like Rabban Shimon ben Gamliel, and what do some rabbis say nowadays?",
+   "tag": "Bartenura",
+   "options": [
+    "Yes — the halacha is like Rabban Shimon ben Gamliel; and nowadays, since people direct their hearts less, a chatan should certainly not recite on the first night",
+    "No — the halacha is not like Rabban Shimon ben Gamliel, so the first opinion stands; but nowadays the permission was withdrawn, since in these generations people do not direct their hearts so much",
+    "No — 'the halacha is not like Rabban Shimon ben Gamliel', so the first opinion stands; and some rabbis say nowadays anyone may recite on the first night, since in these generations people do not direct their hearts so much on other days either, and not reciting would look like greater haughtiness",
+    "Yes — the halacha is like Rabban Shimon ben Gamliel; but nowadays anyone may recite, since not reciting would look like greater haughtiness"
+   ],
+   "correct": 2,
+   "distractors": "The two halves of Bartenura's statement reversed independently — the decided opinion and the nowadays point — plus a full reversal of both."
+  }
+ ]
+}
