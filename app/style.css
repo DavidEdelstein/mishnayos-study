@@ -1,0 +1,96 @@
+:root{
+  --bg:#f7f5f0;
+  --surface:#ffffff;
+  --text:#1c1a17;
+  --muted:#6b6560;
+  --border:#ddd6cc;
+  --accent:#1a5276;
+  --accent-text:#ffffff;
+  --know:#1e7a34;
+  --learning:#b45309;
+  --chip-mishnah:#e8eef4;
+  --chip-bartenura:#fdf0e0;
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Hebrew",sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.5;
+}
+.site-header{
+  text-align:center;
+  padding:20px 16px 8px;
+}
+.site-header h1{margin:0;font-size:1.7rem;letter-spacing:.2px}
+.subtitle{margin:2px 0 0;color:var(--muted);font-size:1rem}
+main{max-width:680px;margin:0 auto;padding:8px 16px 24px}
+.section-title{font-size:1.05rem;margin:20px 0 10px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+
+/* Picker */
+.picker-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.picker-list{display:flex;flex-direction:column;gap:10px}
+.perek-btn,.masechta-btn{
+  appearance:none;border:1px solid var(--border);background:var(--surface);
+  border-radius:var(--radius);padding:16px;text-align:left;cursor:pointer;
+  font:inherit;color:inherit;min-height:56px;width:100%;
+}
+.masechta-btn{text-align:center;font-size:1.15rem;font-weight:600}
+.masechta-btn[aria-pressed="true"]{border-color:var(--accent);outline:2px solid var(--accent);outline-offset:-1px}
+.perek-btn{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.perek-btn:active,.masechta-btn:active{transform:scale(.99)}
+.perek-name{font-weight:600;font-size:1.05rem}
+.perek-progress{color:var(--muted);font-size:.9rem;white-space:nowrap}
+.status-line{color:var(--muted);min-height:1.4em;text-align:center}
+
+/* Study */
+.study-topbar{display:flex;align-items:center;gap:12px;margin-top:8px}
+.study-title{font-weight:700;font-size:1.1rem}
+.progress-wrap{margin:16px 0 8px}
+.progress-meta{display:flex;justify-content:space-between;font-size:.9rem;color:var(--muted);margin-bottom:6px}
+.progress-bar{height:10px;background:#e9e4da;border-radius:99px;overflow:hidden}
+#progress-fill{height:100%;width:0;background:var(--know);transition:width .25s ease}
+.filter-row{display:flex;align-items:center;gap:10px;padding:10px 2px;font-size:.98rem;cursor:pointer}
+.filter-row input{width:22px;height:22px;accent-color:var(--accent)}
+
+.card{
+  background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+  padding:20px;min-height:240px;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.06);
+  display:flex;flex-direction:column;gap:14px;
+}
+.card:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.card-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.card-ref{font-weight:700}
+.chip{font-size:.78rem;font-weight:600;padding:3px 9px;border-radius:99px;border:1px solid var(--border)}
+.chip-mishnah{background:var(--chip-mishnah)}
+.chip-bartenura{background:var(--chip-bartenura)}
+.card-state{margin-left:auto;font-size:.85rem;color:var(--muted)}
+.card-state.is-known{color:var(--know);font-weight:600}
+.card-state.is-learning{color:var(--learning);font-weight:600}
+.card-body{font-size:1.22rem;line-height:1.6;white-space:pre-wrap;overflow-wrap:break-word}
+.card-body.is-answer{font-size:1.12rem}
+.card-hint{margin:auto 0 0;color:var(--muted);font-size:.9rem;text-align:center}
+.empty-msg{text-align:center;color:var(--muted);padding:32px 12px;font-size:1.05rem}
+
+.controls{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:10px;margin-top:16px}
+.mark-controls{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.btn{
+  appearance:none;border:1px solid var(--border);border-radius:12px;background:var(--surface);
+  font:inherit;font-weight:600;padding:14px 10px;min-height:52px;cursor:pointer;color:inherit;
+}
+.btn:disabled{opacity:.45;cursor:default}
+.btn-primary{background:var(--accent);color:var(--accent-text);border-color:var(--accent)}
+.btn-know{background:var(--know);color:#fff;border-color:var(--know)}
+.btn-learning{background:#fff7ed;color:var(--learning);border-color:var(--learning)}
+.btn-text{background:none;border:none;color:var(--muted);text-decoration:underline;font-weight:500;min-height:44px}
+.deck-actions{text-align:center;margin-top:10px}
+
+.site-footer{text-align:center;color:var(--muted);font-size:.85rem;padding:16px}
+@media (max-width:420px){
+  .controls{grid-template-columns:1fr 1fr 1fr}
+  .btn{padding:14px 6px;font-size:.95rem}
+  .card-body{font-size:1.15rem}
+}

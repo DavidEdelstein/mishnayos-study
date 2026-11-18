@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mishnayos Study — Flashcards</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <h1>Mishnayos Study</h1>
+  <p class="subtitle">Flashcards</p>
+</header>
+
+<main>
+  <!-- Picker view -->
+  <section id="picker-view" aria-label="Choose a perek">
+    <h2 class="section-title">Choose a Masechta</h2>
+    <div id="masechta-picker" class="picker-grid" role="group" aria-label="Masechta"></div>
+
+    <h2 class="section-title" id="perek-heading">Choose a Perek</h2>
+    <div id="perek-picker" class="picker-list"></div>
+
+    <p id="picker-status" class="status-line" role="status"></p>
+  </section>
+
+  <!-- Study view -->
+  <section id="study-view" hidden aria-label="Study cards">
+    <div class="study-topbar">
+      <button type="button" id="back-btn" class="btn btn-secondary">← All Perakim</button>
+      <span id="study-title" class="study-title"></span>
+    </div>
+
+    <div class="progress-wrap" aria-label="Progress in this perek">
+      <div class="progress-meta">
+        <span id="progress-text"></span>
+        <span id="deck-position"></span>
+      </div>
+      <div class="progress-bar"><div id="progress-fill"></div></div>
+    </div>
+
+    <label class="filter-row">
+      <input type="checkbox" id="learning-only">
+      <span>Review only “Still learning” cards</span>
+    </label>
+
+    <div id="card-area">
+      <article id="card" class="card" tabindex="0" role="button" aria-label="Flashcard. Activate to flip.">
+        <div class="card-meta">
+          <span id="card-ref" class="card-ref"></span>
+          <span id="card-tag" class="chip"></span>
+          <span id="card-state" class="card-state"></span>
+        </div>
+        <div id="card-body" class="card-body"></div>
+        <p id="card-hint" class="card-hint">Tap card to see the answer</p>
+      </article>
+
+      <p id="empty-msg" class="empty-msg" hidden></p>
+
+      <div class="controls">
+        <button type="button" id="prev-btn" class="btn btn-secondary">← Previous</button>
+        <button type="button" id="flip-btn" class="btn btn-primary">Show Answer</button>
+        <button type="button" id="next-btn" class="btn btn-secondary">Next →</button>
+      </div>
+
+      <div id="mark-controls" class="mark-controls" hidden>
+        <button type="button" id="learning-btn" class="btn btn-learning">Still learning</button>
+        <button type="button" id="know-btn" class="btn btn-know">Know it ✓</button>
+      </div>
+    </div>
+
+    <div class="deck-actions">
+      <button type="button" id="reset-perek-btn" class="btn btn-text">Reset progress for this perek</button>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>Found a mistake? Please let us know so we can fix it — yitzedelstein@gmail.com</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
