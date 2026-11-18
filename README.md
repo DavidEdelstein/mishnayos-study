@@ -23,6 +23,31 @@ printable formats. More masechtos to follow.
   render the PDFs. New material enters only through this gauntlet.
 - `app/` — the study app (see `app/README.md`).
 
+## Run the app locally
+
+The app is a plain static site — no build step, no backend. It just needs to be
+served over HTTP (opening `app/index.html` as a file will not work: browsers
+block the data loading, and the app will say it could not load the questions).
+
+1. Download this repo (green **Code** button → **Download ZIP**) and unzip it,
+   or clone it.
+2. In a terminal, go into the unzipped folder — the one containing `app/` and
+   `data/` — and run:
+
+   ```
+   python -m http.server 8000
+   ```
+
+   (If `python` is not recognized, try `py -m http.server 8000`.)
+3. In Chrome, open **http://localhost:8000/app/**
+
+To see it on your phone before launch: while the server is running, open
+`http://<your-computer's-local-IP>:8000/app/` on a phone connected to the same
+Wi-Fi (on Windows, `ipconfig` shows the IP; allow Python through the firewall
+on your private network if asked). The layout is responsive — it adjusts to
+the screen — and Chrome's device toolbar (F12, then Ctrl+Shift+M) emulates a
+phone on the desktop.
+
 ## Rules the sets are built by
 
 - Answers from the Mishnah text are tagged [Mishnah]; anything explained by
