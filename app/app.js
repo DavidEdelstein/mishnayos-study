@@ -1,7 +1,7 @@
 "use strict";
 
 /*
- * Mishnayos Study — Flashcards (first slice)
+ * Mishnah Mastery — Flashcards
  * Static app: loads Q&A set JSON from ../data/, no build step, no backend.
  * Progress (known / still learning, per card) lives in localStorage only.
  */

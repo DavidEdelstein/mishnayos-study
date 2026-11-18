@@ -1,4 +1,4 @@
-# Mishnayos Study
+# Mishnah Mastery
 
 Questions and answers on Mishnayos — basic *pshat*, who said what, and rulings —
 built perek by perek from the Mishnah text and Bartenura, and verified
