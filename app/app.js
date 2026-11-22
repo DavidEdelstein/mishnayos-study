@@ -1,9 +1,11 @@
 "use strict";
 
 /*
- * Mishnah Mastery — Flashcards
- * Static app: loads Q&A set JSON from ../data/, no build step, no backend.
- * Progress (known / still learning, per card) lives in localStorage only.
+ * Mishnah Mastery — Flashcards + multiple-choice quiz
+ * Static app: loads Q&A set JSON and MC quiz JSON from ../data/,
+ * no build step, no backend. Flashcard progress (known / still learning,
+ * per card) and best quiz scores live in localStorage only, under
+ * separate keys.
  */
 
 var MASECHTOS = [
@@ -13,6 +15,7 @@ var MASECHTOS = [
 
 var STORAGE_KEY = "mishnayos-study-progress-v1";
 var SELECTION_KEY = "mishnayos-study-selection-v1";
+var QUIZ_KEY = "mishnayos-study-quiz-v1";
 
 /* ---------- progress storage ---------- */
 
@@ -31,6 +34,26 @@ function saveProgress(progress) {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
   } catch (e) {
     /* storage unavailable (private mode etc.) — app still works in-session */
+  }
+}
+
+/* ---------- quiz best-score storage (separate key; flashcard progress untouched) ---------- */
+
+function loadQuizBests() {
+  try {
+    var raw = localStorage.getItem(QUIZ_KEY);
+    var parsed = raw ? JSON.parse(raw) : {};
+    return (parsed && typeof parsed === "object") ? parsed : {};
+  } catch (e) {
+    return {};
+  }
+}
+
+function saveQuizBests(bests) {
+  try {
+    localStorage.setItem(QUIZ_KEY, JSON.stringify(bests));
+  } catch (e) {
+    /* storage unavailable — best scores simply won't persist */
   }
 }
 
@@ -60,7 +83,21 @@ var state = {
   index: 0,
   flipped: false,
   learningOnly: false,
-  progress: loadProgress()
+  progress: loadProgress(),
+  quizBests: loadQuizBests()
+};
+
+/* quiz run state */
+var quiz = {
+  all: [],             // every question in the perek, data order
+  run: [],             // questions in the current run
+  index: 0,
+  answered: 0,
+  correct: 0,
+  missed: [],          // question objects missed in the current run
+  answeredCurrent: false,
+  correctPos: -1,      // position of the correct option in the shuffled display order
+  review: false        // true when this run is a missed-questions review
 };
 
 /* ---------- dom ---------- */
@@ -68,7 +105,9 @@ var state = {
 function el(id) { return document.getElementById(id); }
 
 var pickerView = el("picker-view");
+var modeView = el("mode-view");
 var studyView = el("study-view");
+var quizView = el("quiz-view");
 var masechtaPicker = el("masechta-picker");
 var perekPicker = el("perek-picker");
 var pickerStatus = el("picker-status");
@@ -127,12 +166,55 @@ function renderPerekPicker() {
       prog.className = "perek-progress";
       prog.textContent = known + " / " + total + " known";
 
+      var stats = document.createElement("span");
+      stats.className = "perek-stats";
+      stats.appendChild(prog);
+
+      var best = state.quizBests[m.id + "-" + perek];
+      if (best && best.total) {
+        var quizLine = document.createElement("span");
+        quizLine.className = "perek-quiz";
+        quizLine.textContent = "Best quiz: " + best.correct + " / " + best.total +
+          " (" + Math.round((best.correct / best.total) * 100) + "%)";
+        stats.appendChild(quizLine);
+      }
+
       btn.appendChild(name);
-      btn.appendChild(prog);
-      btn.addEventListener("click", function () { openPerek(perek); });
+      btn.appendChild(stats);
+      btn.addEventListener("click", function () { showModeChoice(perek); });
       perekPicker.appendChild(btn);
     })(p);
   }
+}
+
+/* ---------- mode choice ---------- */
+
+function showPicker() {
+  studyView.hidden = true;
+  quizView.hidden = true;
+  modeView.hidden = true;
+  pickerView.hidden = false;
+  renderPerekPicker();
+  window.scrollTo(0, 0);
+}
+
+function showModeChoice(perek) {
+  state.perek = perek;
+  var m = state.masechta;
+  var total = m.totals[perek - 1];
+  el("mode-title").textContent = m.display + " — Perek " + perek;
+  el("mode-flashcards-note").textContent =
+    knownCountFor(state.progress, m.id, perek) + " / " + total + " known";
+  var best = state.quizBests[m.id + "-" + perek];
+  el("mode-quiz-note").textContent = (best && best.total)
+    ? total + " questions · Best: " + best.correct + " / " + best.total
+    : total + " questions";
+  el("mode-status").textContent = "";
+  pickerView.hidden = true;
+  studyView.hidden = true;
+  quizView.hidden = true;
+  modeView.hidden = false;
+  window.scrollTo(0, 0);
 }
 
 /* ---------- data loading ---------- */
@@ -183,6 +265,7 @@ function openPerek(perek) {
         localStorage.setItem(SELECTION_KEY, JSON.stringify({ masechta: m.id, perek: perek }));
       } catch (e) { /* ignore */ }
       pickerView.hidden = true;
+      modeView.hidden = true;
       studyView.hidden = false;
       studyTitle.textContent = m.display + " — Perek " + perek;
       renderCard();
@@ -302,6 +385,163 @@ function markCard(value) {
   renderCard();
 }
 
+/* ---------- quiz ---------- */
+
+function mcDataUrl(masechtaId, perek) {
+  var nn = (perek < 10 ? "0" : "") + perek;
+  return "../data/mc-" + masechtaId + "-perek-" + nn + "-mc.json";
+}
+
+function shuffled(arr) {
+  var a = arr.slice();
+  for (var i = a.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1));
+    var t = a[i];
+    a[i] = a[j];
+    a[j] = t;
+  }
+  return a;
+}
+
+function openQuiz(perek) {
+  var m = state.masechta;
+  var status = el("mode-status");
+  status.textContent = "Loading " + m.display + " Perek " + perek + " quiz…";
+  fetch(mcDataUrl(m.id, perek))
+    .then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
+    })
+    .then(function (data) {
+      status.textContent = "";
+      quiz.all = data.questions || [];
+      modeView.hidden = true;
+      pickerView.hidden = true;
+      quizView.hidden = false;
+      el("quiz-title").textContent = m.display + " — Perek " + perek + " · Quiz";
+      beginQuizRun(quiz.all, false, false);
+      window.scrollTo(0, 0);
+    })
+    .catch(function () {
+      status.textContent =
+        "Could not load the quiz for " + m.display + " Perek " + perek +
+        ". If you opened this file directly, try opening it through the hosted page instead.";
+    });
+}
+
+function beginQuizRun(questions, review, shuffleQuestions) {
+  quiz.run = shuffleQuestions ? shuffled(questions) : questions.slice();
+  quiz.index = 0;
+  quiz.answered = 0;
+  quiz.correct = 0;
+  quiz.missed = [];
+  quiz.review = review;
+  el("quiz-results").hidden = true;
+  el("quiz-area").hidden = false;
+  renderQuizQuestion();
+}
+
+function renderQuizScore() {
+  el("quiz-score-text").textContent =
+    "Score: " + quiz.correct + " / " + quiz.answered + " correct";
+  el("quiz-position").textContent = quiz.run.length
+    ? "Question " + (quiz.index + 1) + " of " + quiz.run.length
+    : "";
+  el("quiz-progress-fill").style.width = quiz.run.length
+    ? Math.round((quiz.answered / quiz.run.length) * 100) + "%"
+    : "0%";
+}
+
+function renderQuizQuestion() {
+  renderQuizScore();
+  var q = quiz.run[quiz.index];
+  quiz.answeredCurrent = false;
+
+  el("quiz-ref").textContent = state.masechta.display + " " + q.mishnah;
+  var tag = el("quiz-tag");
+  tag.textContent = "[" + q.tag + "]";
+  tag.className = "chip " + (q.tag === "Bartenura" ? "chip-bartenura" : "chip-mishnah");
+  el("quiz-question").textContent = q.q;
+
+  /* shuffle the 4 options for display; the stored "correct" index refers
+     to the unshuffled array */
+  var order = shuffled([0, 1, 2, 3]);
+  quiz.correctPos = order.indexOf(q.correct);
+  var box = el("quiz-options");
+  box.innerHTML = "";
+  order.forEach(function (origIdx, pos) {
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "option-btn";
+    btn.textContent = q.options[origIdx];
+    btn.addEventListener("click", function () { answerQuiz(pos, btn); });
+    box.appendChild(btn);
+  });
+
+  var fb = el("quiz-feedback");
+  fb.textContent = "";
+  fb.className = "quiz-feedback";
+  var next = el("quiz-next-btn");
+  next.disabled = true;
+  next.textContent = quiz.index >= quiz.run.length - 1 ? "See results" : "Next →";
+}
+
+function answerQuiz(pos, btn) {
+  if (quiz.answeredCurrent) return;
+  quiz.answeredCurrent = true;
+  quiz.answered++;
+  var q = quiz.run[quiz.index];
+  var buttons = el("quiz-options").children;
+  for (var i = 0; i < buttons.length; i++) {
+    buttons[i].disabled = true;
+    if (i === quiz.correctPos) buttons[i].className = "option-btn is-correct";
+  }
+  var fb = el("quiz-feedback");
+  if (pos === quiz.correctPos) {
+    quiz.correct++;
+    fb.textContent = "Correct ✓";
+    fb.className = "quiz-feedback is-correct";
+  } else {
+    btn.className = "option-btn is-wrong";
+    quiz.missed.push(q);
+    fb.textContent = "Not quite — the correct answer is highlighted.";
+    fb.className = "quiz-feedback is-wrong";
+  }
+  renderQuizScore();
+  el("quiz-next-btn").disabled = false;
+}
+
+function finishQuiz() {
+  el("quiz-area").hidden = true;
+  el("quiz-results").hidden = false;
+  var total = quiz.run.length;
+  var pct = total ? Math.round((quiz.correct / total) * 100) : 0;
+  el("quiz-result-title").textContent =
+    "You scored " + quiz.correct + " of " + total + " (" + pct + "%)";
+
+  var detail;
+  if (quiz.review) {
+    /* a review run covers only the missed subset, so it never touches
+       the stored best score for the perek */
+    detail = "Review round — your best score for the perek is unchanged.";
+  } else {
+    var key = state.masechta.id + "-" + state.perek;
+    var prev = state.quizBests[key];
+    if (!prev || quiz.correct > prev.correct) {
+      state.quizBests[key] = { correct: quiz.correct, total: total };
+      saveQuizBests(state.quizBests);
+      detail = prev ? "That's a new best score for this perek!" : "Best score saved for this perek.";
+    } else {
+      detail = "Your best for this perek is " + prev.correct + " of " + prev.total +
+        " (" + Math.round((prev.correct / prev.total) * 100) + "%).";
+    }
+  }
+  if (quiz.missed.length === 0) detail += " You didn't miss a single one.";
+  el("quiz-result-detail").textContent = detail;
+  el("quiz-review-btn").hidden = quiz.missed.length === 0;
+  window.scrollTo(0, 0);
+}
+
 /* ---------- events ---------- */
 
 cardEl.addEventListener("click", flip);
@@ -325,11 +565,28 @@ learningOnlyBox.addEventListener("change", function () {
   renderCard();
 });
 
-el("back-btn").addEventListener("click", function () {
-  studyView.hidden = true;
-  pickerView.hidden = false;
-  renderPerekPicker();
-  window.scrollTo(0, 0);
+el("back-btn").addEventListener("click", showPicker);
+
+el("mode-back-btn").addEventListener("click", showPicker);
+el("mode-flashcards-btn").addEventListener("click", function () { openPerek(state.perek); });
+el("mode-quiz-btn").addEventListener("click", function () { openQuiz(state.perek); });
+
+el("quiz-back-btn").addEventListener("click", showPicker);
+el("quiz-picker-btn").addEventListener("click", showPicker);
+el("quiz-next-btn").addEventListener("click", function () {
+  if (!quiz.answeredCurrent) return;
+  if (quiz.index < quiz.run.length - 1) {
+    quiz.index++;
+    renderQuizQuestion();
+  } else {
+    finishQuiz();
+  }
+});
+el("quiz-review-btn").addEventListener("click", function () {
+  beginQuizRun(quiz.missed, true, false);
+});
+el("quiz-retry-btn").addEventListener("click", function () {
+  beginQuizRun(quiz.all, false, true);
 });
 
 el("reset-perek-btn").addEventListener("click", function () {

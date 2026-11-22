@@ -24,6 +24,28 @@
     <p id="picker-status" class="status-line" role="status"></p>
   </section>
 
+  <!-- Mode choice view -->
+  <section id="mode-view" hidden aria-label="Choose a study mode">
+    <div class="study-topbar">
+      <button type="button" id="mode-back-btn" class="btn btn-secondary">← All Perakim</button>
+      <span id="mode-title" class="study-title"></span>
+    </div>
+
+    <h2 class="section-title">How do you want to study?</h2>
+    <div class="picker-list">
+      <button type="button" id="mode-flashcards-btn" class="perek-btn">
+        <span class="perek-name">Flashcards</span>
+        <span class="perek-progress" id="mode-flashcards-note"></span>
+      </button>
+      <button type="button" id="mode-quiz-btn" class="perek-btn">
+        <span class="perek-name">Quiz — multiple choice</span>
+        <span class="perek-progress" id="mode-quiz-note"></span>
+      </button>
+    </div>
+
+    <p id="mode-status" class="status-line" role="status"></p>
+  </section>
+
   <!-- Study view -->
   <section id="study-view" hidden aria-label="Study cards">
     <div class="study-topbar">
@@ -71,6 +93,51 @@
 
     <div class="deck-actions">
       <button type="button" id="reset-perek-btn" class="btn btn-text">Reset progress for this perek</button>
+    </div>
+  </section>
+
+  <!-- Quiz view -->
+  <section id="quiz-view" hidden aria-label="Multiple choice quiz">
+    <div class="study-topbar">
+      <button type="button" id="quiz-back-btn" class="btn btn-secondary">← All Perakim</button>
+      <span id="quiz-title" class="study-title"></span>
+    </div>
+
+    <div class="progress-wrap" aria-label="Quiz progress">
+      <div class="progress-meta">
+        <span id="quiz-score-text"></span>
+        <span id="quiz-position"></span>
+      </div>
+      <div class="progress-bar"><div id="quiz-progress-fill"></div></div>
+    </div>
+
+    <div id="quiz-area">
+      <article class="card quiz-card">
+        <div class="card-meta">
+          <span id="quiz-ref" class="card-ref"></span>
+          <span id="quiz-tag" class="chip"></span>
+        </div>
+        <div id="quiz-question" class="card-body"></div>
+      </article>
+
+      <div id="quiz-options" class="quiz-options"></div>
+      <p id="quiz-feedback" class="quiz-feedback" role="status"></p>
+
+      <div class="controls quiz-controls">
+        <button type="button" id="quiz-next-btn" class="btn btn-primary" disabled>Next →</button>
+      </div>
+    </div>
+
+    <div id="quiz-results" hidden>
+      <article class="card quiz-card">
+        <div id="quiz-result-title" class="card-body"></div>
+        <p id="quiz-result-detail" class="quiz-result-detail"></p>
+      </article>
+      <div class="quiz-result-actions">
+        <button type="button" id="quiz-review-btn" class="btn btn-primary">Review the ones I missed</button>
+        <button type="button" id="quiz-retry-btn" class="btn btn-secondary">Retry this perek</button>
+        <button type="button" id="quiz-picker-btn" class="btn btn-secondary">Back to picker</button>
+      </div>
     </div>
   </section>
 </main>

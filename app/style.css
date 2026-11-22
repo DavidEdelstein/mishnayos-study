@@ -8,6 +8,7 @@
   --accent-text:#ffffff;
   --know:#1e7a34;
   --learning:#b45309;
+  --wrong:#b3261e;
   --chip-mishnah:#e8eef4;
   --chip-bartenura:#fdf0e0;
   --radius:14px;
@@ -44,6 +45,8 @@ main{max-width:680px;margin:0 auto;padding:8px 16px 24px}
 .perek-btn:active,.masechta-btn:active{transform:scale(.99)}
 .perek-name{font-weight:600;font-size:1.05rem}
 .perek-progress{color:var(--muted);font-size:.9rem;white-space:nowrap}
+.perek-stats{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.perek-quiz{color:var(--accent);font-size:.85rem;font-weight:600;white-space:nowrap}
 .status-line{color:var(--muted);min-height:1.4em;text-align:center}
 
 /* Study */
@@ -87,6 +90,25 @@ main{max-width:680px;margin:0 auto;padding:8px 16px 24px}
 .btn-learning{background:#fff7ed;color:var(--learning);border-color:var(--learning)}
 .btn-text{background:none;border:none;color:var(--muted);text-decoration:underline;font-weight:500;min-height:44px}
 .deck-actions{text-align:center;margin-top:10px}
+
+/* Quiz */
+#quiz-progress-fill{height:100%;width:0;background:var(--accent);transition:width .25s ease}
+.quiz-card{cursor:default;min-height:0}
+.quiz-options{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.option-btn{
+  appearance:none;border:1px solid var(--border);background:var(--surface);
+  border-radius:12px;font:inherit;text-align:left;padding:14px 16px;
+  min-height:52px;cursor:pointer;color:inherit;line-height:1.45;width:100%;
+}
+.option-btn:disabled{cursor:default}
+.option-btn.is-correct{background:#e6f4ea;border-color:var(--know);font-weight:600}
+.option-btn.is-wrong{background:#fdecea;border-color:var(--wrong);color:var(--wrong)}
+.quiz-feedback{min-height:1.5em;text-align:center;font-weight:600;margin:14px 0 0}
+.quiz-feedback.is-correct{color:var(--know)}
+.quiz-feedback.is-wrong{color:var(--wrong)}
+.quiz-controls{grid-template-columns:1fr}
+.quiz-result-detail{color:var(--muted);margin:0}
+.quiz-result-actions{display:flex;flex-direction:column;gap:10px;margin-top:16px}
 
 .site-footer{text-align:center;color:var(--muted);font-size:.85rem;padding:16px}
 @media (max-width:420px){
