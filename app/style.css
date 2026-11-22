@@ -54,8 +54,10 @@ main{max-width:680px;margin:0 auto;padding:8px 16px 24px}
 .study-title{font-weight:700;font-size:1.1rem}
 .progress-wrap{margin:16px 0 8px}
 .progress-meta{display:flex;justify-content:space-between;font-size:.9rem;color:var(--muted);margin-bottom:6px}
-.progress-bar{height:10px;background:#e9e4da;border-radius:99px;overflow:hidden}
-#progress-fill{height:100%;width:0;background:var(--know);transition:width .25s ease}
+.progress-bar{height:10px;background:#e9e4da;border-radius:99px;overflow:hidden;display:flex}
+.seg{height:100%;width:0;transition:width .25s ease}
+.seg-known{background:var(--know)}
+.seg-needs{background:var(--wrong)}
 .filter-row{display:flex;align-items:center;gap:10px;padding:10px 2px;font-size:.98rem;cursor:pointer}
 .filter-row input{width:22px;height:22px;accent-color:var(--accent)}
 
@@ -92,7 +94,6 @@ main{max-width:680px;margin:0 auto;padding:8px 16px 24px}
 .deck-actions{text-align:center;margin-top:10px}
 
 /* Quiz */
-#quiz-progress-fill{height:100%;width:0;background:var(--accent);transition:width .25s ease}
 .quiz-card{cursor:default;min-height:0}
 .quiz-options{display:flex;flex-direction:column;gap:10px;margin-top:16px}
 .option-btn{
@@ -106,13 +107,16 @@ main{max-width:680px;margin:0 auto;padding:8px 16px 24px}
 .quiz-feedback{min-height:1.5em;text-align:center;font-weight:600;margin:14px 0 0}
 .quiz-feedback.is-correct{color:var(--know)}
 .quiz-feedback.is-wrong{color:var(--wrong)}
-.quiz-controls{grid-template-columns:1fr}
+.quiz-controls{grid-template-columns:1fr 1fr}
+.quiz-mark{grid-template-columns:1fr}
+.btn-learning.is-marked{background:var(--learning);color:#fff}
 .quiz-result-detail{color:var(--muted);margin:0}
 .quiz-result-actions{display:flex;flex-direction:column;gap:10px;margin-top:16px}
 
 .site-footer{text-align:center;color:var(--muted);font-size:.85rem;padding:16px}
 @media (max-width:420px){
   .controls{grid-template-columns:1fr 1fr 1fr}
+  .quiz-controls{grid-template-columns:1fr 1fr}
   .btn{padding:14px 6px;font-size:.95rem}
   .card-body{font-size:1.15rem}
 }

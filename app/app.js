@@ -92,13 +92,24 @@ var quiz = {
   all: [],             // every question in the perek, data order
   run: [],             // questions in the current run
   index: 0,
-  answered: 0,
-  correct: 0,
+  orders: [],          // per-question shuffled option order (fixed for the run,
+                       // so the display is stable when navigating back and forth)
+  answers: [],         // per-question { pos, correct } once answered, else null;
+                       // an answer is locked once given — viewing it again never changes it
   missed: [],          // question objects missed in the current run
-  answeredCurrent: false,
-  correctPos: -1,      // position of the correct option in the shuffled display order
   review: false        // true when this run is a missed-questions review
 };
+
+function quizCounts() {
+  var right = 0, wrong = 0;
+  quiz.answers.forEach(function (a) {
+    if (a) {
+      if (a.correct) right++;
+      else wrong++;
+    }
+  });
+  return { right: right, wrong: wrong, answered: right + wrong };
+}
 
 /* ---------- dom ---------- */
 
@@ -114,7 +125,6 @@ var pickerStatus = el("picker-status");
 var studyTitle = el("study-title");
 var progressText = el("progress-text");
 var deckPosition = el("deck-position");
-var progressFill = el("progress-fill");
 var learningOnlyBox = el("learning-only");
 var cardEl = el("card");
 var cardRef = el("card-ref");
@@ -206,9 +216,9 @@ function showModeChoice(perek) {
   el("mode-flashcards-note").textContent =
     knownCountFor(state.progress, m.id, perek) + " / " + total + " known";
   var best = state.quizBests[m.id + "-" + perek];
-  el("mode-quiz-note").textContent = (best && best.total)
-    ? total + " questions · Best: " + best.correct + " / " + best.total
-    : total + " questions";
+  el("mode-quiz-note").textContent =
+    ((best && best.total) ? best.correct : 0) + " / " + total + " best score";
+  el("mode-quiz-reset-btn").hidden = !(best && best.total);
   el("mode-status").textContent = "";
   pickerView.hidden = true;
   studyView.hidden = true;
@@ -297,9 +307,15 @@ function currentCard() {
 
 function renderProgress() {
   var total = state.allCards.length;
-  var known = knownCountFor(state.progress, state.masechta.id, state.perek);
-  progressText.textContent = known + " of " + total + " known";
-  progressFill.style.width = total ? Math.round((known / total) * 100) + "%" : "0%";
+  var known = 0, learning = 0;
+  state.allCards.forEach(function (c) {
+    if (state.progress[c.id] === "known") known++;
+    else if (state.progress[c.id] === "learning") learning++;
+  });
+  progressText.textContent = known + " known · " + learning + " still learning · " +
+    (total - known - learning) + " not marked";
+  el("progress-known").style.width = total ? Math.round((known / total) * 100) + "%" : "0%";
+  el("progress-learning").style.width = total ? Math.round((learning / total) * 100) + "%" : "0%";
   deckPosition.textContent = state.deck.length
     ? "Card " + (state.index + 1) + " of " + state.deck.length
     : "";
@@ -414,6 +430,7 @@ function openQuiz(perek) {
     })
     .then(function (data) {
       status.textContent = "";
+      state.perek = perek;
       quiz.all = data.questions || [];
       modeView.hidden = true;
       pickerView.hidden = true;
@@ -431,9 +448,11 @@ function openQuiz(perek) {
 
 function beginQuizRun(questions, review, shuffleQuestions) {
   quiz.run = shuffleQuestions ? shuffled(questions) : questions.slice();
+  /* each question's option order is shuffled once, here, so it stays the
+     same when the user navigates back to view an earlier question */
+  quiz.orders = quiz.run.map(function () { return shuffled([0, 1, 2, 3]); });
+  quiz.answers = quiz.run.map(function () { return null; });
   quiz.index = 0;
-  quiz.answered = 0;
-  quiz.correct = 0;
   quiz.missed = [];
   quiz.review = review;
   el("quiz-results").hidden = true;
@@ -442,20 +461,39 @@ function beginQuizRun(questions, review, shuffleQuestions) {
 }
 
 function renderQuizScore() {
+  var c = quizCounts();
+  var total = quiz.run.length;
   el("quiz-score-text").textContent =
-    "Score: " + quiz.correct + " / " + quiz.answered + " correct";
-  el("quiz-position").textContent = quiz.run.length
-    ? "Question " + (quiz.index + 1) + " of " + quiz.run.length
+    c.right + " right · " + c.wrong + " wrong · " + (total - c.answered) + " to go";
+  el("quiz-position").textContent = total
+    ? "Question " + (quiz.index + 1) + " of " + total
     : "";
-  el("quiz-progress-fill").style.width = quiz.run.length
-    ? Math.round((quiz.answered / quiz.run.length) * 100) + "%"
-    : "0%";
+  el("quiz-seg-right").style.width = total ? Math.round((c.right / total) * 100) + "%" : "0%";
+  el("quiz-seg-wrong").style.width = total ? Math.round((c.wrong / total) * 100) + "%" : "0%";
+}
+
+/* the flashcard id of the card this quiz question was built from:
+   MC questions map 1:1 onto the Q&A cards (same perek order; the
+   question's per-mishnah "n" is the card's 1-based position in its
+   mishnah) — verified against every perek's data files */
+function quizCardId() {
+  var q = quiz.run[quiz.index];
+  var mishnah = String(q.mishnah).split(":")[1];
+  return cardId(state.masechta.id, state.perek, mishnah, q.n - 1);
+}
+
+function renderQuizLearningBtn() {
+  var btn = el("quiz-learning-btn");
+  var marked = state.progress[quizCardId()] === "learning";
+  btn.textContent = marked ? "✓ Still learning" : "Still learning";
+  btn.className = "btn btn-learning" + (marked ? " is-marked" : "");
+  btn.setAttribute("aria-pressed", marked ? "true" : "false");
 }
 
 function renderQuizQuestion() {
   renderQuizScore();
   var q = quiz.run[quiz.index];
-  quiz.answeredCurrent = false;
+  var ans = quiz.answers[quiz.index];
 
   el("quiz-ref").textContent = state.masechta.display + " " + q.mishnah;
   var tag = el("quiz-tag");
@@ -463,10 +501,10 @@ function renderQuizQuestion() {
   tag.className = "chip " + (q.tag === "Bartenura" ? "chip-bartenura" : "chip-mishnah");
   el("quiz-question").textContent = q.q;
 
-  /* shuffle the 4 options for display; the stored "correct" index refers
-     to the unshuffled array */
-  var order = shuffled([0, 1, 2, 3]);
-  quiz.correctPos = order.indexOf(q.correct);
+  /* the stored "correct" index refers to the unshuffled array; the
+     display order for this question is quiz.orders[quiz.index] */
+  var order = quiz.orders[quiz.index];
+  var correctPos = order.indexOf(q.correct);
   var box = el("quiz-options");
   box.innerHTML = "";
   order.forEach(function (origIdx, pos) {
@@ -474,50 +512,55 @@ function renderQuizQuestion() {
     btn.type = "button";
     btn.className = "option-btn";
     btn.textContent = q.options[origIdx];
-    btn.addEventListener("click", function () { answerQuiz(pos, btn); });
+    if (ans) {
+      /* already answered: locked — show the recorded result, no changes */
+      btn.disabled = true;
+      if (pos === correctPos) btn.className = "option-btn is-correct";
+      else if (pos === ans.pos) btn.className = "option-btn is-wrong";
+    } else {
+      btn.addEventListener("click", function () { answerQuiz(pos); });
+    }
     box.appendChild(btn);
   });
 
   var fb = el("quiz-feedback");
-  fb.textContent = "";
-  fb.className = "quiz-feedback";
-  var next = el("quiz-next-btn");
-  next.disabled = true;
-  next.textContent = quiz.index >= quiz.run.length - 1 ? "See results" : "Next →";
-}
-
-function answerQuiz(pos, btn) {
-  if (quiz.answeredCurrent) return;
-  quiz.answeredCurrent = true;
-  quiz.answered++;
-  var q = quiz.run[quiz.index];
-  var buttons = el("quiz-options").children;
-  for (var i = 0; i < buttons.length; i++) {
-    buttons[i].disabled = true;
-    if (i === quiz.correctPos) buttons[i].className = "option-btn is-correct";
-  }
-  var fb = el("quiz-feedback");
-  if (pos === quiz.correctPos) {
-    quiz.correct++;
+  if (ans && ans.correct) {
     fb.textContent = "Correct ✓";
     fb.className = "quiz-feedback is-correct";
-  } else {
-    btn.className = "option-btn is-wrong";
-    quiz.missed.push(q);
+  } else if (ans) {
     fb.textContent = "Not quite — the correct answer is highlighted.";
     fb.className = "quiz-feedback is-wrong";
+  } else {
+    fb.textContent = "";
+    fb.className = "quiz-feedback";
   }
-  renderQuizScore();
-  el("quiz-next-btn").disabled = false;
+
+  el("quiz-prev-btn").disabled = quiz.index <= 0;
+  var next = el("quiz-next-btn");
+  next.disabled = !ans;
+  next.textContent = quiz.index >= quiz.run.length - 1 ? "See results" : "Next →";
+  renderQuizLearningBtn();
+}
+
+function answerQuiz(pos) {
+  if (quiz.answers[quiz.index]) return; /* answers are locked once given */
+  var q = quiz.run[quiz.index];
+  var correctPos = quiz.orders[quiz.index].indexOf(q.correct);
+  quiz.answers[quiz.index] = { pos: pos, correct: pos === correctPos };
+  renderQuizQuestion();
 }
 
 function finishQuiz() {
   el("quiz-area").hidden = true;
   el("quiz-results").hidden = false;
+  var c = quizCounts();
   var total = quiz.run.length;
-  var pct = total ? Math.round((quiz.correct / total) * 100) : 0;
+  var pct = total ? Math.round((c.right / total) * 100) : 0;
+  quiz.missed = quiz.run.filter(function (q, i) {
+    return quiz.answers[i] && !quiz.answers[i].correct;
+  });
   el("quiz-result-title").textContent =
-    "You scored " + quiz.correct + " of " + total + " (" + pct + "%)";
+    "You scored " + c.right + " of " + total + " (" + pct + "%)";
 
   var detail;
   if (quiz.review) {
@@ -527,8 +570,8 @@ function finishQuiz() {
   } else {
     var key = state.masechta.id + "-" + state.perek;
     var prev = state.quizBests[key];
-    if (!prev || quiz.correct > prev.correct) {
-      state.quizBests[key] = { correct: quiz.correct, total: total };
+    if (!prev || c.right > prev.correct) {
+      state.quizBests[key] = { correct: c.right, total: total };
       saveQuizBests(state.quizBests);
       detail = prev ? "That's a new best score for this perek!" : "Best score saved for this perek.";
     } else {
@@ -565,22 +608,42 @@ learningOnlyBox.addEventListener("change", function () {
   renderCard();
 });
 
-el("back-btn").addEventListener("click", showPicker);
+el("back-btn").addEventListener("click", function () { showModeChoice(state.perek); });
 
 el("mode-back-btn").addEventListener("click", showPicker);
 el("mode-flashcards-btn").addEventListener("click", function () { openPerek(state.perek); });
 el("mode-quiz-btn").addEventListener("click", function () { openQuiz(state.perek); });
+el("mode-quiz-reset-btn").addEventListener("click", function () {
+  delete state.quizBests[state.masechta.id + "-" + state.perek];
+  saveQuizBests(state.quizBests);
+  showModeChoice(state.perek);
+});
 
-el("quiz-back-btn").addEventListener("click", showPicker);
-el("quiz-picker-btn").addEventListener("click", showPicker);
+el("quiz-back-btn").addEventListener("click", function () { showModeChoice(state.perek); });
+el("quiz-picker-btn").addEventListener("click", function () { showModeChoice(state.perek); });
+el("quiz-prev-btn").addEventListener("click", function () {
+  if (quiz.index > 0) {
+    quiz.index--;
+    renderQuizQuestion();
+  }
+});
 el("quiz-next-btn").addEventListener("click", function () {
-  if (!quiz.answeredCurrent) return;
+  if (!quiz.answers[quiz.index]) return;
   if (quiz.index < quiz.run.length - 1) {
     quiz.index++;
     renderQuizQuestion();
   } else {
     finishQuiz();
   }
+});
+el("quiz-learning-btn").addEventListener("click", function () {
+  /* shares the flashcard progress store: the card shows up in the
+     flashcard "Review only Still learning" filter for this perek */
+  var id = quizCardId();
+  if (state.progress[id] === "learning") delete state.progress[id];
+  else state.progress[id] = "learning";
+  saveProgress(state.progress);
+  renderQuizLearningBtn();
 });
 el("quiz-review-btn").addEventListener("click", function () {
   beginQuizRun(quiz.missed, true, false);

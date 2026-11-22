@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mishnah Mastery — Flashcards</title>
+<title>Mishnah Mastery</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="site-header">
   <h1>Mishnah Mastery</h1>
-  <p class="subtitle">Flashcards</p>
+  <p class="subtitle">Flashcards · multiple-choice quiz · review</p>
 </header>
 
 <main>
@@ -43,13 +43,17 @@
       </button>
     </div>
 
+    <div class="deck-actions">
+      <button type="button" id="mode-quiz-reset-btn" class="btn btn-text" hidden>Reset quiz best score for this perek</button>
+    </div>
+
     <p id="mode-status" class="status-line" role="status"></p>
   </section>
 
   <!-- Study view -->
   <section id="study-view" hidden aria-label="Study cards">
     <div class="study-topbar">
-      <button type="button" id="back-btn" class="btn btn-secondary">← All Perakim</button>
+      <button type="button" id="back-btn" class="btn btn-secondary">← Mode choice</button>
       <span id="study-title" class="study-title"></span>
     </div>
 
@@ -58,7 +62,10 @@
         <span id="progress-text"></span>
         <span id="deck-position"></span>
       </div>
-      <div class="progress-bar"><div id="progress-fill"></div></div>
+      <div class="progress-bar">
+        <div id="progress-known" class="seg seg-known"></div>
+        <div id="progress-learning" class="seg seg-needs"></div>
+      </div>
     </div>
 
     <label class="filter-row">
@@ -99,7 +106,7 @@
   <!-- Quiz view -->
   <section id="quiz-view" hidden aria-label="Multiple choice quiz">
     <div class="study-topbar">
-      <button type="button" id="quiz-back-btn" class="btn btn-secondary">← All Perakim</button>
+      <button type="button" id="quiz-back-btn" class="btn btn-secondary">← Mode choice</button>
       <span id="quiz-title" class="study-title"></span>
     </div>
 
@@ -108,7 +115,10 @@
         <span id="quiz-score-text"></span>
         <span id="quiz-position"></span>
       </div>
-      <div class="progress-bar"><div id="quiz-progress-fill"></div></div>
+      <div class="progress-bar">
+        <div id="quiz-seg-right" class="seg seg-known"></div>
+        <div id="quiz-seg-wrong" class="seg seg-needs"></div>
+      </div>
     </div>
 
     <div id="quiz-area">
@@ -123,7 +133,12 @@
       <div id="quiz-options" class="quiz-options"></div>
       <p id="quiz-feedback" class="quiz-feedback" role="status"></p>
 
+      <div class="mark-controls quiz-mark">
+        <button type="button" id="quiz-learning-btn" class="btn btn-learning">Still learning</button>
+      </div>
+
       <div class="controls quiz-controls">
+        <button type="button" id="quiz-prev-btn" class="btn btn-secondary" disabled>← Previous</button>
         <button type="button" id="quiz-next-btn" class="btn btn-primary" disabled>Next →</button>
       </div>
     </div>
@@ -136,7 +151,7 @@
       <div class="quiz-result-actions">
         <button type="button" id="quiz-review-btn" class="btn btn-primary">Review the ones I missed</button>
         <button type="button" id="quiz-retry-btn" class="btn btn-secondary">Retry this perek</button>
-        <button type="button" id="quiz-picker-btn" class="btn btn-secondary">Back to picker</button>
+        <button type="button" id="quiz-picker-btn" class="btn btn-secondary">Back to mode choice</button>
       </div>
     </div>
   </section>
