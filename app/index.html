@@ -43,6 +43,12 @@
       </button>
     </div>
 
+    <div class="quiz-mode-row" role="group" aria-label="Quiz answer mode">
+      <span class="quiz-mode-label">Quiz answers:</span>
+      <button type="button" id="quiz-mode-standard" class="mode-toggle-btn" aria-pressed="true">Standard — one try</button>
+      <button type="button" id="quiz-mode-second" class="mode-toggle-btn" aria-pressed="false">Second chance</button>
+    </div>
+
     <div class="deck-actions">
       <button type="button" id="mode-quiz-reset-btn" class="btn btn-text" hidden>Reset quiz best score for this perek</button>
     </div>
@@ -53,9 +59,10 @@
   <!-- Study view -->
   <section id="study-view" hidden aria-label="Study cards">
     <div class="study-topbar">
-      <button type="button" id="back-btn" class="btn btn-secondary">← Mode choice</button>
-      <span id="study-title" class="study-title"></span>
+      <button type="button" id="back-btn" class="btn btn-secondary">← Flashcards / Quiz</button>
+      <button type="button" id="study-title" class="study-title title-btn" aria-haspopup="true" aria-expanded="false"></button>
     </div>
+    <div id="study-switch" class="switch-panel" hidden></div>
 
     <div class="progress-wrap" aria-label="Progress in this perek">
       <div class="progress-meta">
@@ -99,6 +106,7 @@
     </div>
 
     <div class="deck-actions">
+      <button type="button" id="next-perek-btn" class="btn btn-secondary">Next perek →</button>
       <button type="button" id="reset-perek-btn" class="btn btn-text">Reset progress for this perek</button>
     </div>
   </section>
@@ -106,9 +114,10 @@
   <!-- Quiz view -->
   <section id="quiz-view" hidden aria-label="Multiple choice quiz">
     <div class="study-topbar">
-      <button type="button" id="quiz-back-btn" class="btn btn-secondary">← Mode choice</button>
-      <span id="quiz-title" class="study-title"></span>
+      <button type="button" id="quiz-back-btn" class="btn btn-secondary">← Flashcards / Quiz</button>
+      <button type="button" id="quiz-title" class="study-title title-btn" aria-haspopup="true" aria-expanded="false"></button>
     </div>
+    <div id="quiz-switch" class="switch-panel" hidden></div>
 
     <div class="progress-wrap" aria-label="Quiz progress">
       <div class="progress-meta">
@@ -117,6 +126,7 @@
       </div>
       <div class="progress-bar">
         <div id="quiz-seg-right" class="seg seg-known"></div>
+        <div id="quiz-seg-second" class="seg seg-second"></div>
         <div id="quiz-seg-wrong" class="seg seg-needs"></div>
       </div>
     </div>
@@ -126,6 +136,7 @@
         <div class="card-meta">
           <span id="quiz-ref" class="card-ref"></span>
           <span id="quiz-tag" class="chip"></span>
+          <span id="quiz-state" class="card-state"></span>
         </div>
         <div id="quiz-question" class="card-body"></div>
       </article>
@@ -151,6 +162,7 @@
       <div class="quiz-result-actions">
         <button type="button" id="quiz-review-btn" class="btn btn-primary">Review the ones I missed</button>
         <button type="button" id="quiz-retry-btn" class="btn btn-secondary">Retry this perek</button>
+        <button type="button" id="quiz-next-perek-btn" class="btn btn-primary" hidden>Next perek →</button>
         <button type="button" id="quiz-picker-btn" class="btn btn-secondary">Back to mode choice</button>
       </div>
     </div>

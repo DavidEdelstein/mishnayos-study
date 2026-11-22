@@ -9,6 +9,7 @@
   --know:#1e7a34;
   --learning:#b45309;
   --wrong:#b3261e;
+  --second:#f59e0b;
   --chip-mishnah:#e8eef4;
   --chip-bartenura:#fdf0e0;
   --radius:14px;
@@ -52,12 +53,21 @@ main{max-width:680px;margin:0 auto;padding:8px 16px 24px}
 /* Study */
 .study-topbar{display:flex;align-items:center;gap:12px;margin-top:8px}
 .study-title{font-weight:700;font-size:1.1rem}
+.title-btn{appearance:none;background:none;border:none;font:inherit;color:inherit;cursor:pointer;text-align:left;padding:4px 2px}
+.switch-panel{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 2px;padding:10px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface)}
+.switch-panel[hidden]{display:none}
+.switch-btn{
+  appearance:none;border:1px solid var(--border);background:var(--bg);
+  border-radius:99px;padding:8px 14px;font:inherit;font-weight:600;cursor:pointer;color:inherit;
+}
+.switch-btn.is-current{border-color:var(--accent);outline:2px solid var(--accent);outline-offset:-1px}
 .progress-wrap{margin:16px 0 8px}
 .progress-meta{display:flex;justify-content:space-between;font-size:.9rem;color:var(--muted);margin-bottom:6px}
 .progress-bar{height:10px;background:#e9e4da;border-radius:99px;overflow:hidden;display:flex}
 .seg{height:100%;width:0;transition:width .25s ease}
 .seg-known{background:var(--know)}
 .seg-needs{background:var(--wrong)}
+.seg-second{background:var(--second)}
 .filter-row{display:flex;align-items:center;gap:10px;padding:10px 2px;font-size:.98rem;cursor:pointer}
 .filter-row input{width:22px;height:22px;accent-color:var(--accent)}
 
@@ -91,7 +101,14 @@ main{max-width:680px;margin:0 auto;padding:8px 16px 24px}
 .btn-know{background:var(--know);color:#fff;border-color:var(--know)}
 .btn-learning{background:#fff7ed;color:var(--learning);border-color:var(--learning)}
 .btn-text{background:none;border:none;color:var(--muted);text-decoration:underline;font-weight:500;min-height:44px}
-.deck-actions{text-align:center;margin-top:10px}
+.deck-actions{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;margin-top:10px}
+.quiz-mode-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:16px}
+.quiz-mode-label{color:var(--muted);font-weight:600}
+.mode-toggle-btn{
+  appearance:none;border:1px solid var(--border);background:var(--surface);
+  border-radius:99px;padding:10px 14px;font:inherit;font-weight:600;cursor:pointer;color:inherit;min-height:44px;
+}
+.mode-toggle-btn[aria-pressed="true"]{border-color:var(--accent);outline:2px solid var(--accent);outline-offset:-1px}
 
 /* Quiz */
 .quiz-card{cursor:default;min-height:0}

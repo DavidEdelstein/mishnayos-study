@@ -57,6 +57,31 @@ function saveQuizBests(bests) {
   }
 }
 
+/* ---------- quiz answer-mode setting ("standard" one-try, or
+   "second" for a second chance) — its own key; existing stored
+   progress and best scores are untouched ---------- */
+
+var QUIZ_SETTINGS_KEY = "mishnayos-study-quiz-settings-v1";
+
+function loadQuizSettings() {
+  try {
+    var raw = localStorage.getItem(QUIZ_SETTINGS_KEY);
+    var parsed = raw ? JSON.parse(raw) : {};
+    if (parsed && (parsed.mode === "second" || parsed.mode === "standard")) {
+      return { mode: parsed.mode };
+    }
+  } catch (e) { /* fall through to the default */ }
+  return { mode: "standard" };
+}
+
+function saveQuizSettings(settings) {
+  try {
+    localStorage.setItem(QUIZ_SETTINGS_KEY, JSON.stringify(settings));
+  } catch (e) {
+    /* storage unavailable — the setting simply won't persist */
+  }
+}
+
 function cardId(masechtaId, perek, mishnah, indexInMishnah) {
   return masechtaId + "-" + perek + "-" + mishnah + "-" + indexInMishnah;
 }
@@ -94,21 +119,28 @@ var quiz = {
   index: 0,
   orders: [],          // per-question shuffled option order (fixed for the run,
                        // so the display is stable when navigating back and forth)
-  answers: [],         // per-question { pos, correct } once answered, else null;
-                       // an answer is locked once given — viewing it again never changes it
+  answers: [],         // per-question { pos, outcome, firstWrongPos } once finally
+                       // answered, else null. outcome is "right" (first try),
+                       // "second" (right on the second try) or "wrong"; an
+                       // answer is locked once given — viewing it again
+                       // never changes it
+  attempts: [],        // per-question first wrong pick in second-chance mode
+                       // while the question is still unanswered, else null
   missed: [],          // question objects missed in the current run
-  review: false        // true when this run is a missed-questions review
+  review: false,       // true when this run is a missed-questions review
+  secondChance: false  // answer mode captured when the run begins
 };
 
 function quizCounts() {
-  var right = 0, wrong = 0;
+  var right = 0, second = 0, wrong = 0;
   quiz.answers.forEach(function (a) {
     if (a) {
-      if (a.correct) right++;
+      if (a.outcome === "right") right++;
+      else if (a.outcome === "second") second++;
       else wrong++;
     }
   });
-  return { right: right, wrong: wrong, answered: right + wrong };
+  return { right: right, second: second, wrong: wrong, answered: right + second + wrong };
 }
 
 /* ---------- dom ---------- */
@@ -200,6 +232,7 @@ function renderPerekPicker() {
 /* ---------- mode choice ---------- */
 
 function showPicker() {
+  hideSwitchPanels();
   studyView.hidden = true;
   quizView.hidden = true;
   modeView.hidden = true;
@@ -220,11 +253,60 @@ function showModeChoice(perek) {
     ((best && best.total) ? best.correct : 0) + " / " + total + " best score";
   el("mode-quiz-reset-btn").hidden = !(best && best.total);
   el("mode-status").textContent = "";
+  renderQuizModeSetting();
+  hideSwitchPanels();
   pickerView.hidden = true;
   studyView.hidden = true;
   quizView.hidden = true;
   modeView.hidden = false;
   window.scrollTo(0, 0);
+}
+
+function renderQuizModeSetting() {
+  var mode = loadQuizSettings().mode;
+  el("quiz-mode-standard").setAttribute("aria-pressed", mode === "standard" ? "true" : "false");
+  el("quiz-mode-second").setAttribute("aria-pressed", mode === "second" ? "true" : "false");
+}
+
+/* ---------- in-mode perek switcher ----------
+   Tapping the current perek title (in the study view or the quiz view)
+   opens a list of this masechta's perakim; choosing one loads it in the
+   SAME mode, so the user never has to back out to the picker mid-study. */
+
+function hideSwitchPanels() {
+  el("study-switch").hidden = true;
+  el("quiz-switch").hidden = true;
+  el("study-title").setAttribute("aria-expanded", "false");
+  el("quiz-title").setAttribute("aria-expanded", "false");
+}
+
+function buildSwitchPanel(panel, onPick) {
+  panel.innerHTML = "";
+  var m = state.masechta;
+  for (var p = 1; p <= m.perekCount; p++) {
+    (function (perek) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "switch-btn" + (perek === state.perek ? " is-current" : "");
+      btn.textContent = "Perek " + perek;
+      btn.addEventListener("click", function () {
+        panel.hidden = true;
+        onPick(perek);
+      });
+      panel.appendChild(btn);
+    })(p);
+  }
+}
+
+function toggleSwitchPanel(panel, titleBtn, onPick) {
+  if (panel.hidden) {
+    buildSwitchPanel(panel, onPick);
+    panel.hidden = false;
+    titleBtn.setAttribute("aria-expanded", "true");
+  } else {
+    panel.hidden = true;
+    titleBtn.setAttribute("aria-expanded", "false");
+  }
 }
 
 /* ---------- data loading ---------- */
@@ -274,10 +356,11 @@ function openPerek(perek) {
       try {
         localStorage.setItem(SELECTION_KEY, JSON.stringify({ masechta: m.id, perek: perek }));
       } catch (e) { /* ignore */ }
+      hideSwitchPanels();
       pickerView.hidden = true;
       modeView.hidden = true;
       studyView.hidden = false;
-      studyTitle.textContent = m.display + " — Perek " + perek;
+      studyTitle.textContent = m.display + " — Perek " + perek + " ▾";
       renderCard();
       window.scrollTo(0, 0);
     })
@@ -323,6 +406,8 @@ function renderProgress() {
 
 function renderCard() {
   renderProgress();
+  /* end-of-set action: jump straight to the next perek, same mode */
+  el("next-perek-btn").hidden = state.perek >= state.masechta.perekCount;
   var card = currentCard();
 
   if (!card) {
@@ -432,10 +517,12 @@ function openQuiz(perek) {
       status.textContent = "";
       state.perek = perek;
       quiz.all = data.questions || [];
+      hideSwitchPanels();
       modeView.hidden = true;
       pickerView.hidden = true;
+      studyView.hidden = true;
       quizView.hidden = false;
-      el("quiz-title").textContent = m.display + " — Perek " + perek + " · Quiz";
+      el("quiz-title").textContent = m.display + " — Perek " + perek + " · Quiz ▾";
       beginQuizRun(quiz.all, false, false);
       window.scrollTo(0, 0);
     })
@@ -452,9 +539,13 @@ function beginQuizRun(questions, review, shuffleQuestions) {
      same when the user navigates back to view an earlier question */
   quiz.orders = quiz.run.map(function () { return shuffled([0, 1, 2, 3]); });
   quiz.answers = quiz.run.map(function () { return null; });
+  quiz.attempts = quiz.run.map(function () { return null; });
   quiz.index = 0;
   quiz.missed = [];
   quiz.review = review;
+  /* the answer mode is captured now, so changing the setting on the
+     mode-choice screen mid-run never alters a run already in progress */
+  quiz.secondChance = loadQuizSettings().mode === "second";
   el("quiz-results").hidden = true;
   el("quiz-area").hidden = false;
   renderQuizQuestion();
@@ -463,12 +554,15 @@ function beginQuizRun(questions, review, shuffleQuestions) {
 function renderQuizScore() {
   var c = quizCounts();
   var total = quiz.run.length;
-  el("quiz-score-text").textContent =
-    c.right + " right · " + c.wrong + " wrong · " + (total - c.answered) + " to go";
+  var text = c.right + " right · ";
+  if (quiz.secondChance) text += c.second + " on a second try · ";
+  text += c.wrong + " wrong · " + (total - c.answered) + " to go";
+  el("quiz-score-text").textContent = text;
   el("quiz-position").textContent = total
     ? "Question " + (quiz.index + 1) + " of " + total
     : "";
   el("quiz-seg-right").style.width = total ? Math.round((c.right / total) * 100) + "%" : "0%";
+  el("quiz-seg-second").style.width = total ? Math.round((c.second / total) * 100) + "%" : "0%";
   el("quiz-seg-wrong").style.width = total ? Math.round((c.wrong / total) * 100) + "%" : "0%";
 }
 
@@ -494,12 +588,26 @@ function renderQuizQuestion() {
   renderQuizScore();
   var q = quiz.run[quiz.index];
   var ans = quiz.answers[quiz.index];
+  var pending = quiz.attempts[quiz.index]; /* first wrong pick (second-chance
+                                              mode) while still unanswered */
 
   el("quiz-ref").textContent = state.masechta.display + " " + q.mishnah;
   var tag = el("quiz-tag");
   tag.textContent = "[" + q.tag + "]";
   tag.className = "chip " + (q.tag === "Bartenura" ? "chip-bartenura" : "chip-mishnah");
   el("quiz-question").textContent = q.q;
+
+  /* a visible "Still learning" tag on the question itself, like the one
+     on a flashcard — shown however the card was marked (by hand in
+     either mode, or automatically after a wrong answer) */
+  var qState = el("quiz-state");
+  if (state.progress[quizCardId()] === "learning") {
+    qState.textContent = "Still learning";
+    qState.className = "card-state is-learning";
+  } else {
+    qState.textContent = "";
+    qState.className = "card-state";
+  }
 
   /* the stored "correct" index refers to the unshuffled array; the
      display order for this question is quiz.orders[quiz.index] */
@@ -516,7 +624,12 @@ function renderQuizQuestion() {
       /* already answered: locked — show the recorded result, no changes */
       btn.disabled = true;
       if (pos === correctPos) btn.className = "option-btn is-correct";
-      else if (pos === ans.pos) btn.className = "option-btn is-wrong";
+      else if (pos === ans.pos || pos === ans.firstWrongPos) btn.className = "option-btn is-wrong";
+    } else if (pos === pending) {
+      /* second-chance mode: the first wrong pick stays visible and
+         disabled, and the correct answer is NOT revealed */
+      btn.disabled = true;
+      btn.className = "option-btn is-wrong";
     } else {
       btn.addEventListener("click", function () { answerQuiz(pos); });
     }
@@ -524,11 +637,17 @@ function renderQuizQuestion() {
   });
 
   var fb = el("quiz-feedback");
-  if (ans && ans.correct) {
+  if (ans && ans.outcome === "right") {
     fb.textContent = "Correct ✓";
+    fb.className = "quiz-feedback is-correct";
+  } else if (ans && ans.outcome === "second") {
+    fb.textContent = "Correct — on your second try ✓";
     fb.className = "quiz-feedback is-correct";
   } else if (ans) {
     fb.textContent = "Not quite — the correct answer is highlighted.";
+    fb.className = "quiz-feedback is-wrong";
+  } else if (pending !== null) {
+    fb.textContent = "Not correct — try again.";
     fb.className = "quiz-feedback is-wrong";
   } else {
     fb.textContent = "";
@@ -537,7 +656,11 @@ function renderQuizQuestion() {
 
   el("quiz-prev-btn").disabled = quiz.index <= 0;
   var next = el("quiz-next-btn");
-  next.disabled = !ans;
+  /* Next opens when the question is answered — or when it is flagged
+     Still learning while unanswered: a deferred question stays in
+     "to go", keeps its flag, and can be answered later via Previous */
+  var deferred = !ans && state.progress[quizCardId()] === "learning";
+  next.disabled = !(ans || deferred);
   next.textContent = quiz.index >= quiz.run.length - 1 ? "See results" : "Next →";
   renderQuizLearningBtn();
 }
@@ -546,7 +669,26 @@ function answerQuiz(pos) {
   if (quiz.answers[quiz.index]) return; /* answers are locked once given */
   var q = quiz.run[quiz.index];
   var correctPos = quiz.orders[quiz.index].indexOf(q.correct);
-  quiz.answers[quiz.index] = { pos: pos, correct: pos === correctPos };
+  var firstWrong = quiz.attempts[quiz.index];
+
+  if (pos === correctPos) {
+    quiz.answers[quiz.index] = {
+      pos: pos,
+      outcome: firstWrong !== null ? "second" : "right",
+      firstWrongPos: firstWrong
+    };
+  } else if (quiz.secondChance && firstWrong === null) {
+    /* second-chance mode, first wrong pick: no reveal, only the picked
+       option is disabled, and the question stays unanswered */
+    quiz.attempts[quiz.index] = pos;
+  } else {
+    quiz.answers[quiz.index] = { pos: pos, outcome: "wrong", firstWrongPos: firstWrong };
+    /* a question registered wrong automatically joins the still-learning
+       pool — the same shared store the flashcards use. (Correct answers,
+       first- or second-try, never change a card's state.) */
+    state.progress[quizCardId()] = "learning";
+    saveProgress(state.progress);
+  }
   renderQuizQuestion();
 }
 
@@ -557,7 +699,7 @@ function finishQuiz() {
   var total = quiz.run.length;
   var pct = total ? Math.round((c.right / total) * 100) : 0;
   quiz.missed = quiz.run.filter(function (q, i) {
-    return quiz.answers[i] && !quiz.answers[i].correct;
+    return quiz.answers[i] && quiz.answers[i].outcome === "wrong";
   });
   el("quiz-result-title").textContent =
     "You scored " + c.right + " of " + total + " (" + pct + "%)";
@@ -571,7 +713,15 @@ function finishQuiz() {
     var key = state.masechta.id + "-" + state.perek;
     var prev = state.quizBests[key];
     if (!prev || c.right > prev.correct) {
-      state.quizBests[key] = { correct: c.right, total: total };
+      /* the stored best stays comparable across modes: "correct" is
+         always the first-try count; the run's mode and its second-try
+         count ride along for the record */
+      state.quizBests[key] = {
+        correct: c.right,
+        total: total,
+        mode: quiz.secondChance ? "second" : "standard",
+        secondTry: c.second
+      };
       saveQuizBests(state.quizBests);
       detail = prev ? "That's a new best score for this perek!" : "Best score saved for this perek.";
     } else {
@@ -580,8 +730,12 @@ function finishQuiz() {
     }
   }
   if (quiz.missed.length === 0) detail += " You didn't miss a single one.";
+  if (c.second > 0) {
+    detail = "Plus " + c.second + " on a second try. " + detail;
+  }
   el("quiz-result-detail").textContent = detail;
   el("quiz-review-btn").hidden = quiz.missed.length === 0;
+  el("quiz-next-perek-btn").hidden = state.perek >= state.masechta.perekCount;
   window.scrollTo(0, 0);
 }
 
@@ -628,7 +782,11 @@ el("quiz-prev-btn").addEventListener("click", function () {
   }
 });
 el("quiz-next-btn").addEventListener("click", function () {
-  if (!quiz.answers[quiz.index]) return;
+  var ans = quiz.answers[quiz.index];
+  /* a Still-learning flag on an unanswered question defers it, so Next
+     is allowed; an unanswered, unflagged question still blocks */
+  var deferred = !ans && state.progress[quizCardId()] === "learning";
+  if (!ans && !deferred) return;
   if (quiz.index < quiz.run.length - 1) {
     quiz.index++;
     renderQuizQuestion();
@@ -643,13 +801,42 @@ el("quiz-learning-btn").addEventListener("click", function () {
   if (state.progress[id] === "learning") delete state.progress[id];
   else state.progress[id] = "learning";
   saveProgress(state.progress);
-  renderQuizLearningBtn();
+  /* re-render the whole question: the tag, and whether Next is open
+     for an unanswered question, both depend on this flag */
+  renderQuizQuestion();
 });
 el("quiz-review-btn").addEventListener("click", function () {
   beginQuizRun(quiz.missed, true, false);
 });
 el("quiz-retry-btn").addEventListener("click", function () {
   beginQuizRun(quiz.all, false, true);
+});
+
+el("study-title").addEventListener("click", function () {
+  toggleSwitchPanel(el("study-switch"), el("study-title"), function (perek) {
+    if (perek !== state.perek) openPerek(perek);
+  });
+});
+el("quiz-title").addEventListener("click", function () {
+  toggleSwitchPanel(el("quiz-switch"), el("quiz-title"), function (perek) {
+    /* switching perek mid-quiz abandons the run — no best is recorded,
+       exactly like quitting back to the mode-choice screen */
+    if (perek !== state.perek) openQuiz(perek);
+  });
+});
+el("next-perek-btn").addEventListener("click", function () {
+  if (state.perek < state.masechta.perekCount) openPerek(state.perek + 1);
+});
+el("quiz-next-perek-btn").addEventListener("click", function () {
+  if (state.perek < state.masechta.perekCount) openQuiz(state.perek + 1);
+});
+el("quiz-mode-standard").addEventListener("click", function () {
+  saveQuizSettings({ mode: "standard" });
+  renderQuizModeSetting();
+});
+el("quiz-mode-second").addEventListener("click", function () {
+  saveQuizSettings({ mode: "second" });
+  renderQuizModeSetting();
 });
 
 el("reset-perek-btn").addEventListener("click", function () {
