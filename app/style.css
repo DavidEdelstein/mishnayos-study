@@ -102,6 +102,9 @@ main{max-width:680px;margin:0 auto;padding:8px 16px 24px}
 .btn-learning{background:#fff7ed;color:var(--learning);border-color:var(--learning)}
 .btn-text{background:none;border:none;color:var(--muted);text-decoration:underline;font-weight:500;min-height:44px}
 .deck-actions{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;margin-top:10px}
+.perek-nav{display:flex;justify-content:space-between;gap:10px;width:100%;margin-top:10px}
+.perek-nav .btn{flex:1}
+.nav-hidden{visibility:hidden}
 .quiz-mode-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:16px}
 .quiz-mode-label{color:var(--muted);font-weight:600}
 .mode-toggle-btn{

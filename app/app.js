@@ -4,8 +4,8 @@
  * Mishnah Mastery — Flashcards + multiple-choice quiz
  * Static app: loads Q&A set JSON and MC quiz JSON from ../data/,
  * no build step, no backend. Flashcard progress (known / still learning,
- * per card) and best quiz scores live in localStorage only, under
- * separate keys.
+ * per card), best quiz scores, the quiz answer-mode setting and
+ * in-progress quiz runs live in localStorage only, under separate keys.
  */
 
 var MASECHTOS = [
@@ -82,6 +82,40 @@ function saveQuizSettings(settings) {
   }
 }
 
+/* ---------- in-progress quiz runs (Round 3, #26) — a full run is saved
+   per perek under its own key, so leaving mid-run and coming back
+   resumes it exactly. Review runs are never saved. Existing keys and
+   their stored shapes are untouched. ---------- */
+
+var QUIZ_RUNS_KEY = "mishnayos-study-quiz-runs-v1";
+
+function loadQuizRuns() {
+  try {
+    var raw = localStorage.getItem(QUIZ_RUNS_KEY);
+    var parsed = raw ? JSON.parse(raw) : {};
+    return (parsed && typeof parsed === "object") ? parsed : {};
+  } catch (e) {
+    return {};
+  }
+}
+
+function saveQuizRuns(runs) {
+  try {
+    localStorage.setItem(QUIZ_RUNS_KEY, JSON.stringify(runs));
+  } catch (e) {
+    /* storage unavailable — runs simply won't persist */
+  }
+}
+
+function savedRunFor(masechtaId, perek) {
+  return state.quizRuns[masechtaId + "-" + perek] || null;
+}
+
+function savedRunAnswered(saved) {
+  if (!saved || !saved.answers) return 0;
+  return saved.answers.filter(function (a) { return !!a; }).length;
+}
+
 function cardId(masechtaId, perek, mishnah, indexInMishnah) {
   return masechtaId + "-" + perek + "-" + mishnah + "-" + indexInMishnah;
 }
@@ -109,7 +143,8 @@ var state = {
   flipped: false,
   learningOnly: false,
   progress: loadProgress(),
-  quizBests: loadQuizBests()
+  quizBests: loadQuizBests(),
+  quizRuns: loadQuizRuns()
 };
 
 /* quiz run state */
@@ -213,12 +248,25 @@ function renderPerekPicker() {
       stats.appendChild(prog);
 
       var best = state.quizBests[m.id + "-" + perek];
+      var quizLine = document.createElement("span");
+      quizLine.className = "perek-quiz";
       if (best && best.total) {
-        var quizLine = document.createElement("span");
-        quizLine.className = "perek-quiz";
         quizLine.textContent = "Best quiz: " + best.correct + " / " + best.total +
           " (" + Math.round((best.correct / best.total) * 100) + "%)";
-        stats.appendChild(quizLine);
+      } else {
+        /* no best yet: the quiz line still shows, in the same neutral
+           form the mode-choice rows use */
+        quizLine.textContent = "0 / " + total + " best score";
+      }
+      stats.appendChild(quizLine);
+
+      var saved = savedRunFor(m.id, perek);
+      if (saved) {
+        var runLine = document.createElement("span");
+        runLine.className = "perek-quiz";
+        runLine.textContent = "Quiz in progress — " + savedRunAnswered(saved) +
+          " of " + saved.answers.length + " answered";
+        stats.appendChild(runLine);
       }
 
       btn.appendChild(name);
@@ -245,13 +293,24 @@ function showModeChoice(perek) {
   state.perek = perek;
   var m = state.masechta;
   var total = m.totals[perek - 1];
-  el("mode-title").textContent = m.display + " — Perek " + perek;
+  el("mode-title").textContent = m.display + " — Perek " + perek + " ▾";
   el("mode-flashcards-note").textContent =
     knownCountFor(state.progress, m.id, perek) + " / " + total + " known";
   var best = state.quizBests[m.id + "-" + perek];
-  el("mode-quiz-note").textContent =
-    ((best && best.total) ? best.correct : 0) + " / " + total + " best score";
-  el("mode-quiz-reset-btn").hidden = !(best && best.total);
+  var quizNote = ((best && best.total) ? best.correct : 0) + " / " + total + " best score";
+  var saved = savedRunFor(m.id, perek);
+  if (saved) {
+    /* a saved in-progress run is named here too, so resuming it is
+       discoverable before entering the quiz */
+    quizNote += " · in progress — " + savedRunAnswered(saved) + " of " +
+      saved.answers.length + " answered";
+  }
+  el("mode-quiz-note").textContent = quizNote;
+  /* the reset clears the best AND any saved in-progress run, so it is
+     offered when either exists */
+  el("mode-quiz-reset-btn").hidden = !((best && best.total) || saved);
+  el("mode-prev-perek-btn").classList.toggle("nav-hidden", perek <= 1);
+  el("mode-next-perek-btn").classList.toggle("nav-hidden", perek >= m.perekCount);
   el("mode-status").textContent = "";
   renderQuizModeSetting();
   hideSwitchPanels();
@@ -269,15 +328,18 @@ function renderQuizModeSetting() {
 }
 
 /* ---------- in-mode perek switcher ----------
-   Tapping the current perek title (in the study view or the quiz view)
-   opens a list of this masechta's perakim; choosing one loads it in the
-   SAME mode, so the user never has to back out to the picker mid-study. */
+   Tapping the current perek title (on the mode-choice screen, in the
+   study view or in the quiz view) opens a list of this masechta's
+   perakim; choosing one loads it in the SAME context, so the user never
+   has to back out to the picker mid-study. */
 
 function hideSwitchPanels() {
   el("study-switch").hidden = true;
   el("quiz-switch").hidden = true;
+  el("mode-switch").hidden = true;
   el("study-title").setAttribute("aria-expanded", "false");
   el("quiz-title").setAttribute("aria-expanded", "false");
+  el("mode-title").setAttribute("aria-expanded", "false");
 }
 
 function buildSwitchPanel(panel, onPick) {
@@ -406,8 +468,11 @@ function renderProgress() {
 
 function renderCard() {
   renderProgress();
-  /* end-of-set action: jump straight to the next perek, same mode */
-  el("next-perek-btn").hidden = state.perek >= state.masechta.perekCount;
+  /* perek-to-perek movement in both directions, same mode; each end
+     button is visibility-hidden at its end of the masechta so the
+     pair keeps its left/right layout */
+  el("prev-perek-btn").classList.toggle("nav-hidden", state.perek <= 1);
+  el("next-perek-btn").classList.toggle("nav-hidden", state.perek >= state.masechta.perekCount);
   var card = currentCard();
 
   if (!card) {
@@ -523,7 +588,11 @@ function openQuiz(perek) {
       studyView.hidden = true;
       quizView.hidden = false;
       el("quiz-title").textContent = m.display + " — Perek " + perek + " · Quiz ▾";
-      beginQuizRun(quiz.all, false, false);
+      /* a saved in-progress run for this perek resumes exactly where
+         it was left; otherwise a fresh run begins */
+      var saved = savedRunFor(m.id, perek);
+      if (saved && savedRunIsValid(saved)) restoreQuizRun(saved);
+      else beginQuizRun(quiz.all, false, false);
       window.scrollTo(0, 0);
     })
     .catch(function () {
@@ -546,6 +615,66 @@ function beginQuizRun(questions, review, shuffleQuestions) {
   /* the answer mode is captured now, so changing the setting on the
      mode-choice screen mid-run never alters a run already in progress */
   quiz.secondChance = loadQuizSettings().mode === "second";
+  el("quiz-results").hidden = true;
+  el("quiz-area").hidden = false;
+  /* a fresh FULL run replaces any saved state for the perek (this is
+     also what "Retry this perek" does); review runs are never saved */
+  if (!review) persistQuizRun();
+  renderQuizQuestion();
+}
+
+/* ---------- saved in-progress runs (#26) ----------
+   A saved run stores everything needed to resume exactly: the run's
+   question order (as indexes into quiz.all), each question's shuffled
+   option order, per-question answer state and pending second-chance
+   attempts, the current position, and the answer mode captured when
+   the run began — a resumed run keeps its original mode even if the
+   setting has changed since. Still-learning flags are NOT duplicated
+   here; they live in the shared progress store, which already
+   persists. */
+
+function persistQuizRun() {
+  if (quiz.review || !quiz.run.length) return;
+  state.quizRuns[state.masechta.id + "-" + state.perek] = {
+    runIdx: quiz.run.map(function (q) { return quiz.all.indexOf(q); }),
+    orders: quiz.orders.map(function (o) { return o.slice(); }),
+    answers: quiz.answers.map(function (a) {
+      return a ? { pos: a.pos, outcome: a.outcome, firstWrongPos: a.firstWrongPos } : null;
+    }),
+    attempts: quiz.attempts.slice(),
+    index: quiz.index,
+    secondChance: quiz.secondChance
+  };
+  saveQuizRuns(state.quizRuns);
+}
+
+function clearSavedRun() {
+  var key = state.masechta.id + "-" + state.perek;
+  if (state.quizRuns[key]) {
+    delete state.quizRuns[key];
+    saveQuizRuns(state.quizRuns);
+  }
+}
+
+function savedRunIsValid(saved) {
+  if (!saved || !saved.runIdx || !saved.answers || !saved.orders) return false;
+  if (saved.runIdx.length !== quiz.all.length) return false;
+  if (saved.answers.length !== saved.runIdx.length) return false;
+  return saved.runIdx.every(function (i) { return i >= 0 && i < quiz.all.length; });
+}
+
+function restoreQuizRun(saved) {
+  quiz.run = saved.runIdx.map(function (i) { return quiz.all[i]; });
+  quiz.orders = saved.orders.map(function (o) { return o.slice(); });
+  quiz.answers = saved.answers.map(function (a) {
+    return a ? { pos: a.pos, outcome: a.outcome, firstWrongPos: a.firstWrongPos } : null;
+  });
+  quiz.attempts = (saved.attempts || []).slice();
+  while (quiz.attempts.length < quiz.run.length) quiz.attempts.push(null);
+  quiz.index = Math.min(saved.index || 0, quiz.run.length - 1);
+  quiz.missed = [];
+  quiz.review = false;
+  quiz.secondChance = !!saved.secondChance;
   el("quiz-results").hidden = true;
   el("quiz-area").hidden = false;
   renderQuizQuestion();
@@ -656,11 +785,11 @@ function renderQuizQuestion() {
 
   el("quiz-prev-btn").disabled = quiz.index <= 0;
   var next = el("quiz-next-btn");
-  /* Next opens when the question is answered — or when it is flagged
-     Still learning while unanswered: a deferred question stays in
-     "to go", keeps its flag, and can be answered later via Previous */
-  var deferred = !ans && state.progress[quizCardId()] === "learning";
-  next.disabled = !(ans || deferred);
+  /* navigation is free (Round 3, #25): Next is always available, so the
+     user can move to any question without answering it or flagging it
+     first. The Still learning flag keeps its other meanings (pool
+     membership, the on-question tag) but no longer gates anything. */
+  next.disabled = false;
   next.textContent = quiz.index >= quiz.run.length - 1 ? "See results" : "Next →";
   renderQuizLearningBtn();
 }
@@ -689,6 +818,9 @@ function answerQuiz(pos) {
     state.progress[quizCardId()] = "learning";
     saveProgress(state.progress);
   }
+  /* every answer or attempt is saved at once, so the run can be
+     resumed exactly (review runs are never saved) */
+  persistQuizRun();
   renderQuizQuestion();
 }
 
@@ -698,9 +830,17 @@ function finishQuiz() {
   var c = quizCounts();
   var total = quiz.run.length;
   var pct = total ? Math.round((c.right / total) * 100) : 0;
+  var unanswered = total - c.answered;
+  /* questions left unanswered at the finish count as not right, and
+     join the missed review alongside the wrong ones (Round 3, #25).
+     They do NOT join the still-learning pool — no wrong was
+     registered; only a manual Still learning flag puts them there. */
   quiz.missed = quiz.run.filter(function (q, i) {
-    return quiz.answers[i] && quiz.answers[i].outcome === "wrong";
+    return !quiz.answers[i] || quiz.answers[i].outcome === "wrong";
   });
+  /* finishing a full run clears its saved state (the best below is
+     its record now); review runs were never saved */
+  if (!quiz.review) clearSavedRun();
   el("quiz-result-title").textContent =
     "You scored " + c.right + " of " + total + " (" + pct + "%)";
 
@@ -729,13 +869,18 @@ function finishQuiz() {
         " (" + Math.round((prev.correct / prev.total) * 100) + "%).";
     }
   }
+  if (unanswered > 0) {
+    detail += " " + unanswered + (unanswered === 1 ? " question was" : " questions were") +
+      " left unanswered — counted as not right, and included in the review.";
+  }
   if (quiz.missed.length === 0) detail += " You didn't miss a single one.";
   if (c.second > 0) {
     detail = "Plus " + c.second + " on a second try. " + detail;
   }
   el("quiz-result-detail").textContent = detail;
   el("quiz-review-btn").hidden = quiz.missed.length === 0;
-  el("quiz-next-perek-btn").hidden = state.perek >= state.masechta.perekCount;
+  el("quiz-prev-perek-btn").classList.toggle("nav-hidden", state.perek <= 1);
+  el("quiz-next-perek-btn").classList.toggle("nav-hidden", state.perek >= state.masechta.perekCount);
   window.scrollTo(0, 0);
 }
 
@@ -768,8 +913,11 @@ el("mode-back-btn").addEventListener("click", showPicker);
 el("mode-flashcards-btn").addEventListener("click", function () { openPerek(state.perek); });
 el("mode-quiz-btn").addEventListener("click", function () { openQuiz(state.perek); });
 el("mode-quiz-reset-btn").addEventListener("click", function () {
+  /* clears BOTH the stored best and any saved in-progress run for
+     this perek; flashcard progress is untouched */
   delete state.quizBests[state.masechta.id + "-" + state.perek];
   saveQuizBests(state.quizBests);
+  clearSavedRun();
   showModeChoice(state.perek);
 });
 
@@ -778,17 +926,16 @@ el("quiz-picker-btn").addEventListener("click", function () { showModeChoice(sta
 el("quiz-prev-btn").addEventListener("click", function () {
   if (quiz.index > 0) {
     quiz.index--;
+    persistQuizRun();
     renderQuizQuestion();
   }
 });
 el("quiz-next-btn").addEventListener("click", function () {
-  var ans = quiz.answers[quiz.index];
-  /* a Still-learning flag on an unanswered question defers it, so Next
-     is allowed; an unanswered, unflagged question still blocks */
-  var deferred = !ans && state.progress[quizCardId()] === "learning";
-  if (!ans && !deferred) return;
+  /* navigation is free (Round 3, #25): no answer or flag is required
+     to move on — an unanswered question simply stays unanswered */
   if (quiz.index < quiz.run.length - 1) {
     quiz.index++;
+    persistQuizRun();
     renderQuizQuestion();
   } else {
     finishQuiz();
@@ -801,8 +948,9 @@ el("quiz-learning-btn").addEventListener("click", function () {
   if (state.progress[id] === "learning") delete state.progress[id];
   else state.progress[id] = "learning";
   saveProgress(state.progress);
-  /* re-render the whole question: the tag, and whether Next is open
-     for an unanswered question, both depend on this flag */
+  persistQuizRun();
+  /* re-render the whole question: the on-question tag depends on
+     this flag */
   renderQuizQuestion();
 });
 el("quiz-review-btn").addEventListener("click", function () {
@@ -812,6 +960,19 @@ el("quiz-retry-btn").addEventListener("click", function () {
   beginQuizRun(quiz.all, false, true);
 });
 
+el("mode-title").addEventListener("click", function () {
+  toggleSwitchPanel(el("mode-switch"), el("mode-title"), function (perek) {
+    /* picking a perek reloads the mode-choice screen for that perek —
+       its notes, reset and setting state come along */
+    showModeChoice(perek);
+  });
+});
+el("mode-prev-perek-btn").addEventListener("click", function () {
+  if (state.perek > 1) showModeChoice(state.perek - 1);
+});
+el("mode-next-perek-btn").addEventListener("click", function () {
+  if (state.perek < state.masechta.perekCount) showModeChoice(state.perek + 1);
+});
 el("study-title").addEventListener("click", function () {
   toggleSwitchPanel(el("study-switch"), el("study-title"), function (perek) {
     if (perek !== state.perek) openPerek(perek);
@@ -819,13 +980,20 @@ el("study-title").addEventListener("click", function () {
 });
 el("quiz-title").addEventListener("click", function () {
   toggleSwitchPanel(el("quiz-switch"), el("quiz-title"), function (perek) {
-    /* switching perek mid-quiz abandons the run — no best is recorded,
-       exactly like quitting back to the mode-choice screen */
+    /* switching perek mid-quiz PARKS the current run: it is saved
+       continuously, so it stays resumable — no best is recorded
+       unless the run is finished (Round 3, #26) */
     if (perek !== state.perek) openQuiz(perek);
   });
 });
+el("prev-perek-btn").addEventListener("click", function () {
+  if (state.perek > 1) openPerek(state.perek - 1);
+});
 el("next-perek-btn").addEventListener("click", function () {
   if (state.perek < state.masechta.perekCount) openPerek(state.perek + 1);
+});
+el("quiz-prev-perek-btn").addEventListener("click", function () {
+  if (state.perek > 1) openQuiz(state.perek - 1);
 });
 el("quiz-next-perek-btn").addEventListener("click", function () {
   if (state.perek < state.masechta.perekCount) openQuiz(state.perek + 1);

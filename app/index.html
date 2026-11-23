@@ -28,8 +28,9 @@
   <section id="mode-view" hidden aria-label="Choose a study mode">
     <div class="study-topbar">
       <button type="button" id="mode-back-btn" class="btn btn-secondary">← All Perakim</button>
-      <span id="mode-title" class="study-title"></span>
+      <button type="button" id="mode-title" class="study-title title-btn" aria-haspopup="true" aria-expanded="false"></button>
     </div>
+    <div id="mode-switch" class="switch-panel" hidden></div>
 
     <h2 class="section-title">How do you want to study?</h2>
     <div class="picker-list">
@@ -49,8 +50,13 @@
       <button type="button" id="quiz-mode-second" class="mode-toggle-btn" aria-pressed="false">Second chance</button>
     </div>
 
+    <div class="perek-nav">
+      <button type="button" id="mode-prev-perek-btn" class="btn btn-secondary">← Previous perek</button>
+      <button type="button" id="mode-next-perek-btn" class="btn btn-secondary">Next perek →</button>
+    </div>
+
     <div class="deck-actions">
-      <button type="button" id="mode-quiz-reset-btn" class="btn btn-text" hidden>Reset quiz best score for this perek</button>
+      <button type="button" id="mode-quiz-reset-btn" class="btn btn-text" hidden>Reset quiz best score and saved progress for this perek</button>
     </div>
 
     <p id="mode-status" class="status-line" role="status"></p>
@@ -106,7 +112,10 @@
     </div>
 
     <div class="deck-actions">
-      <button type="button" id="next-perek-btn" class="btn btn-secondary">Next perek →</button>
+      <div class="perek-nav">
+        <button type="button" id="prev-perek-btn" class="btn btn-secondary">← Previous perek</button>
+        <button type="button" id="next-perek-btn" class="btn btn-secondary">Next perek →</button>
+      </div>
       <button type="button" id="reset-perek-btn" class="btn btn-text">Reset progress for this perek</button>
     </div>
   </section>
@@ -150,7 +159,7 @@
 
       <div class="controls quiz-controls">
         <button type="button" id="quiz-prev-btn" class="btn btn-secondary" disabled>← Previous</button>
-        <button type="button" id="quiz-next-btn" class="btn btn-primary" disabled>Next →</button>
+        <button type="button" id="quiz-next-btn" class="btn btn-primary">Next →</button>
       </div>
     </div>
 
@@ -162,7 +171,10 @@
       <div class="quiz-result-actions">
         <button type="button" id="quiz-review-btn" class="btn btn-primary">Review the ones I missed</button>
         <button type="button" id="quiz-retry-btn" class="btn btn-secondary">Retry this perek</button>
-        <button type="button" id="quiz-next-perek-btn" class="btn btn-primary" hidden>Next perek →</button>
+        <div class="perek-nav">
+          <button type="button" id="quiz-prev-perek-btn" class="btn btn-secondary">← Previous perek</button>
+          <button type="button" id="quiz-next-perek-btn" class="btn btn-primary">Next perek →</button>
+        </div>
         <button type="button" id="quiz-picker-btn" class="btn btn-secondary">Back to mode choice</button>
       </div>
     </div>
