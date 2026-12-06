@@ -59,6 +59,40 @@ phone on the desktop.
   own world — the opposing opinion, a neighboring case, an attribution swap —
   never silly or trick options.
 
+## How accuracy is verified
+
+This material is produced with AI assistance, and we don't ask anyone to trust
+it on faith. The process is the guarantee, and it is documented here so anyone
+can judge it.
+
+1. **Sources are fixed first.** For each perek, the Mishnah text and
+   Bartenura's commentary are captured once and stored. Drafting works only
+   from those fixed texts — never from memory or a shifting online page.
+2. **Every answer must show its source.** Each question-and-answer card
+   carries an `evidence` field quoting the exact Hebrew words of the Mishnah
+   or Bartenura that the answer rests on. A card without a quote does not
+   enter the set.
+3. **A program checks every quote, word for word.** Before a perek is
+   accepted, a script (`qa/verify_set.py`) mechanically confirms that each
+   card's evidence quote literally appears in the correct source — Mishnah
+   quotes in the Mishnah, Bartenura quotes in Bartenura — together with the
+   tagging and coverage rules above. The check is deterministic: same sets,
+   same sources, same result, every time. Nothing is locked until it passes.
+4. **Everything is built from the verified sets.** The app loads the sets
+   directly, and the PDFs are compiled from them — never the other way
+   around. Whatever format you read traces back to the same checked data.
+
+What this process can and cannot promise: the mechanical check guarantees
+that no answer is invented — every answer is anchored to a real, quoted line
+of the Mishnah or Bartenura, verified by a program rather than by someone's
+impression. What no automated check can fully judge is translation and
+interpretation: how a Hebrew line is best rendered in English, or which of a
+commentator's explanations to present. Errors of that ordinary, human kind
+are possible. That is why the evidence quotes stay visible in the data for
+anyone to inspect, and why corrections (below) are part of the system: a
+reported mistake is checked against the sources, fixed in the set,
+re-verified, and republished.
+
 ## Corrections
 
 Found a mistake? Please let us know so we can fix it — yitzedelstein@gmail.com.
